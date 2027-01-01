@@ -1,0 +1,755 @@
+{
+ "surum": 1,
+ "guncelleme": "2027-01-01",
+ "dersler": [
+  {
+   "id": "dahiliye",
+   "ad": "İç hastalıkları",
+   "plan": [
+    "Hipokalsemi (süt humması)",
+    "Ketozis",
+    "Abomazum deplasmanı",
+    "Asidoz",
+    "Timpani",
+    "Yabancı cisim hastalığı (RPT)"
+   ]
+  },
+  {
+   "id": "farmakoloji",
+   "ad": "Farmakoloji",
+   "plan": [
+    "Penisilinler",
+    "Oksitetrasiklin",
+    "Enrofloksasin ve marbofloksasin",
+    "Gamitromisin ve tilmikosin",
+    "Fluniksin ve ketoprofen",
+    "Kalsiyum çözeltileri",
+    "Prostaglandin, GnRH ve progesteron",
+    "Arınma süresi nasıl okunur?"
+   ]
+  },
+  {
+   "id": "anatomi",
+   "ad": "Anatomi",
+   "plan": [
+    "Akciğer ve göğüs boşluğu",
+    "Ön mideler ve abomazum",
+    "Meme",
+    "Ayak ve tırnak",
+    "Dişi üreme organları",
+    "Damar yolları ve enjeksiyon bölgeleri"
+   ]
+  },
+  {
+   "id": "fizyoloji",
+   "ad": "Fizyoloji",
+   "plan": [
+    "Rumen nasıl çalışır?",
+    "Süt yapımı ve süt indirme",
+    "Kalsiyum dengesi",
+    "Geçiş döneminde enerji",
+    "Üreme hormonları",
+    "Normal değerler: ateş, nabız, solunum"
+   ]
+  },
+  {
+   "id": "cerrahi",
+   "ad": "Cerrahi",
+   "plan": [
+    "Paravertebral ve epidural anestezi",
+    "Sezaryen",
+    "Abomazum deplasmanı ameliyatı",
+    "Rumenotomi",
+    "Boynuz köreltme",
+    "Göbek fıtığı",
+    "Parmak ampütasyonu"
+   ]
+  },
+  {
+   "id": "dogum",
+   "ad": "Doğum ve jinekoloji",
+   "plan": [
+    "Normal doğum ve ne zaman müdahale edilir?",
+    "Güç doğum ve geliş düzeltme",
+    "Sonun atılamaması",
+    "Metritis ve endometritis",
+    "Uterus prolapsusu",
+    "Yumurtalık kistleri"
+   ]
+  },
+  {
+   "id": "tohumlama",
+   "ad": "Suni tohumlama",
+   "plan": [
+    "Kızgınlık takibi",
+    "Tohumlama zamanı",
+    "Sperma çözdürme",
+    "Pistole tekniği",
+    "Senkronizasyon protokolleri",
+    "Cinsiyeti belirlenmiş sperma"
+   ]
+  },
+  {
+   "id": "bulasici",
+   "ad": "Bulaşıcı hastalıklar",
+   "plan": [
+    "Şap",
+    "Brusella",
+    "Tüberküloz",
+    "IBR",
+    "BVD",
+    "LSD",
+    "Paratüberküloz",
+    "Salmonelloz"
+   ]
+  },
+  {
+   "id": "parazit",
+   "ad": "Parazitoloji",
+   "plan": [
+    "Babezyoz",
+    "Theileriyoz",
+    "Anaplazmoz",
+    "Kriptosporidyoz",
+    "Koksidiyoz",
+    "Karaciğer kelebeği",
+    "Uyuz ve bit"
+   ]
+  },
+  {
+   "id": "besleme",
+   "ad": "Besleme",
+   "plan": [
+    "Kuru dönem rasyonu",
+    "Geçiş dönemi",
+    "Kondisyon skoru",
+    "Negatif DCAD",
+    "Düve büyütme",
+    "Mineraller ve üreme"
+   ]
+  },
+  {
+   "id": "buzagi",
+   "ad": "Buzağı hastalıkları",
+   "plan": [
+    "Ağız sütü",
+    "İshalli buzağı ve sıvı tedavisi",
+    "Göbek iltihabı",
+    "Septisemi",
+    "Eklem iltihabı",
+    "Sütten kesme"
+   ]
+  },
+  {
+   "id": "meme",
+   "ad": "Meme sağlığı",
+   "plan": [
+    "Klinik mastitis",
+    "Subklinik mastitis ve CMT",
+    "Kuruya çıkarma",
+    "Etkene göre yaklaşım",
+    "Meme içi ilaçlar",
+    "Meme başı sorunları"
+   ]
+  },
+  {
+   "id": "ayak",
+   "ad": "Ayak hastalıkları",
+   "plan": [
+    "Taban ülseri",
+    "Beyaz çizgi hastalığı",
+    "Digital dermatitis",
+    "Ayak çürüğü",
+    "Topallık skoru",
+    "Tırnak kesimi ve ayak banyosu"
+   ]
+  }
+ ],
+ "sayfalar": [
+  {
+   "id": "pnomoni",
+   "ders": "dahiliye",
+   "t": "Sığırda pnömoni",
+   "en": "Bovine respiratory disease, BRD",
+   "durum": "bekliyor",
+   "ozet": "Stres ve virüsler savunmayı zayıflatır, üst solunum yolunda zaten bulunan bakteriler akciğere iner. Başarıyı ilacın adı kadar erken fark etmek belirler.",
+   "bolum": [
+    {
+     "b": "Etkenler",
+     "l": [
+      "<b>Mannheimia haemolytica:</b> ağır, akut, fibrinli ve nekrozlu bronkopnömoni",
+      "<b>Pasteurella multocida:</b> genelde daha hafif, irinli ya da fibrinli bronkopnömoni",
+      "<b>Histophilus somni:</b> irinli bronkopnömoni; kana karışıp başka organlara yayılabilir",
+      "<b>Mycoplasma bovis:</b> uzayan, nekroz odaklı pnömoni; yanında kulak iltihabı ve eklem iltihabı görülebilir",
+      "<b>Virüsler:</b> BHV-1 (IBR), BRSV, PI-3 ve BVD virüsü zemini hazırlar"
+     ]
+    },
+    {
+     "b": "Akciğerin hangi bölümü?",
+     "p": [
+      "Bakteriyel pnömoni akciğerin ön ve alt bölümüne yerleşir. Dinlemeyi ve ultrasonu dirseğin önüne ve hizasına kadar indirin; yalnızca sırta yakın bölgeyi dinlemek hastalığı kaçırtır."
+     ]
+    },
+    {
+     "b": "Belirtiler",
+     "l": [
+      "Durgunluk ve 40-41 °C ateş; başlangıçta başka belirti olmayabilir",
+      "Sulu, sonra koyulaşan burun akıntısı",
+      "Yumuşak öksürük, hızlı ve yüzeysel solunum",
+      "Ön-alt akciğerde sertleşmiş bronş sesi, çıtırtı, ıslık",
+      "Ağır olguda plörezi: düzensiz solunum, nefes verirken inleme"
+     ]
+    },
+    {
+     "b": "Tanı",
+     "p": [
+      "Bir aylıktan küçük 209 buzağıda yapılan çalışmada ultrason, dinlemeden özellikle sağlıklıyı ayırmada üstündü. En az 1 cm derinlikte katılaşma pozitif sayıldı."
+     ],
+     "tb": {
+      "bas": [
+       "Yöntem",
+       "Hastayı bulma",
+       "Sağlıklıyı ayırma"
+      ],
+      "sat": [
+       [
+        "Dinleme",
+        "%72,9",
+        "%53,3"
+       ],
+       [
+        "Ultrason",
+        "%76,5",
+        "%92,9"
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "Başka bir çalışmada dinleme, ultrasonda görülen katılaşmaların yalnızca %5,9’unu yakaladı. Yani normal dinleme bulgusu pnömoniyi dışlamaz.",
+      "<b>Örnek:</b> Kültür ve antibiyogram için antibiyotik almamış hayvandan derin nazofaringeal sürüntü, transtrakeal yıkama ya da bronkoalveolar lavaj alın."
+     ]
+    },
+    {
+     "b": "Ayırıcı tanı",
+     "l": [
+      "Yabancı cisim aspirasyonu: ilaç ya da süt içirme öyküsü",
+      "Akciğer kurdu: otlatılan hayvanda öksürük",
+      "Kalp yetmezliği ve perikardit: dolgun boyun damarı, ödem",
+      "Akciğer amfizemi: ateşsiz, ani güç solunum",
+      "Sıcaklık stresi: sürünün çoğunda hızlı solunum"
+     ]
+    },
+    {
+     "b": "Tedavi yaklaşımı",
+     "l": [
+      "Erken başlayın. Apse oluştuysa antibiyotik çoğu zaman sonuç vermez.",
+      "Cevabı 48 saatte değerlendirin. Belirti sürüyorsa tanıyı ve ilacı yeniden düşünün.",
+      "Hayvanı ayırın; su, yem ve temiz hava sağlayın.",
+      "Aynı ilaca cevapsızlık artıyorsa örnek alıp antibiyogram isteyin."
+     ]
+    },
+    {
+     "b": "Kullanılan ilaçlar",
+     "p": [
+      "Ayrıntı için ilacın adına dokunun."
+     ],
+     "tb": {
+      "bas": [
+       "İlaç",
+       "Doz",
+       "Sütü satılan inek"
+      ],
+      "sat": [
+       [
+        "[[tulatromisin|Tulatromisin]]",
+        "2,5 mg/kg, tek doz",
+        "Kullanılmaz"
+       ],
+       [
+        "[[florfenikol|Florfenikol]]",
+        "20 mg/kg iki kez ya da 40 mg/kg tek",
+        "Kullanılmaz"
+       ],
+       [
+        "[[seftiofur|Seftiofur]]",
+        "1 mg/kg/gün, 3-5 gün",
+        "Süt arınması 0 gün"
+       ],
+       [
+        "[[florfenikol-meloksikam|Florfenikol + meloksikam]]",
+        "40 + 0,5 mg/kg, tek doz",
+        "Kullanılmaz"
+       ],
+       [
+        "[[meloksikam|Meloksikam]] (destek)",
+        "0,5 mg/kg, tek doz",
+        "Süt arınması 5 gün"
+       ]
+      ]
+     }
+    },
+    {
+     "b": "Birlikte kullanım",
+     "l": [
+      "<b>Antibiyotik + ağrı kesici:</b> Ateş daha hızlı düşer. Ama 17 denemede, 4.909 hayvanda yeniden tedavi gereksinimini azaltmadı. İyileştiren antibiyotiktir; ağrı kesici hayvanı rahatlatır.",
+      "<b>İki antibiyotik:</b> Bu sayfa için okuduğum kaynaklarda rutin ikili kullanımı destekleyen kanıt bulmadım. Tulatromisin, başka makrolid ya da linkozamidle birlikte verilmez.",
+      "<b>Ağrı kesici + kortizon ya da ikinci ağrı kesici:</b> Birlikte verilmez."
+     ]
+    },
+    {
+     "b": "Korunma",
+     "l": [
+      "Ağız sütü: doğumdan sonra 2 saat içinde, canlı ağırlığın %8,5-10’u kadar",
+      "Havalandırma: kuru altlık, düşük nem, amonyak kokusu olmayan hava",
+      "Yaş gruplarını karıştırmayın, sıkışıklığı azaltın",
+      "Sütten kesme, boynuz köreltme ve taşımayı aynı günlere yığmayın",
+      "Aşı: nakil ya da riskli dönemden ideal olarak 2-3 hafta önce"
+     ]
+    }
+   ],
+   "kaynak": [
+    [
+     "Merck Vet Manual: bakteriyel pnömoni",
+     "https://www.merckvetmanual.com/respiratory-system/bovine-respiratory-disease-complex/bacterial-pneumonia-in-cattle-with-bovine-respiratory-disease-complex"
+    ],
+    [
+     "Merck Vet Manual: BRD genel bakış",
+     "https://merckvetmanual.com/respiratory-system/bovine-respiratory-disease-complex/overview-of-bovine-respiratory-disease-complex"
+    ],
+    [
+     "Merck Vet Manual: buzağının enzootik pnömonisi",
+     "https://www.merckvetmanual.com/respiratory-system/infectious-respiratory-system-diseases-in-cattle/enzootic-pneumonia-of-calves"
+    ],
+    [
+     "209 buzağıda dinleme ve ultrason (2016)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5094515"
+    ],
+    [
+     "106 buzağıda dinleme, skor ve ultrason (2014)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4895545"
+    ],
+    [
+     "Ağrı kesici eklemek: 17 denemenin meta-analizi",
+     "https://boris-portal.unibe.ch/entities/publication/edfc4888-e285-4d26-9a19-b8823728e7f6"
+    ],
+    [
+     "Ağrı kesici ve ateş: derleme (Apley, 2021)",
+     "https://bovine-ojs-tamu.tdl.org/AABP/article/view/8186"
+    ],
+    [
+     "Tulatromisin AB ürün özeti: cevabın 48 saatte değerlendirilmesi",
+     "https://medicines.health.europa.eu/veterinary/el/documents/download/8f7813a8-a1ee-422b-86dc-7a9a1b34f298"
+    ],
+    [
+     "Buzağı sağlığı araştırma çerçevesi (Renaud, 2025)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11758631/"
+    ]
+   ],
+   "ilgili": [
+    "tulatromisin",
+    "florfenikol",
+    "seftiofur",
+    "florfenikol-meloksikam",
+    "meloksikam"
+   ]
+  },
+  {
+   "id": "tulatromisin",
+   "ders": "farmakoloji",
+   "t": "Tulatromisin",
+   "en": "Tulathromycin",
+   "durum": "bekliyor",
+   "ozet": "Uzun etkili makrolid. Tek enjeksiyon yeter, ama sütü satılan inekte kullanılmaz.",
+   "bolum": [
+    {
+     "b": "Doz ve arınma",
+     "tb": {
+      "bas": [
+       "",
+       ""
+      ],
+      "sat": [
+       [
+        "Okunan ürün",
+        "Tulaject, 100 mg/ml"
+       ],
+       [
+        "Doz",
+        "2,5 mg/kg, tek doz"
+       ],
+       [
+        "Pratik",
+        "40 kg için 1 ml"
+       ],
+       [
+        "Yol",
+        "Deri altı"
+       ],
+       [
+        "Bir bölgeye en çok",
+        "7,5 ml"
+       ],
+       [
+        "Et arınması",
+        "22 gün"
+       ],
+       [
+        "Süt",
+        "Sütü insan tüketimine giden inekte kullanılmaz"
+       ],
+       [
+        "Gebelik",
+        "Doğumuna 2 aydan az kalan inekte kullanılmaz; gebelikte güvenliği çalışılmamış"
+       ]
+      ]
+     }
+    },
+    {
+     "b": "Neye etkili?",
+     "p": [
+      "Mannheimia haemolytica, Pasteurella multocida, Histophilus somni ve Mycoplasma bovis. Moraxella bovis kaynaklı göz iltihabında da ruhsatlı."
+     ]
+    },
+    {
+     "b": "Dikkat",
+     "l": [
+      "Başka makrolid ya da linkozamidle aynı anda verilmez",
+      "Makrolid duyarlılığı olan hayvanda kullanılmaz",
+      "Koruyucu kullanımdan önce sürüde hastalık saptanmış olmalı",
+      "Başka ilaçla aynı enjektörde karıştırılmaz"
+     ]
+    }
+   ],
+   "kaynak": [
+    [
+     "Tulaject prospektüs metni (Vet Rehberi, onay 05.07.2023)",
+     "https://vetrehberi.com/tulaject"
+    ],
+    [
+     "Draxxin, AB kaydı: et arınması 22 gün",
+     "https://medicines.health.europa.eu/veterinary/en/node/197460/printable/pdf"
+    ]
+   ],
+   "ilgili": [
+    "pnomoni"
+   ]
+  },
+  {
+   "id": "florfenikol",
+   "ders": "farmakoloji",
+   "t": "Florfenikol",
+   "en": "Florfenicol",
+   "durum": "bekliyor",
+   "ozet": "Solunum bakterilerine karşı sık kullanılan fenikol. Yola göre hem doz hem et arınması değişir.",
+   "bolum": [
+    {
+     "b": "Doz ve arınma",
+     "tb": {
+      "bas": [
+       "",
+       "Kas içi",
+       "Deri altı"
+      ],
+      "sat": [
+       [
+        "Okunan ürün",
+        "Florkem, 300 mg/ml",
+        "Florkem, 300 mg/ml"
+       ],
+       [
+        "Doz",
+        "20 mg/kg",
+        "40 mg/kg"
+       ],
+       [
+        "Pratik",
+        "15 kg için 1 ml",
+        "15 kg için 2 ml"
+       ],
+       [
+        "Tekrar",
+        "48 saat sonra bir kez daha",
+        "Tek doz"
+       ],
+       [
+        "Bir bölgeye en çok",
+        "10 ml, boyun",
+        "10 ml, boyun"
+       ],
+       [
+        "Et arınması",
+        "30 gün",
+        "44 gün"
+       ],
+       [
+        "Süt",
+        "Kullanılmaz",
+        "Kullanılmaz"
+       ]
+      ]
+     }
+    },
+    {
+     "b": "Neye etkili?",
+     "p": [
+      "Mannheimia haemolytica, Pasteurella multocida ve Histophilus somni kaynaklı solunum enfeksiyonları."
+     ]
+    },
+    {
+     "b": "Dikkat",
+     "l": [
+      "Sütü insan tüketimine giden sığırda, <b>kuru dönem dahil</b>, kullanılmaz",
+      "Gebelikte güvenliği ve döl verimine etkisi çalışılmamış; karar yarar ve risk tartılarak verilir",
+      "Konsantrasyonu farklı ürünler var (örneğin 450 mg/ml). Mililitreyi elinizdeki ürüne göre hesaplayın"
+     ]
+    }
+   ],
+   "kaynak": [
+    [
+     "Florkem kısa ürün bilgisi (Ceva Türkiye)",
+     "https://ruminants.ceva.com/app/uploads/sites/28/2022/12/Florkem-Kisa-Urun-Bilgisi.pdf"
+    ]
+   ],
+   "ilgili": [
+    "pnomoni",
+    "florfenikol-meloksikam"
+   ]
+  },
+  {
+   "id": "seftiofur",
+   "ders": "farmakoloji",
+   "t": "Seftiofur",
+   "en": "Ceftiofur",
+   "durum": "bekliyor",
+   "ozet": "Üçüncü kuşak sefalosporin. Süt arınması sıfır gün olduğu için sağmalda cazip, ama bu yüzden gereksiz kullanılmamalı.",
+   "bolum": [
+    {
+     "b": "Doz ve arınma",
+     "tb": {
+      "bas": [
+       "",
+       ""
+      ],
+      "sat": [
+       [
+        "Okunan ürün",
+        "Cevaxel RTU, 50 mg/ml"
+       ],
+       [
+        "Doz",
+        "1 mg/kg/gün"
+       ],
+       [
+        "Pratik",
+        "50 kg için günde 1 ml"
+       ],
+       [
+        "Süre (solunum)",
+        "3-5 gün"
+       ],
+       [
+        "Yol",
+        "Deri altı"
+       ],
+       [
+        "Bir bölgeye en çok",
+        "10 ml; her gün farklı bölge"
+       ],
+       [
+        "Et arınması",
+        "8 gün"
+       ],
+       [
+        "Süt arınması",
+        "0 gün"
+       ]
+      ]
+     }
+    },
+    {
+     "b": "Diğer kullanımları",
+     "l": [
+      "Ayak çürüğü (interdigital nekrobasilloz): 3 gün",
+      "Doğumdan sonraki 10 gün içinde, başka antibiyotiğin sonuç vermediği akut metritis: 5 gün"
+     ]
+    },
+    {
+     "b": "Dikkat",
+     "l": [
+      "İnsan hekimliği için kritik önemde bir gruptur. Başka seçenek ve antibiyogram varken ilk tercih yapılmamalıdır",
+      "Penisilin ve sefalosporin alerjisi olan hayvanda ve uygulayan kişide dikkat edin",
+      "Uzun etkili seftiofur ürünlerinin dozu, yolu ve arınması farklıdır; bu tabloyu onlar için kullanmayın"
+     ]
+    }
+   ],
+   "kaynak": [
+    [
+     "Cevaxel RTU kısa ürün bilgisi (Ceva Türkiye)",
+     "https://ruminants.ceva.com/app/uploads/sites/28/2022/10/Cevaxel-RTU-Kisa-urun-Bilgisi-.pdf"
+    ]
+   ],
+   "ilgili": [
+    "pnomoni"
+   ]
+  },
+  {
+   "id": "florfenikol-meloksikam",
+   "ders": "farmakoloji",
+   "t": "Florfenikol + meloksikam",
+   "en": "Florfenicol + meloxicam",
+   "durum": "bekliyor",
+   "ozet": "Antibiyotik ve ağrı kesicinin tek enjeksiyonda hazır birleşimi. Üstüne ayrıca ağrı kesici verilmez.",
+   "bolum": [
+    {
+     "b": "Doz ve arınma",
+     "tb": {
+      "bas": [
+       "",
+       ""
+      ],
+      "sat": [
+       [
+        "Okunan ürün",
+        "Zeleris, 400 + 5 mg/ml"
+       ],
+       [
+        "Doz",
+        "40 mg/kg + 0,5 mg/kg, tek doz"
+       ],
+       [
+        "Pratik",
+        "10 kg için 1 ml"
+       ],
+       [
+        "Yol",
+        "Deri altı, boyun"
+       ],
+       [
+        "Bir bölgeye en çok",
+        "15 ml"
+       ],
+       [
+        "Et arınması",
+        "56 gün"
+       ],
+       [
+        "Süt",
+        "Kullanılmaz"
+       ],
+       [
+        "Gebelik",
+        "2 ay içinde süt verecek gebede kullanılmaz"
+       ]
+      ]
+     }
+    },
+    {
+     "b": "Kimde kullanılmaz?",
+     "l": [
+      "Damızlık boğa",
+      "4 haftalıktan küçük buzağı",
+      "Karaciğer, kalp, böbrek hastalığı; kanama bozukluğu; mide-bağırsak ülseri",
+      "Ağır sıvı kaybı ya da düşük tansiyon: böbreğe zarar verebilir"
+     ]
+    },
+    {
+     "b": "Birlikte verilmez",
+     "l": [
+      "Kortizon",
+      "Başka ağrı kesici",
+      "Pıhtılaşma önleyici"
+     ]
+    }
+   ],
+   "kaynak": [
+    [
+     "Zeleris broşürü ve ürün bilgisi (Ceva Türkiye)",
+     "https://ruminants.ceva.com/app/uploads/sites/28/2022/12/Zeleris-Com-Brosur-SON.pdf"
+    ]
+   ],
+   "ilgili": [
+    "pnomoni",
+    "florfenikol",
+    "meloksikam"
+   ]
+  },
+  {
+   "id": "meloksikam",
+   "ders": "farmakoloji",
+   "t": "Meloksikam",
+   "en": "Meloxicam",
+   "durum": "bekliyor",
+   "ozet": "Ağrı ve ateş için destek ilacı. Bakteriyi öldürmez, antibiyotiğin yerini tutmaz.",
+   "bolum": [
+    {
+     "b": "Doz ve arınma",
+     "tb": {
+      "bas": [
+       "",
+       ""
+      ],
+      "sat": [
+       [
+        "Okunan ürün",
+        "Metacam, 20 mg/ml"
+       ],
+       [
+        "Doz",
+        "0,5 mg/kg, tek doz"
+       ],
+       [
+        "Pratik",
+        "100 kg için 2,5 ml"
+       ],
+       [
+        "Yol",
+        "Deri altı ya da damar içi"
+       ],
+       [
+        "Et arınması",
+        "15 gün"
+       ],
+       [
+        "Süt arınması",
+        "5 gün (10 sağım)"
+       ],
+       [
+        "Gebelik ve sağmal",
+        "Kullanılabilir"
+       ]
+      ]
+     }
+    },
+    {
+     "b": "Nerede kullanılır?",
+     "l": [
+      "Akut solunum enfeksiyonunda antibiyotikle birlikte",
+      "Akut mastitte antibiyotiğe destek",
+      "Bir haftadan büyük buzağının ishalinde ağızdan sıvı tedavisiyle birlikte",
+      "Boynuz köreltmeden sonra ağrı için"
+     ]
+    },
+    {
+     "b": "Dikkat",
+     "l": [
+      "Ketoprofen, fluniksin, karprofen gibi başka ağrı kesiciyle, kortizonla ya da pıhtılaşma önleyiciyle birlikte verilmez",
+      "Kurumuş, düşük tansiyonlu, böbrek, karaciğer ya da kalp hastası hayvanda kullanılmaz",
+      "5 mg/ml ürünler de var; mililitre dört kat değişir. Şişenin üzerindeki miktara bakın"
+     ]
+    }
+   ],
+   "kaynak": [
+    [
+     "Metacam prospektüs metni (Vet Rehberi, onay 09.03.2016)",
+     "https://vetrehberi.com/metacam"
+    ]
+   ],
+   "ilgili": [
+    "pnomoni",
+    "florfenikol-meloksikam"
+   ]
+  }
+ ]
+}
