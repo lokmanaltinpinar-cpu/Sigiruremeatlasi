@@ -69,10 +69,10 @@ for g,ad,alt in SEC:
             elif r[:1]=='~': say['kismen']+=1;i=r[1:].split(':')[0];rows.append(f'{t}: [[{i}|{OLD[i]["t"]}]] sayfasında');continue
             elif r[:1]=='@': say['atlas']+=1;rows.append(f'{t}: uygulamanın Bölümler kısmında, çizimli');continue
             else: hata.append(('yazılmamış',t));continue
-            p['ders']=did;pg.append(p);rows.append(f'[[{p["id"]}|{p["t"]}]]')
+            p['ders']=did+'\t';pg.append(p);rows.append(f'[[{p["id"]}|{p["t"]}]]')
         for i,p in enumerate(pg):
             if p['id'] not in OLD: p['ilgili']=p['ilgili']+[q['id'] for q in (pg[i+1:]+pg[:i])[:4]]
-        S.append(dict(id='b-'+did.replace('ders-','')+'-'+slug(bn),ders=did,t='▸ '+bn,en=f'{len(rows)} konu',durum='onayli',tip='baslik',ozet=f'<b>{ad}</b> dersinin alt bölümü. Açmak istediğiniz konuya dokunun.',bolum=[{'b':'Konular','l':rows}],kaynak=[['Ders düzeni: MAKÜ Veteriner Fakültesi öğretim planı 2026-2027','https://depo2.mehmetakif.edu.tr/storage/veteriner/contents/17652/26_17652_2026-07-09-16-46-57-413897_2-262-27-ogretim-plani.pdf']],ilgili=[]))
+        S.append(dict(id='b-'+did.replace('ders-','')+'-'+slug(bn),ders=did,t=bn,en=f'{len(rows)} konu',durum='onayli',tip='baslik',ozet=f'<b>{ad}</b> dersinin alt bölümü. Açmak istediğiniz konuya dokunun.',bolum=[{'b':'Konular','l':rows}],kaynak=[['Ders düzeni: MAKÜ Veteriner Fakültesi öğretim planı 2026-2027','https://depo2.mehmetakif.edu.tr/storage/veteriner/contents/17652/26_17652_2026-07-09-16-46-57-413897_2-262-27-ogretim-plani.pdf']],ilgili=[]))
         S+=pg
 if N: hata.append(('ağaçta olmayan',list(N)))
 ids={p['id'] for p in S}

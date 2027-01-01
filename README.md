@@ -4,7 +4,7 @@ Telefondaki Sığır Üreme Atlası uygulamasının güncel notları burada duru
 
 - `notlar.json`: uygulamanın okuyacağı notlar (`n` numara, `tarih`, `t` başlık, `k` kategori, `p` paragraflar)
 - `ekler.json`: gün gün İngilizce metinler, makale, öneri, sınav, vaka ve şekil bilgileri
-- `kutuphane.json`: sığır hekimliği kütüphanesi (dersler ve sayfalar; `durum` hekim kontrolünü gösterir; `tip: baslik` olanlar içerik değil, alt bölüm başlığıdır)
+- `kutuphane.json`: sığır hekimliği kütüphanesi (dersler ve sayfalar; `durum` hekim kontrolünü gösterir; `tip: baslik` olanlar içerik değil, alt bölüm başlığıdır; konuların `ders` değeri sonda sekme taşır, böylece ders listesinde yalnız başlıklar görünür)
 - `kutup-kaynak/`: kütüphane sayfalarının yazıldığı metinler, konu ağacı (`agac.txt`) ve birleştirici (`yap.py`)
 - `sekil/`: notların şekilleri
 - `mailden.py`: günlük not mailinden ve PDF ekinden `ekler.json` ile şekilleri üretir

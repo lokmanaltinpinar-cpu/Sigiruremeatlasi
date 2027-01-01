@@ -40,7 +40,7 @@ if os.path.exists("kutuphane.json"):
     for x in re.findall(r"<[^>]*>|" + YASAK, json.dumps(k["dersler"], ensure_ascii=False), re.I): hata.append(f"Kütüphane dersleri: {x}")
     for x in k["sayfalar"]:
         ad = "Kütüphane " + x["id"]; metin = json.dumps(x, ensure_ascii=False).replace('\\"', '"')
-        if x["ders"] not in ders: hata.append(ad + ": ders yok")
+        if x["ders"].strip() not in ders: hata.append(ad + ": ders yok")
         if x["durum"] not in ("bekliyor", "onayli"): hata.append(ad + ": durum yanlış")
         if not x["kaynak"] or any(not u.startswith("https://") for _, u in x["kaynak"]): hata.append(ad + ": kaynak eksik")
         for z in x.get("gorsel", []):
