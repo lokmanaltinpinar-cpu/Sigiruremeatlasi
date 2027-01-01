@@ -1,0 +1,904 @@
+! Temel bilimler
+# Anatomi
+## Kemik, eklem ve kas
+İskelet: omurga, göğüs kafesi ve leğen
+Ön bacak kemik, eklem ve kasları
+Arka bacak kemik, eklem ve kasları
+Kafatası, çene ve boynuz
+Dişler ve dişten yaş tayini
+Ayak ve tırnak|an-ayak
+## Sindirim sistemi
+Ağız, dil, yutak ve yemek borusu
+Ön mideler ve abomazum|an-mide
+İnce ve kalın bağırsaklar
+Karaciğer, safra kesesi ve pankreas
+Karın boşluğu ve karın zarı
+## Solunum ve dolaşım
+Burun, sinüsler, gırtlak ve soluk borusu
+Akciğer ve göğüs boşluğu|an-akciger
+Kalp|~an-akciger:kalp
+Damar yolları ve enjeksiyon bölgeleri|an-damar
+Lenf düğümleri ve dalak
+## İdrar ve üreme organları
+Böbrek, idrar torbası ve idrar yolu
+Dişi üreme organları|an-ureme
+Yumurtalık ve rahim damarları
+Boğa üreme organları
+Meme|an-meme
+Leğen ve doğum yolu ölçüleri
+## Sinir, duyu ve deri
+Beyin ve omurilik
+Çevre sinirleri ve sinir blok noktaları
+Göz ve kulak
+Deri, kıl ve bezler
+## Topografik anatomi
+Sol ve sağ açlık çukuru: hangi organ nerede?|~an-mide:sol
+Rektal muayenede ele gelen yapılar
+# Histoloji ve embriyoloji
+## Hücre ve dokular
+Hücre yapısı ve bölünmesi
+Epitel ve bağ dokusu
+Kas ve sinir dokusu
+Kan hücreleri ve kemik iliği
+## Organ histolojisi
+Rumen ve bağırsak duvarı
+Karaciğer ve böbrek
+Meme bezi dokusu
+Rahim duvarı ve karunkül
+Yumurtalık ve folikül dokusu
+Testis ve sperma kanalcıkları
+Tırnak ve deri
+## Embriyoloji
+Yumurta ve sperma oluşumu
+Döllenme
+İlk bölünmeler, morula ve blastosist|@blastosist
+Embriyonun uzaması ve yerleşmesi
+Plasenta ve yavru zarları|~an-ureme:yavru zarı
+Organ taslaklarının oluşumu
+Aylara göre fetüs gelişimi|@fetus-boyu
+Gelişim bozuklukları (teratoloji)
+# Fizyoloji
+## Kan, dolaşım ve solunum
+Kan hücreleri ve pıhtılaşma
+Kalp döngüsü ve tansiyon
+Solunum ve gaz değişimi
+Normal değerler: ateş, nabız, solunum|fz-normal
+## Sindirim ve metabolizma
+Rumen nasıl çalışır?|fz-rumen
+Geviş ve tükürük|~fz-rumen:tükürük
+Abomazum ve bağırsakta sindirim
+Buzağıda yemek borusu oluğu ve rumen gelişimi
+Karaciğerin görevleri
+Geçiş döneminde enerji|fz-enerji
+Kalsiyum dengesi|fz-kalsiyum
+Yem tüketimini düzenleyenler
+## Boşaltım ve denge
+Böbreğin çalışması
+Su ve elektrolit dengesi
+Asit-baz dengesi
+Isı düzenlenmesi
+## Sinir, kas ve hormonlar
+Sinir iletimi ve refleksler
+Kas çalışması
+Tiroit, böbrek üstü ve pankreas hormonları
+Büyüme hormonu ve IGF-1
+Stres fizyolojisi
+## Üreme ve süt
+Üreme hormonları|fz-hormon
+Boğada üreme fizyolojisi
+Gebelik fizyolojisi|~fz-hormon:gebeli
+Doğumun başlaması
+Süt yapımı ve süt indirme|fz-sut
+Laktasyon eğrisi
+## Davranış
+Normal sığır davranışları
+Yatma, yeme ve geviş süreleri
+Sosyal düzen ve gruplama
+Anormal davranışlar
+# Biyokimya
+## Yapı taşları
+Karbonhidratlar ve uçucu yağ asitleri|~fz-rumen:asetat
+Proteinler ve amino asitler
+Yağlar ve yağ asitleri
+Enzimler
+Vitaminler ve koenzimler
+Mineraller
+## Metabolizma
+Glikoneogenez: sığır şekeri nasıl yapar?|~fz-sut:glikoz
+Keton cisimleri ve yağ yıkımı|~fz-enerji:keton
+Üre döngüsü ve amonyak
+Süt şekeri, yağı ve proteininin yapımı
+Oksidatif stres ve antioksidanlar
+## Klinik biyokimya
+Karaciğer enzimleri (AST, GGT, GLDH)
+Böbrek testleri (üre, kreatinin)
+Kas enzimleri (CK)
+Akut faz proteinleri (haptoglobin)
+# Genetik
+## Temel genetik
+DNA, gen ve kromozom
+Mendel kalıtımı
+Kromozom bozuklukları (Robertson 1/29)
+Renk, boynuzsuzluk ve süt proteini genleri
+Moleküler yöntemler: PCR, SNP çipi, dizileme
+Epigenetik
+# Biyoistatistik ve araştırma
+## Temel
+Ortalama, yüzde ve değişkenlik
+Örnek büyüklüğü: kaç hayvan gerekir?
+İki grubu karşılaştırma ve p değeri
+Güven aralığı ve risk oranı
+Deneme planlama ve sık hatalar
+Makale nasıl okunur?
+! Klinik öncesi
+# Mikrobiyoloji
+## Genel bakteriyoloji
+Bakteri yapısı ve Gram boyama
+Üreme, besiyeri ve kültür|~sut-ornegi:kültür
+Hastalık yapma yolları ve toksinler
+Antibiyotik direnci nasıl oluşur?
+Sterilizasyon ve dezenfeksiyon|~dezenfeksiyon:klor
+## Sığırda önemli bakteriler
+Stafilokok ve streptokoklar|~etken-yaklasim:aureus
+Escherichia coli, Klebsiella ve Salmonella|~etken-yaklasim:coli
+Pasteurella, Mannheimia ve Histophilus|~pnomoni:mannheimia
+Clostridium türleri|~enterotoksemi:clostridium
+Mycobacterium türleri
+Brucella, Leptospira ve Campylobacter
+Trueperella, Fusobacterium ve Bacteroides
+Mikoplazma ve üreaplazma|~mbovis:hücre duvarı
+## Mantarlar
+Dermatofitler|~mantar:trichophyton
+Aspergillus ve mantar kaynaklı yavru atma
+Candida ve Prototheca
+# Viroloji
+## Genel viroloji
+Virüs yapısı ve çoğalması
+Virüs tanısı: PCR, ELISA, nötralizasyon
+Gizli ve kalıcı enfeksiyon|~bvd:kalıcı
+Virüslerin dayanıklılığı ve dezenfektan seçimi
+Virüs varyantları ve aşı uyumu|~sap:serotip
+## Sığırda önemli virüs aileleri
+Herpesvirüsler
+Pestivirüsler
+Paramiksovirüs ve pnömovirüsler
+Picornavirüsler
+Poksvirüsler (LSD, sığır çiçeği, psödokaupoks)
+Orbivirüs ve böcekle taşınan virüsler
+Prionlar
+# İmmünoloji
+## Temel bağışıklık
+Bağışıklığın temeli|bagisiklik
+Doğal bağışıklık ve iltihap hücreleri
+Antikorlar ve hücresel bağışıklık|~bagisiklik:antikor
+Kolostrumla pasif bağışıklık|~bagisiklik:ağız sütü
+Memenin savunması
+Rahmin savunması
+Geçiş döneminde bağışıklık düşüşü|~bagisiklik:doğum
+Aşırı duyarlılık ve alerji
+Serolojik testler ve yorumu
+# Patoloji
+## Genel patoloji
+Hücre hasarı ve ölümü (nekroz)
+İltihap ve iyileşme
+Dolaşım bozuklukları: ödem, kanama, tromboz
+Tümörler
+Ölüm sonrası değişiklikler|~nek-teknik:ölüm sonrası değişimi
+## Sistem patolojisi
+Solunum lezyonları: pnömoni tipleri|~nek-bulgu:akciğer
+Sindirim ve karaciğer lezyonları|~nek-bulgu:karaciğer
+Kalp, böbrek ve dalak lezyonları|~nek-bulgu:kalp
+Sinir ve kas lezyonları
+Üreme organı ve yavru zarı lezyonları
+Deri ve ayak lezyonları
+Ani ölümde tanı yolu|~nek-bulgu:timpani
+## Nekropsi
+Nekropsi tekniği|nek-teknik
+Sık lezyonlar|nek-bulgu
+Örnek alma ve gönderme|nek-ornek
+## Adli veteriner hekimlik
+Ölüm zamanı ve nedeni
+Rapor yazma ve delil
+Sigorta ve tazminatta veteriner raporu
+# Toksikoloji
+## Genel
+Zehirlenmeler|zehirlenme
+Zehirlenme şüphesinde ilk adımlar ve örnek
+Antidotlar (atropin, metilen mavisi)|~zehirlenme:metilen
+## Yem ve su kaynaklı
+Nitrat ve nitrit zehirlenmesi|~zehirlenme:nitrat
+Siyanür (prusik asit) zehirlenmesi
+Üre zehirlenmesi|~zehirlenme:karışım hatası
+Mikotoksinler|>mikotoksin
+Tuz zehirlenmesi ve susuzluk
+Gosipol (pamuk çekirdeği)
+Zehirli bitkiler
+## Metal, ilaç ve ilaçlama ürünleri
+Kurşun zehirlenmesi|~zehirlenme:kurşun
+Bakır, selenyum ve flor fazlalığı|~mineral:bakır
+Organofosfor ve karbamat zehirlenmesi
+Fare zehiri
+İyonofor (monensin) zehirlenmesi
+İlaç zehirlenmeleri ve yan etkiler
+Gaz zehirlenmeleri (gübre çukuru, silo gazı)
+# Parazitoloji
+## Kan parazitleri
+Babezyoz|babezyoz
+Theileriyoz|theileriyoz
+Anaplazmoz|anaplazmoz
+Tripanozomiyoz
+## Diğer protozoonlar
+Neosporoz|neospora
+Trikomonoz|~boga:trichomon
+Sarkosistozis
+Toksoplazmoz
+Besnoitiyoz
+## İç parazitler
+Mide-bağırsak kurtları|mide-kurt
+Ostertagiyoz (tip 1 ve 2)|~mide-kurt:ostertagi
+Akciğer kurdu|akciger-kurt
+Karaciğer kelebeği|kelebek
+Küçük karaciğer kelebeği (Dicrocoelium)
+Rumen kelebeği (Paramphistomum)
+Şeritler (Moniezia)
+Kist hidatik
+Sistiserkoz (Cysticercus bovis)
+Göz kurdu (Thelazia)
+## Dış parazitler
+Uyuz ve bit|uyuz
+Kene mücadelesi|kene
+Hipoderma (nokra)|hipoderma
+Sinek mücadelesi
+Yara kurtlanması (miyaz)
+## Genel parazitoloji ve tanı
+Parazit yaşam döngüleri
+Paraziter tanı: dışkı, kan yayması, kene|~diski:yumurta
+Parazit ilacı direnci
+Mera yönetimiyle parazit kontrolü
+# Farmakoloji
+## Genel farmakoloji
+İlacın vücuttaki yolu (emilim, dağılım, atılım)
+Veriliş yolları ve emilim farkı|~an-damar:kas
+MIC ve doz ilişkisi
+Doz ve hacim hesabı
+Yan etkiler ve bildirimi
+## Antibiyotikler
+Penisilinler|penisilin
+Amoksisilin|amoksisilin
+Seftiofur|seftiofur
+Sefkinom
+Oksitetrasiklin|oksitetrasiklin
+Florfenikol|florfenikol
+Tulatromisin|tulatromisin
+Gamitromisin ve tilmikosin|makrolid
+Tildipirosin
+Tilosin|tilosin
+Linkomisin ve spektinomisin
+Enrofloksasin ve marbofloksasin|kinolon
+Danofloksasin
+Gentamisin ve diğer aminoglikozidler|aminoglikozid
+Kolistin
+Sülfonamid ve trimetoprim|sulfa
+Florfenikol + meloksikam|florfenikol-meloksikam
+## Ağrı kesici ve iltihap gidericiler
+Meloksikam|meloksikam
+Fluniksin ve ketoprofen|nsaid
+Karprofen ve tolfenamik asit
+Deksametazon|kortizon
+## Hormonlar
+Prostaglandin, GnRH ve progesteron|hormon-ilac
+FSH ve eCG
+Oksitosin ve karbetosin|~fz-sut:oksitosin
+## Sıvı, mineral ve vitaminler
+Kalsiyum çözeltileri|kalsiyum-ilac
+Vitamin ve selenyum enjeksiyonları|vitamin-ilac
+Dekstroz ve propilen glikol|~ketozis:propilen
+Magnezyum ve fosfor preparatları|~hipomagnezemi:magnezyum
+## Parazit ilaçları
+Parazit ilaçları|parazit-ilac
+Kan paraziti ilaçları (imidokarb, buparvakuon)|~babezyoz:imidokarb
+## Diğer ilaçlar
+Yerel anestezikler (lidokain, prokain)|~anestezi:prokain
+Rumen ilaçları ve köpük gidericiler|~timpani:köpük
+Acil ilaçlar ve adrenalin
+Monensin
+Dezenfektan ve antiseptikler|~dezenfeksiyon:klor
+## Kullanım kuralları
+Arınma süresi nasıl okunur?|arinma
+Damar yolları ve enjeksiyon bölgeleri|>an-damar
+Antibiyotik seçimi ve direnç|~antibiyogram:direnç
+İlaç etkileşimleri ve geçimsizlikler
+Gebelikte ilaç kullanımı
+# Bulaşıcı hastalıklar
+## Viral
+Şap|sap
+IBR|ibr
+BVD|bvd
+BRSV|brsv
+Parainfluenza-3
+Bovine koronavirüs
+LSD (nodüler ekzantem)|lsd
+Mavidil|mavidil
+Üç gün hastalığı|ucgun
+Epizootik hemorajik hastalık (EHD)
+Schmallenberg
+Gangrenli nezle (CGK)
+Enzootik löykoz|loykoz
+Kuduz|kuduz
+Sığır vebası (tarihçe)
+Vezikülar stomatitis
+## Bakteriyel
+Brusella|brusella
+Tüberküloz|tuberkuloz
+Paratüberküloz|paratb
+Salmonelloz|salmonella
+Leptospiroz|lepto
+Listeriyoz|listeria
+Mycoplasma bovis|mbovis
+Bulaşıcı sığır plöropnömonisi (CBPP)
+Pastörelloz (kanamalı septisemi)
+Aktinomikoz (çene şişliği)
+Aktinobasilloz (tahta dil)
+Genital kampilobakteriyoz|~boga:campylobacter
+Q humması|qhumma
+Klamidya enfeksiyonları
+## Klostridyal
+Şarbon|sarbon
+Yanıkara|yanikara
+Enterotoksemi|enterotoksemi
+Tetanoz|~sinir:tetanos
+Botulizm|~sinir:botulizm
+Malign ödem
+Basiller hemoglobinüri ve nekrotik hepatit
+! Klinik bilimler
+# İç hastalıkları
+## Klinik muayene
+Normal değerler: ateş, nabız, solunum|>fz-normal
+Genel muayene sırası
+Rumen, abomazum ve bağırsak muayenesi (pingler)|~abomazum:ping
+Su kaybı ve asit-baz dengesi|~sivilar:asidoz
+Ateşi olan inekte ayırıcı tanı
+Ağrı belirtileri ve ağrı skoru
+Damar içi sıvılar ve sıvı tedavisi|sivilar
+Şok ve endotoksemi
+## Metabolik hastalıklar
+Hipokalsemi (süt humması)|hipokalsemi
+Subklinik hipokalsemi
+Ketozis|ketozis
+Yağlı karaciğer|yagli-karaciger
+Hipomagnezemi (çayır tetanisi)|hipomagnezemi
+Hipofosfatemi|~yatan-inek:fosfor
+Hipokalemi|~yatan-inek:potasyum
+Yatan inek|yatan-inek
+Doğum sonrası hemoglobinüri
+Kalsiyum dengesi|>fz-kalsiyum
+Geçiş döneminde enerji|>fz-enerji
+## Ön mide hastalıkları
+Rumen nasıl çalışır?|>fz-rumen
+Ön mideler ve abomazum anatomisi|>an-mide
+Basit hazımsızlık
+Rumen asidozu (akut)|asidoz
+Subakut rumen asidozu (SARA)|~asidoz:subakut
+Rumen alkalozu ve üre zehirlenmesi
+Timpani (köpüklü ve gazlı)|timpani
+Yabancı cisim hastalığı (RPT)|rpt
+Vagus hazımsızlığı (Hoflund)
+Rumenitis ve karaciğer apseleri|~asidoz:apse
+Yemek borusu tıkanması|~timpani:yemek borusu
+## Abomazum ve bağırsak hastalıkları
+Abomazum deplasmanı (sol ve sağ)|abomazum
+Abomazum dönmesi (volvulus)|~abomazum:volvulus
+Abomazum ülseri|abomazum-ulser
+Abomazum tıkanması
+Çekum genişlemesi ve dönmesi
+İnvaginasyon
+Bağırsak düğümlenmesi
+Kanamalı bağırsak sendromu
+Peritonitis
+Karın ağrısı (kolik) ayırıcı tanısı
+## İshal (diyare)
+Erişkin sığırda ishal: ayırıcı tanı
+Kış dizanterisi
+BVD|>bvd
+Paratüberküloz|>paratb
+Salmonelloz|>salmonella
+Mide-bağırsak kurtları|>mide-kurt
+Beslenme kaynaklı ishal
+Buzağı ishali|>ishal
+## Karaciğer, dalak ve pankreas
+Karaciğer yetmezliği ve sarılık
+Karaciğer apsesi ve arka ana toplardamar trombozu
+Safra yolu hastalıkları
+Işığa duyarlılık (fotosensitizasyon)
+Karaciğer kelebeği|>kelebek
+## Solunum hastalıkları
+Akciğer ve göğüs boşluğu|>an-akciger
+Sığırda pnömoni (BRD)|pnomoni
+Aspirasyon pnömonisi
+Çayır amfizemi (AIP)
+Plöritis ve plevral sıvı
+Larenjit ve buzağı difterisi
+Burun ve sinüs hastalıkları
+Nefes darlığında ayırıcı tanı
+## Kalp, damar ve kan
+Kalp hastalıkları|kalp
+Travmatik perikarditis|~kalp:perikard
+Endokarditis|~kalp:endokard
+Damar iltihabı (tromboflebit)
+Kansızlık: ayırıcı tanı
+Kan nakli|~babezyoz:kan nakli
+Pıhtılaşma bozuklukları
+Lenf yumruları ve lenfoma|~loykoz:lenf
+## Böbrek ve idrar yolları
+Böbrek ve idrar yolu|bobrek
+Piyelonefritis|~bobrek:piyelonef
+Sistitis|~bobrek:kese
+İdrar taşı ve tıkanması|~bobrek:taş
+Kırmızı idrar: ayırıcı tanı
+Amiloidoz
+## Sinir hastalıkları
+Sinir belirtileri|sinir
+Polioensefalomalazi (B1 vitamini eksikliği)|~sinir:polio
+Buzağıda menenjitis
+Histophilus somni beyin iltihabı (TEME)|~sinir:histophilus
+Omurilik hasarı ve omurga apsesi
+Yüz ve kulak siniri bozuklukları
+BSE
+Listeriyoz|>listeria
+## Deri hastalıkları
+Mantar (trikofiti)|mantar
+Siğil (papillomatoz)|~meme-basi:siğil
+Ürtiker ve alerjiler
+Apse, hematom ve selülitis
+Diz ve tarsal eklem şişlikleri
+Uyuz ve bit|>uyuz
+Dermatofiloz
+## Mineral ve vitamin eksiklikleri
+Bakır eksikliği ve fazlalığı|~mineral:bakır
+Selenyum ve E vitamini eksikliği|~mineral:selenyum
+Kobalt, iyot ve çinko eksikliği|~mineral:iyot
+A vitamini eksikliği
+## Zehirlenmeler
+Zehirlenmeler|>zehirlenme
+# Buzağı hastalıkları
+## Yeni doğan
+Ağız sütü|kolostrum
+Pasif bağışıklığın ölçülmesi (Brix, total protein)|~kolostrum:brix
+Zayıf buzağı sendromu ve asfiksi
+Vücut ısısı düşmesi
+Göbek iltihabı|gobek
+Septisemi|septisemi
+Eklem iltihabı|eklem
+Doğuştan bozukluklar (damak yarığı, anüs kapalılığı)
+## Buzağı ishalleri
+İshalli buzağı ve sıvı tedavisi|ishal
+E. coli ishali (ETEC)|~ishal:e. coli
+Rotavirüs ishali|~ishal:rotavir
+Koronavirüs ishali|~ishal:korona
+Kriptosporidyoz|kripto
+Koksidiyoz|koksidiyoz
+Giardiyoz
+Ağızdan elektrolit çözeltileri|~ishal:ağızdan
+## Diğer buzağı hastalıkları
+Buzağı pnömonisi|buz-pnomoni
+Buzağıda timpani|buz-timpani
+Rumende süt birikmesi (ruminal drinker)
+Kulak iltihabı|~eklem:kulak ilt
+Beyaz kas hastalığı|~vitamin-ilac:beyaz kas
+Buzağıda demir eksikliği
+## Besleme ve bakım
+Süt ve mama ile besleme
+Sütten kesme|sutten
+Barındırma ve kulübe hijyeni
+# Meme sağlığı
+## Yapı ve işleyiş
+Meme anatomisi|>an-meme
+Süt yapımı ve süt indirme|>fz-sut
+## Mastitis
+Klinik mastitis|klinik-mastitis
+Subklinik mastitis ve CMT|subklinik
+Etkene göre yaklaşım|etken-yaklasim
+Staphylococcus aureus mastitisi|~etken-yaklasim:aureus
+Streptokok mastitisi|~etken-yaklasim:agalactiae
+Koliform mastitis|~etken-yaklasim:coli
+Mycoplasma mastitisi|~etken-yaklasim:mycoplasma
+Maya, mantar ve Prototheca mastitisi|~etken-yaklasim:prototheca
+Yaz mastitisi
+Düve mastitisi
+Kuruya çıkarma|kuruya
+Meme içi ilaçlar|meme-ici
+Sürüde hücre sayısı takibi|hucre-takip
+## Meme ve meme başı
+Meme başı sorunları|meme-basi
+Meme ödemi
+Kanlı süt
+Meme derisi hastalıkları|~meme-basi:çatlak
+Meme nekrozu ve çıkarılması
+## Sağım
+Sağım hijyeni|sagim
+Sağım makinesi ve vakum ayarı|~sagim:vakum
+Robotlu sağım
+# Ayak ve hareket sistemi
+## Tanı ve bakım
+Ayak ve tırnak anatomisi|>an-ayak
+Topallık skoru|topallik
+Tırnak kesimi ve ayak banyosu|tirnak
+Topal ineğin muayenesi ve ayak sinir blokajı
+## Tırnak hastalıkları
+Taban ülseri|taban
+Beyaz çizgi hastalığı|beyaz-cizgi
+Laminitis|laminitis
+Parmak ucu ülseri ve nekrozu
+Taban incelmesi
+Burgu tırnak
+Tırnak çatlakları
+## Bulaşıcı ayak hastalıkları
+Digital dermatitis|dd
+Ayak çürüğü (interdigital flegmon)|ayak-curugu
+Ökçe çürümesi
+İnterdigital hiperplazi (limaks)
+## Eklem, kas ve kemik
+Derin tırnak enfeksiyonu ve parmak ampütasyonu|parmak
+Kırıklar|kirik
+Kalça çıkığı ve bağ kopmaları
+Spastik parezi
+Kas yırtılması ve ezilme sendromu|~yatan-inek:kas
+Raşitizm ve kemik yumuşaması
+# Cerrahi ve anestezi
+## Genel cerrahi
+Ameliyat öncesi hazırlık ve asepsi|~abomazum-op:hazırlık
+Aletler, iplik ve düğümler|~yara:dikiş
+Kanamayı durdurma
+Apse, fistül ve tümör cerrahisi
+Ameliyat sonrası bakım
+## Anestezi ve sedasyon
+Paravertebral ve epidural anestezi|anestezi
+Ksilazin ve sedasyon|sedatif
+Yerel anestezikler ve sinir blokajları|~anestezi:lidokain
+Genel anestezi
+Ameliyat sonrası ağrı kontrolü
+## Karın ameliyatları
+Abomazum deplasmanı ameliyatı|abomazum-op
+Rumenotomi|rumenotomi
+Rumen fistülü ve trokar|~timpani:trokar
+Bağırsak ve çekum ameliyatları
+Göbek fıtığı|fitik
+## Yumuşak doku
+Yara ve dikiş|yara
+Meme başı ameliyatı|meme-basi-op
+Kastrasyon|kastrasyon
+Boynuz köreltme|boynuz
+Perine onarımı ve Caslick
+İdrar yolu ameliyatları
+Rektum prolapsusu
+Yanık ve donma
+## Baş, boyun ve göğüs
+Çene kırıkları ve diş sorunları
+Yemek borusu cerrahisi
+Soluk borusu açma (trakeotomi)
+Perikard ve göğüs boşluğuna girişim
+# Göz hastalıkları
+## Göz
+Göz hastalıkları ve ameliyatı|goz
+Bulaşıcı göz iltihabı (pembe göz, IBK)|~goz:moraxella
+Silaj gözü (listeria kaynaklı)|~listeria:göz
+Göz kanseri (skuamöz hücreli karsinom)|~goz:tümör
+Kornea yaralanması ve yabancı cisim
+Katarakt ve doğuştan göz bozuklukları
+# Görüntüleme
+## Ultrason
+Ultrasonun temeli|us-temel
+Yumurtalık ultrasonu|us-yumurtalik
+Gebelik ultrasonu ve cinsiyet|us-gebelik
+Akciğer ultrasonu|us-akciger
+Rahim ultrasonu (doğum sonrası)
+Doppler ultrason|~us-yumurtalik:doppler
+Karın ve göbek ultrasonu
+## Röntgen ve diğerleri
+Röntgen: ayak, kırık ve eklem
+Radyasyon güvenliği
+Termal kamera
+Endoskopi
+# Klinik patoloji ve laboratuvar
+## Laboratuvar
+Kan alma ve tüpler|kan-alma
+Kan sayımı yorumu
+Biyokimya yorumu|~kan-alma:biyokimya
+Süt örneği ve kültür|sut-ornegi
+Dışkı muayenesi|diski
+İdrar muayenesi
+Rumen sıvısı muayenesi|~asidoz:ph
+Yavru atmada örnek|atik-ornek
+Antibiyogram okuma|antibiyogram
+PCR ve ELISA sonuçlarını okuma
+## Diğer örnek ve testler
+Karın ve göğüs sıvısı
+Eklem sıvısı ve beyin omurilik sıvısı
+Ahırda hızlı testler (BHB, laktat, Brix)|~ketozis:bhb
+Deri kazıntısı ve sürüntü alma
+Örnek paketleme ve laboratuvara gönderme|~nek-ornek:soğuk
+! Üreme
+# Üreme: fizyoloji ve jinekoloji
+## Temel
+Dişi üreme organları|>an-ureme
+Üreme hormonları|>fz-hormon
+Kızgınlık döngüsü|@dongu
+Folikül dalgaları|~fz-hormon:dalga
+Korpus luteum|@korpus-luteum
+Düvede ergenlik ve ilk tohumlama yaşı|~duve:tohumla
+Doğum sonrası yumurtalık faaliyetinin başlaması|~anostrus:doğum
+## Yumurtalık bozuklukları
+Anöstrus|anostrus
+Yumurtalık kistleri|kist
+Sessiz kızgınlık
+Gecikmiş ovulasyon ve anovulasyon
+Luteal yetersizlik
+Yumurtalık iltihabı ve yapışıklıklar
+Yumurtalık tümörleri
+## Rahim ve genital kanal hastalıkları
+Metritis ve endometritis|metritis
+Subklinik endometritis ve sitoloji
+Piyometra|piyometra
+Serviks iltihabı ve serviks bozuklukları
+Vajinitis ve vulvovajinitis
+İdrar ve hava birikmesi (ürovajina, pnömovajina)
+Yumurta kanalı hastalıkları
+Rahim yapışıklıkları ve apsesi
+## Gebelik
+Gebelik muayenesi|gebelik-muayene
+Gebeliğin tanınması|~fz-hormon:gebeliğin tanınması
+Erken embriyo ölümü|~repeat:erken embriyo
+İkiz gebelik|~us-gebelik:ikiz
+Freemartin|~anostrus:freemartin
+Yavru suyu artışı (hidrops)
+Vajina prolapsusu
+Yavru atma|yavru-atma
+Mumya ve masere yavru|mumya
+Uzamış gebelik
+Gebeliğin sonlandırılması
+## Döl verimi sorunları
+Döl tutmama (repeat breeder)|repeat
+Besleme ve döl verimi ilişkisi|mineral
+Sıcak stresinin üremeye etkisi|~sicak:gebe
+Doğuştan üreme organı bozuklukları
+# Suni tohumlama ve senkronizasyon
+## Kızgınlık ve zamanlama
+Kızgınlık takibi|kizginlik
+Aktivite ölçerler ve otomatik izleme|~kizginlik:adımsayar
+Tohumlama zamanı|zamanlama
+## Uygulama
+Sperma çözdürme|cozdurme
+Azot tankı bakımı ve payet saklama|~cozdurme:azot
+Pistole tekniği|pistole
+Derin boynuz içi tohumlama
+Cinsiyeti belirlenmiş sperma|cinsiyetli
+Tohumlama hataları ve tohumlayıcı değerlendirme
+## Senkronizasyon
+Senkronizasyon protokolleri|senkron
+Ovsynch ve Double-Ovsynch|~senkron:double
+Progesteronlu protokoller (PRID, CIDR)|~senkron:progesteron
+Düve protokolleri|~senkron:düve
+Yeniden senkronizasyon (Resynch)|~senkron:resynch
+# Embriyo transferi ve biyoteknoloji
+## Donör
+Embriyo transferi: genel akış|et
+Donör seçimi ve hazırlığı
+AMH ve folikül sayısı
+Süperovulasyon protokolleri ve FSH dozları|~et:fsh
+Folikül dalgasını başlatma yöntemleri
+Donörün tohumlanması|~et:tohumlama
+Yanıtsız ve sorunlu donör
+Yıkama sonrası donör bakımı ve tekrar aralığı
+## Embriyo toplama ve değerlendirme
+Uterus yıkama tekniği|@yikama
+Embriyo arama ve yıkama (IETS)|~et:yıkama kuralı
+Embriyo evreleri (1-9)|@morula
+Embriyo kalite sınıfları (1-4)|@kalite-1
+Döllenmemiş ve dejenere yumurta|@dollenmemis
+Ortamlar, sıvılar ve laboratuvar düzeni
+## Dondurma ve çözdürme
+Etilen glikol ile dondurma (doğrudan transfer)
+Gliserol ile dondurma
+Vitrifikasyon
+Embriyo çözdürme
+Payet doldurma, etiketleme ve tankta saklama
+## Alıcı ve transfer
+Alıcı seçimi ve eşleme|~et:taşıyıcı
+Transfer tekniği|@transfer
+Gebelik oranını etkileyen etkenler|~et:gebeliği
+ET sonuçlarını kaydetme ve değerlendirme
+ET ile bulaşma riski ve embriyo sağlığı|~et:bvd
+## OPU, IVF ve ileri teknikler
+OPU ve tüp embriyo (IVF)|opu
+OPU tekniği ve donör hazırlığı|~opu:opu
+Oosit olgunlaştırma, dölleme ve kültür|~opu:olgunlaştırma
+İri buzağı sendromu|~opu:iri buzağı
+Embriyodan biyopsi ve genomik test
+Embriyo cinsiyet belirleme
+Klonlama ve gen düzenleme
+# Erkek üremesi ve sperma üretimi
+## Boğa
+Genç boğada ergenlik ve gelişim
+Boğa üreme muayenesi|boga
+Testis ve epididim hastalıkları
+Penis ve prepusyum hastalıkları
+Kese bezi iltihabı (vezikülitis)
+Boğa kısırlığı ve cinsel isteksizlik
+Boğa bakımı ve beslemesi
+## Sperma
+Sperma muayenesi|sperma-muayene
+Sperma kusurları|@proksimal-damla
+Sperma alma (suni vajen, elektroejakülasyon)
+Sulandırma ve dondurma
+Bilgisayarlı analiz (CASA) ve kalite denetimi
+Cinsiyet ayırma teknolojisi
+Sperma istasyonu kuruluşu ve boğa karantinası
+# Doğum ve doğum sonrası
+## Doğum
+Normal doğum ve müdahale zamanı|normal-dogum
+Güç doğum ve geliş düzeltme|guc-dogum
+Yavru büyüklüğü uyumsuzluğu
+Rahim dönmesi|rahim-donmesi
+Rahim tembelliği (uterus atonisi)
+Serviksin açılmaması
+Fetotomi|fetotomi
+Sezaryen|sezaryen
+Doğumun başlatılması
+## Doğum sonrası
+Sonun atılamaması|sonun
+Uterus prolapsusu|prolapsus
+Uterusun toparlanması|@involusyon
+Perine ve vajina yırtıkları
+Doğum sonrası kanama
+Doğum felçleri (siyatik, obturator)|~yatan-inek:sinir
+Yeni doğan buzağının canlandırılması|~normal-dogum:solu
+! Zootekni ve besleme
+# Zootekni ve barınak
+## Irklar ve yetiştirme
+Sütçü ırklar (Siyah Alaca, Jersey, Montofon)
+Etçi ve kombine ırklar (Simental, Angus, Limuzin)
+Türkiye yerli ırkları
+Yaşa göre gruplama
+Besi sığırcılığı
+## Barınak
+Serbest duraklı ahır ve durak ölçüleri
+Yatak malzemeleri|~etken-yaklasim:yatak
+Havalandırma ve serinletme|~sicak:fan
+Buzağı ve düve barınağı
+Doğum ve hasta bölmesi|~ziyaretci:hasta bölmesi
+Gübre yönetimi
+Aydınlatma ve gün uzunluğu
+## Teknoloji
+Aktivite, geviş ve sıcaklık algılayıcıları|~kizginlik:adımsayar
+Sürü yönetim programları|~kayit:bilgisayar
+Otomatik buzağı besleme
+# Hayvan besleme
+## Yem bilgisi
+Yem analizini okuma (KM, HP, NDF, ADF)|~sagmal-rasyon:ndf
+Kaba yemler: yonca, mısır, saman|~silaj:mısır
+Dane yemler ve nişasta
+Protein yemleri ve korunmuş protein|~sagmal-rasyon:protein
+Yem hijyeni ve depolama
+Enerji ve protein gereksinimi
+Kuru madde tüketimi
+## Dönemlere göre
+Kuru dönem rasyonu|kuru-rasyon
+Geçiş dönemi|gecis
+Sağmal rasyonu|sagmal-rasyon
+Düve büyütme|duve
+Besi sığırı rasyonu
+Donör ve alıcı beslemesi
+## Yem ve katkılar
+Silaj ve kaba yem|silaj
+Yemlik yönetimi ve TMR|~sagmal-rasyon:yemlik
+Mikotoksinler|mikotoksin
+Su|su
+Protein ve süt üresi|~sagmal-rasyon:üre
+Yem katkıları (maya, tampon, koruyucu yağ)|~sagmal-rasyon:yağ
+## İzleme
+Kondisyon skoru|kondisyon
+Negatif DCAD|dcad
+Sıcak stresi|sicak
+Metabolik profil ve dışkı skoru|~kan-alma:metabolik profil
+## Beslenme hastalıkları
+Süt yağı düşüklüğü
+Vitamin ve mineral eksiklikleri|>mineral
+Rumen asidozu|>asidoz
+Obez inek ve yağlı karaciğer|>yagli-karaciger
+# Genetik ve ıslah
+## Değerlendirme
+Damızlık değeri|damizlik-deger
+Genomik test|genomik
+Genetik ilerleme|ilerleme
+Kalıtım derecesi ve seçim özellikleri|~damizlik-deger:kalıtım
+Dış görünüş (tip) puanlaması
+## Yetiştirme
+Boğa seçimi|boga-secimi
+Akraba yetiştirme|akrabalik
+Kalıtsal hastalıklar|kalitsal
+Melezleme|melezleme
+ET ile ıslah programı (MOET)|~ilerleme:embriyo
+Soy kütüğü ve verim kontrolü|~akrabalik:soy
+# İşletme ve ekonomi
+## Ekonomi
+Süt maliyeti ve yem gideri
+Açık gün maliyeti
+Hastalık maliyeti hesabı
+Tedavi mi, sürüden çıkarma mı?|~cikarma:maliyet
+Yatırım ve ekipman değerlendirme
+## Ekip ve eğitim
+İş akışı ve standart işlem basamakları (SOP)
+Ekip eğitimi ve saha denetimi
+İş sağlığı ve güvenliği
+! Sürü, gıda ve halk sağlığı
+# Sürü sağlığı ve epidemiyoloji
+## Göstergeler
+Üreme göstergeleri|gosterge-ureme
+Sağlık göstergeleri|gosterge-saglik
+Buzağı ve düve göstergeleri|gosterge-buzagi
+Kayıt tutma|kayit
+Sürüden çıkarma kararı|cikarma
+## Epidemiyoloji
+İnsidans ve prevalans
+Bulaşma yolları ve bulaşma zinciri
+Duyarlılık, özgüllük ve test seçimi
+Örnekleme: sürüden kaç hayvan alınır?
+Salgın araştırması
+Hastalıktan arındırma (eradikasyon) programları|~bvd:kalıcı
+## Aşı ve bağışıklık
+Bağışıklığın temeli|>bagisiklik
+Aşı tipleri|asi-tipleri
+Aşı programı kurma|asi-program
+Soğuk zincir ve uygulama|soguk-zincir
+Aşı neden tutmaz?|asi-basarisiz
+Gebe ineğe ishal aşısı|~asi-program:ishal
+Aşı reaksiyonları ve anafilaksi|~soguk-zincir:anafilak
+## Biyogüvenlik
+Karantina ve hayvan alımı|karantina
+Temizlik ve dezenfeksiyon|dezenfeksiyon
+Ziyaretçi, araç ve günlük akış|ziyaretci
+Kemirgen, kuş ve sinek kontrolü
+Ölü hayvanın uzaklaştırılması
+## Hayvan refahı
+Refah ölçütleri
+Hayvana yaklaşma ve tutma
+Nakil ve yolculuk|~hareket:nakil
+Ötenazi kararı ve yöntemi
+# Gıda hijyeni
+## Süt
+Sütün bileşimi ve kalitesi
+Somatik hücre ve bakteri sayısı sınırları|~hucre-takip:tank
+Antibiyotik kalıntı testleri|~ilac-kayit:test
+Süt soğutma, tank ve taşıma
+Pastörizasyon ve sütle geçen hastalıklar
+Süt ürünleri teknolojisine giriş
+## Et
+Kesim öncesi muayene
+Kesim sonrası et muayenesi
+Kesime sevk ve zorunlu kesim|~ilac-kayit:kesim
+Et kalitesi ve koyu et (DFD)
+Yan ürünler ve imha
+## Güvenlik sistemi
+HACCP ve izlenebilirlik
+Gıda kaynaklı enfeksiyonlar
+# Veteriner halk sağlığı
+## Halk sağlığı
+Zoonozlara genel bakış
+Çalışanların korunması (bruselloz, Q humması, şarbon)|~brusella:eldiven
+Tek Sağlık ve antibiyotik direnci
+Kist hidatik ve köpek kontrolü
+Çevre sağlığı ve atık yönetimi
+# Mevzuat, etik ve meslek
+## Mevzuat
+Reçete ve antibiyotik|recete
+İlaç kaydı ve kalıntı|ilac-kayit
+İhbarı mecburi hastalıklar|ihbar-mev
+Küpe, kayıt ve nakil|hareket
+Embriyo ve sperma üretimi mevzuatı
+Hayvan refahı mevzuatı
+## Etik ve meslek
+Veteriner hekimliği tarihi
+Mesleki etik ve hekim sorumluluğu
+Hayvan deneyleri ve etik kurul izni
+Çiftlik sahibi ve ekiple iletişim
+Mesleki terimler sözlüğü

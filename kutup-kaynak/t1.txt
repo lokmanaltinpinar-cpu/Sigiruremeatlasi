@@ -1,0 +1,864 @@
+@İskelet: omurga, göğüs kafesi ve leğen|Axial skeleton and pelvis
+>Muayene, iğne ve doğum için gereken işaret noktaları kemiklerdir.
+#Omurga
+|Bölüm|Sayı
+|Boyun|7
+|Sırt|13 (13 çift kaburga)
+|Bel|6
+|Kuyruk sokumu|5, kaynaşmış
+|Kuyruk|18-20
+#İşaret noktaları
+-Son kaburga ile bel omuru çıkıntıları: sol açlık çukuru
+-Bel-kuyruk sokumu aralığı: beyin omurilik sıvısı
+-Kuyruk sokumu-ilk kuyruk omuru aralığı: [[anestezi|alçak epidural]]
+#Leğen
+Kalça çıkıntısı ve oturak çıkıntısı arası çizgi, doğum yolu genişliği ve kondisyon puanında kullanılır.
+=anatgovde
+@Ön bacak kemik, eklem ve kasları|Forelimb
+>Sığırda köprücük kemiği yoktur: gövde, ön bacaklar arasında kasla asılıdır.
+#Kemik sırası
+Kürek, pazu, ön kol (radius, ulna), bilek, tarak (3. ve 4. kaynaşmış), iki parmak.
+#Eklem ve sorun
+|Yer|Sık sorun
+|Omuz|Radial sinir felci: dirsek düşer, ayak öne atılamaz
+|Bilek|Şişlik (kese), buzağıda kiriş kısalığı
+|Topuk ve parmak|Septik artrit, kırık
+#Ağırlık
+Ön bacaklar ağırlığın yaklaşık %55-60’ını taşır; yine de tırnak topallığı arkada sıktır, çünkü arka bacakta yük değişimi serttir.
+#Yatırırken
+Omuz altına kalın yumuşak zemin, alttaki ön bacak öne çekilir: radial siniri korur.
+=anaton
+@Arka bacak kemik, eklem ve kasları|Hindlimb
+>Yatan inekte hasarın çoğu buradadır: kalın kaslar, sıkışan sinirler.
+#Kemik sırası
+Leğen, uyluk, diz kapağı, kaval, topuk, tarak, iki parmak.
+#Kas ve sinir
+|Yapı|Hasarda ne görülür?
+|Siyatik|Topuk ve parmak bükülür, his azalır
+|Obturator|Bacaklar yana açılır
+|Peroneus|Topuk fazla açık, parmak üstüne basar
+|Tibial|Topuk düşer, parmak kalkar
+|Femoral|Diz kilitlenmez; zor çekilen buzağıda
+|Gastroknemius|Kopunca topuk yere iner
+#Diz eklemi
+Üç boşluğun bağlantısı hayvana göre değişir; eklem yıkamada önemlidir.
+#Kaslar
+Kas içi iğne için but kullanılmaz: et değeri ve siyatik sinir.
+=anatarka
+@Kafatası, çene ve boynuz|Skull, mandible and horn
+>Alın boşluğu altı aydan sonra boynuzun içine uzanır: geç boynuz kesimi sinüsü açar.
+#İşaret noktaları
+|Nokta|Kullanım
+|Göz ile boynuz arası kemik sırtı|Boynuz siniri bloğu
+|Çene açısı|Lenf yumrusu, tükürük bezi
+|Alt çene ön ucu|En sık kırık
+|Alın: göz-karşı boynuz çizgilerinin kesişimi|Ötenazi hedef noktası
+#Boynuz
+İlk 2 ayda tomurcuk deride serbesttir, sonra kafatasına tutunur: [[boynuz|köreltme]] bu dönemde yapılır.
+#Boşluklar
+Alın ve üst çene sinüsleri. Üst azı dişlerinin kökü sinüse yakındır; diş apsesi sinüzit yapar.
+=anatbas
+@Dişler ve dişten yaş tayini|Teeth and ageing by dentition
+>Üst çenede kesici diş yoktur; yerinde sert bir yastık bulunur.
+#Kalıcı kesicilerin çıkışı
+|Diş çifti|Yaklaşık yaş
+|1. (orta)|18-24 ay
+|2.|24-30 ay
+|3.|36-42 ay
+|4. (köşe)|42-48 ay
+Beş yaştan sonra aşınmaya bakılır; yem ve ırk etkiler.
+#Diş sayısı
+Süt 20, kalıcı 32.
+#Kullanım
+-Küpesiz ya da kaydı şüpheli hayvanda <b>yaklaşık</b> yaş
+-Kesimde 30 ay sınırının sahada yoklanması
+-Zayıflayan yaşlı inekte eksik ve aşınmış diş
+Resmî yaş, kayıt sistemindeki doğum tarihidir; diş tek başına kanıt değildir.
+=disyas
+@Ağız, dil, yutak ve yemek borusu|Mouth, pharynx and esophagus
+>Sığır otu dudakla değil diliyle alır; dili hasta olan aç kalır.
+#Yapı
+-Dil: uzun, güçlü, arkada kabarık; kabarıklığın önündeki çukur yara ve tahta dil yeridir
+-Tükürük: günde 100 litre ve üzeri, bikarbonatlı
+-Yutak: kesesi ve lenf yumruları apse yapabilir
+-Yemek borusu: yaklaşık 1 metre, boyunun <b>solunda</b>, çizgili kas
+#Sahada
+-Sondanın yeri boynun solunda ikinci bir boru gibi ele gelir
+-Cismin takıldığı yerler: yutak arkası, göğüs girişi, kalp üstü, diyafram
+-Yutak yaralanması: dozaj tabancası ve sert sonda; kötü koku, şişlik
+=anatbas
+@İnce ve kalın bağırsaklar|Small and large intestines
+>Yaklaşık 40-50 metre bağırsak, rumenin sağında bir torbanın (omentum) içinde durur.
+#Bölümler
+|Bölüm|Özellik
+|On iki parmak|Sağ açlık çukurunda ele gelir; ameliyatta ilk işaret
+|Boş bağırsak|Uzun, askının kenarında; düğümlenme
+|Kıvrım bağırsak|Çekuma açılır; paratüberkülozun yeri
+|Çekum|Kör ucu leğene bakar
+|Kalın bağırsak|Sarmal disk
+#Sahada
+-Karın ağrısında sağ açlık çukurundan girilir
+-Makattan normalde ince bağırsak halkası <b>ele gelmez</b>; geliyorsa anlamlıdır
+-Geçiş süresi rumenle birlikte 1,5-3 gündür: yem değişikliğinin izi dışkıda o kadar sonra görülür
+=anatkarin
+@Karaciğer, safra kesesi ve pankreas|Liver, gallbladder and pancreas
+>Rumen karaciğeri bütünüyle sağa iter: muayene yeri sağ 6-13. kaburgalar arasıdır.
+#Karaciğer
+-Yaklaşık 6-9 kg
+-Biyopsi ve ultrason: sağ 10-11. kaburga arası, kalça çıkıntısından dirseğe inen çizgi
+-Kenarı keskin olmalı; yuvarlaksa büyümüştür
+#Safra kesesi
+Sağ 9-11. kaburga arası; yemeyen inekte dolar ve büyür, hastalık değildir.
+#Pankreas
+On iki parmak bağırsağı ile kapı toplardamarı çevresinde; hastalığı seyrek, kelebek ve taş rastlanabilir.
+#Damar
+Kapı toplardamarı bağırsaktan gelen bakteriyi karaciğere taşır: rumenitis sonrası apsenin yolu. Arka ana toplardamar karaciğerin üst kenarından geçer.
+=anatkarin
+@Karın boşluğu ve karın zarı|Abdominal cavity and peritoneum
+>Omentum sığırın yangın battaniyesidir: deliği kapatır, peritoniti hapseder.
+#Katlar
+Deri, dış eğik kas, iç eğik kas, enine kas, karın zarı. Sol açlık çukurunda sırayla kesilir.
+#Açılınca
+|Taraf|Görülen
+|Sol|Rumen, dalak; sola kayan abomazum
+|Sağ|On iki parmak, omentum, bağırsak, çekum; çekince pilor
+#Göbek hattı
+Beyaz çizgi; meme toplardamarı iki yanındadır.
+#Karın zarı
+Kesildiğinde içeri hava girerken çıkan ses, boşluğa girildiğini gösterir. Yapışıklıkta ses olmaz.
+#Boşluk kese
+Omentum kesesi: bağırsaklar bu kesenin içinde, serbest sıvı en alttadır.
+=anatkarin
+@Burun, sinüsler, gırtlak ve soluk borusu|Upper airways
+>Sığırın hava yolu vücuduna göre dardır; küçük bir şişlik büyük zorluk yaratır.
+#Yapı
+-Burun ucu nemli ve serin olmalı; kuru burun ateş ya da su kaybı
+-Burun içi: alt geçitten sonda ve endoskop ilerler
+-Gırtlak: ses telleri, kapak; buzağıda difteri yeri
+-Soluk borusu: boynun ortasında, halkalar üstte tam kapanmaz
+-Sağ üst loba ayrı bir bronş: solunum hastalığının ilk tuttuğu yer
+#Sahada
+|İşlem|Yer
+|Derin sürüntü|Burun kanadından göz iç köşesine kadar
+|Trakeotomi|Boynun üst-orta üçte biri
+|Dinleme|Hırıltı en yüksek nerede duyuluyorsa darlık oradadır
+=anatgovde
+@Lenf düğümleri ve dalak|Lymph nodes and spleen
+>Beş düğümü elle bulabilen hekim, löykozu, theileriyozu ve tüberkülozu erken yakalar.
+#Yüzeydekiler
+|Düğüm|Yer|Büyürse
+|Çene altı|Çene açısı içi|Ağız, diş
+|Kulak altı|Çene eklemi altı|Göz, baş
+|Kürek önü|Omuz önünde, dikey|Theileriyoz, ön bacak
+|Kasık kıvrımı|Diz kapağı üstü|Löykoz, arka bölüm
+|Meme üstü|Memenin arkası|Mastitis, tüberküloz
+Normal: oynar, ağrısız, iki yanda eşit.
+#Dalak
+Solda, rumenin ön-üstüne yapışık, 7-13. kaburgalar altında. Babezyoz ve anaplazmozda büyür; <b>şarbonda siyah, çamur kıvamındadır: karkas açılmaz</b>.
+=anatgovde
+@Böbrek, idrar torbası ve idrar yolu|Urinary organs
+>Sığır böbreği üzüm salkımı gibi lobludur; sol böbrek rumenin itmesiyle ortaya sarkar ve <b>makattan ele gelir</b>.
+#Yapı
+-Sol böbrek: kol boyu ileride, orta hatta
+-Sağ böbrek: 12-13. kaburga altında, ultrasonla
+-Böbrek leğeni yoktur, kadehler vardır
+-Mesane: leğen tabanında, dolunca karna iner
+#İdrar kanalı
+|Dişi|Erkek
+|Kısa, 10-12 cm; çıkışının altında <b>kör kese</b>|Uzun, S kıvrımlı; taş burada takılır
+#Sahada
+Dişide kateteri parmakla kör keseyi kapatarak, üstünden ilerletin. Erkekte kateter mesaneye ulaşmaz: kanalın girintisi ve kıvrımı engeller.
+=anatlegen
+@Yumurtalık ve rahim damarları|Ovarian and uterine vessels
+>Luteoliz, gebelik muayenesi ve doğum kanaması aynı damarların öyküsüdür.
+#Damarlar
+|Damar|Önemi
+|Yumurtalık atardamarı|Rahim toplardamarına sarılır: prostaglandin doğrudan geçer, o taraftaki sarı cismi bitirir
+|Orta rahim atardamarı|Gebelikte büyür; yaklaşık 90-120. günden sonra titreşim (fremitus)
+|Vajina atardamarı|Güç doğumda yırtılırsa öldürücü kanar
+#Anlamı
+-Prostaglandin etkisi aynı taraftadır; embriyo <b>sarı cisim tarafına</b> konur ki sinyali yetişsin
+-Çift taraflı titreşim ikizi ya da ilerlemiş gebeliği düşündürür
+-Prolapsusta damar gerilir: ani hareket yırtabilir
+=anatlegen
+@Boğa üreme organları|Reproductive organs of the bull
+>Testisin işi serinlikle başlar: vücuttan 2-6 °C daha soğuk olmalıdır.
+#Sırasıyla
+|Organ|İş
+|Testis|Sperma ve testosteron
+|Epididim|8-14 gün olgunlaşma, kuyrukta depo
+|Sperma kanalı, ampulla|Taşıma
+|Kese bezleri|Sıvının çoğu; loblu, makattan ele gelir
+|Prostat, Cowper|Küçük
+|Penis|Lifli, S kıvrımlı; kas gevşeyince uzar
+#Serinletme
+Skrotum kası, ter bezleri ve damar yumağı. Ön üst bölümde yağ birikirse ısınır.
+#Ölçü
+Testis çevresi en geniş yerden şeritle; 15-24 ay arası değerler [[boga|boğa muayenesi]] sayfasında.
+=anatlegen,bogamuayene
+@Leğen ve doğum yolu ölçüleri|Pelvic and birth canal dimensions
+>Doğum yolu düz bir boru değildir: girişte dikey oval, sonra yukarı, sonra aşağı.
+#Geçiş
+-Yavrunun en geniş yeri kalçasıdır; leğen girişi dikey olduğundan yavruyu <b>45-90° çevirmek</b> kalça kilitlenmesini çözer
+-Çekme yönü: önce yatay, baş ve omuz çıkınca aşağı
+#Ölçme
+Düvede makattan leğen ölçer: yükseklik × genişlik. Bir yaşında yaklaşık 150-170 cm²; kesin eşik ırka göredir.
+#Sınırı
+Leğen alanı güç doğumu tek başına öngörmez; yavru ağırlığı daha etkilidir. Çok küçük olanları ayıklamak için işe yarar.
+#Yumuşama
+Doğumdan önceki 1-2 günde bağlar gevşer, kuyruk sokumu çöker: 24 saat içinde doğum işareti.
+=anatlegen,dogum
+@Beyin ve omurilik|Brain and spinal cord
+>Nerede sorusu, ne sorusundan önce gelir.
+#Bölge ve bulgu
+|Bölge|Hasarda
+|Ön beyin|Kör, dalgın, başını dayama, daire
+|Beyincik|Titreme, geniş basma; güç korunur
+|Beyin sapı|Dalgınlık, yüz felci, yutma güçlüğü, denge
+|Boyun omuriliği|Dört bacak
+|Göğüs-bel|Yalnız arka bacaklar
+|Kuyruk sokumu|Kuyruk, makat, mesane
+#Hızlı örnekler
+Ön beyin: polioensefalomalazi, kurşun, ketozis. Beyin sapı: [[listeria|listeriyoz]]. Beyincik: gebelikte BVD.
+#Omurilik nerede biter?
+Sığırda ilk kuyruk sokumu omurları hizasında; bu yüzden kuyruk başından yapılan epidural omuriliğe zarar vermez.
+=anatbas,anatgovde
+@Çevre sinirleri ve sinir blok noktaları|Peripheral nerves and block sites
+>Üç kemik noktası bilen, saha işlerinin çoğunu ağrısız yapar.
+#Bloklar
+|Blok|Yer|Ne uyuşur?
+|Boynuz siniri|Göz dış köşesi ile boynuz arası kemik sırtı altı|Boynuz
+|Göz çevresi (Peterson ya da dört nokta)|Göz çukuru|Göz, kapaklar
+|Paravertebral|T13, L1, L2 sinirleri|Açlık çukuru
+|Alçak epidural|Kuyruk sokumu-Co1 ya da Co1-Co2|Perine, vajina
+|Pudendal|Leğen içinden|Penis
+|Halka ya da damar içi|Bacak|Ayak
+#Başarı belirtisi
+Paravertebralde deri ısınır, sırt o yana bombeleşir; epiduralde kuyruk gevşer.
+#Dikkat
+Doz ve hacim: [[anestezi|anestezi sayfası]]. Yüksek epidural hayvanı yatırır.
+=anatbas,anatlegen
+@Göz ve kulak|Eye and ear
+>Sığır 330 dereceye yakın görür; göremediği yer burnunun önü ve kuyruğunun arkasıdır.
+#Göz
+-Göz bebeği yatay oval; damar tabakası yeşil-mavi parlar
+-Üçüncü göz kapağı iç köşede: yabancı cisim ve kanser yeri
+-Kornea: damarsız; yara iyileşirken kenardan damar ilerler
+-Gölge ve keskin ışık geçişinde durur, çünkü derinliği zor ayarlar
+#Kulak
+-Kulak kanalı L biçimli; akar ve mikoplazma iltihabı
+-Yüz siniri orta kulağın yanından geçer: kulak düşüklüğünün nedeni
+-Küpe yeri: iki kıkırdak kabartının arası, damarsız orta üçte bir
+#Davranış
+Arkadan sessiz yaklaşma tekmeyle biter: sesle haber verin, omuz hizasından girin.
+=anatbas
+@Deri, kıl ve bezler|Skin, hair and glands
+>Deri 6-8 mm kalınlığında bir organdır ve sığırın en büyük soğutucusudur.
+#Katlar
+Üst deri, alt deri, deri altı. Boyunda kalın, göbekte ince.
+#Bezler
+-Ter bezi: her kılın yanında; ırk farkı büyük, Zebu daha iyi terler
+-Yağ bezi: su geçirmezlik
+-Burun ucu bezleri: sürekli nem; izi parmak izi gibidir
+#Kıl
+İlkbaharda dökülür. Gecikme: bakır, çinko eksikliği, parazit, hastalık, fazla iç sıcaklık.
+#Sahada
+-Su kaybı: üst göz kapağı ya da boyun derisi kıvrımı 2 saniyeden uzun
+-Deri altı iğne: boyunda çadır yaparak
+-Siyah deri güneşi çok emer, beyaz deri yanar
+=memederi
+@Rektal muayenede ele gelen yapılar|Rectal palpation landmarks
+>Kolunuz bir haritadır: bileğe kadar leğen, dirseğe kadar rahim ve yumurtalık, omza kadar böbrek ve rumen.
+#Sırayla
+|Derinlik|Yapı
+|Bilek|Mesane, serviks (sert, halkalı)
+|Kol ortası|Rahim çatalı, boynuzlar, yumurtalık
+|Dirsek|Aort ve dalları, lenf düğümleri
+|Omuz, sol|Rumenin arka kesesi, sol böbrek
+|Omuz, sağ|Normalde boş
+#Anormal
+-Sağda gergin silindir: çekum; ince halkalar: tıkanma
+-Aort çatalında sert kitle: löykoz
+-Karında sert toplar: yağ nekrozu
+-Kaba, kumlu yüzey: peritonit
+#Kural
+Bol kaydırıcı, kısa tırnak, ıkınmada bekleme. Eldivende kan görünürse durun, parmakla yırtığı arayın.
+=muayene,anatlegen
+@Hücre yapısı ve bölünmesi|Cell structure and division
+>Hücreyi bilmek, ilacın ve dondurmanın neden işe yaradığını anlamaktır.
+#Parçalar
+|Parça|İş|Bizdeki karşılığı
+|Zar|Seçici geçiş|Dondurmada çatlayan yer
+|Çekirdek|DNA|Genomik test
+|Mitokondri|Enerji|Oosit kalitesi, sperm hareketi
+|Ribozom|Protein|Birçok antibiyotiğin bakterideki hedefi
+|Lizozom|Sindirim|İltihap hücresi
+#Bölünme
+-Mitoz: iki eş hücre; embriyonun ilk bölünmeleri
+-Mayoz: yarı sayıda kromozom (30); yumurta ve sperma
+#Sayı
+Sığırda 60 kromozom. Oosit mayozu doğumdan önce başlar, ovulasyondan hemen önce sürer, döllenmeyle tamamlanır.
+=embriyogel
+@Epitel ve bağ dokusu|Epithelium and connective tissue
+>Epitel kapıdır, bağ dokusu duvardır. Hastalık kapıdan girer, duvarda iz bırakır.
+#Epitel
+|Tip|Yer
+|Çok katlı yassı, sert|Deri, rumen, tırnak
+|Tek katlı silindir|Bağırsak, rahim
+|Kirpikli|Solunum yolu, yumurta kanalı
+|Değişken|Mesane
+#Bağ dokusu
+Kollajen dayanıklılık, elastin esneklik verir. Sonun atılması, plasentadaki kollajenin parçalanmasına da bağlıdır.
+#Yenilenme
+Bağırsak örtüsü 2-4 günde yenilenir: bu yüzden ishalli buzağıda süt kesilmez, beslenme iyileşmeyi hızlandırır. Rumen papillasının yeme uyumu 4-6 hafta alır.
+=anatkarin
+@Kas ve sinir dokusu|Muscle and nervous tissue
+>Üç kas türü, üç farklı denetim.
+#Kas
+|Tür|Yer|Denetim
+|İskelet|Hareket|İstemli, kalsiyuma duyarlı
+|Kalp|Kalp|Kendi ritmi; potasyum ve kalsiyum
+|Düz|Rahim, bağırsak, meme başı|Otonom, oksitosin
+#Hipokalsemide
+Üçü de etkilenir: yatma, zayıf kalp atımı, duran rumen, açık meme başı, kasılmayan rahim.
+#Sinir
+Hücre gövdesi, uzantı, kılıf. Ezilen sinir günde yaklaşık 1 mm ilerler: uzun bacakta düzelme aylar alır.
+#Yenilenme
+İskelet kası kısmen yenilenir, kalp kası yenilenmez: selenyum eksikliğinde kalp tutulursa kalıcıdır.
+=anatgovde
+@Kan hücreleri ve kemik iliği|Blood cells and bone marrow
+>Sığır kanını yaymada tanımanın anahtarı: küçük alyuvar, çok lenfosit, az nötrofil.
+#Hücreler
+|Hücre|Sığırda özellik
+|Alyuvar|5-6 µm, ortası az soluk; ömrü yaklaşık 130-160 gün
+|Nötrofil|Kanda birkaç saat kalır
+|Lenfosit|Çoğunluk
+|Trombosit|Küme yapar, sayım yanıltır
+#Kemik iliği yanıtı
+Kansızlıkta olgunlaşmamış alyuvar 3-5 günde çıkar; kanda bazofil noktalanma iyi yanıt göstergesidir. Yanıt yoksa yapım sorunu düşünün.
+#Parazit
+Alyuvar içinde Babesia, Theileria, kenarda Anaplasma; lenfositte Theileria şizontu.
+#Yayma
+İnce, hızla havada kurutulmuş, aynı gün boyanmış.
+=hemato
+@Rumen ve bağırsak duvarı|Rumen and intestinal wall
+>Rumen emer ama sümüksü örtüsü yoktur; aside karşı koruması incedir.
+#Rumen
+-Papilla: emilim yüzeyi; nişasta ve propiyonat, bütirat büyütür
+-Çok katlı yassı epitel; asitte kalınlaşır, birbirine yapışır (parakeratoz)
+-Bozulunca bakteri karaciğere geçer
+#Retikulum ve omazum
+Petek biçimi yabancı cismi tutar; omazum yaprakları su emer.
+#Abomazum
+Bezli; kat kat plikalar. Ülser genellikle alt bölümde.
+#Bağırsak
+|Yapı|Hastalık
+|Villus ucu|Rotavirüs, korona
+|Villus dibi (kript)|Salmonella, BVD; iyileşme uzun
+|Peyer plağı|BVD
+|Kıvrım bağırsak duvarı|Paratüberküloz: kalın, kıvrımlı
+=anatkarin
+@Karaciğer ve böbrek|Liver and kidney histology
+>İki organın da önemli bölümü kaybolmadan kan testleri bozulmaz.
+#Karaciğer
+-Lopçuk: çevresinde kapı alanı, ortasında toplardamar
+-Ortası oksijensizliğe duyarlı: kansızlık, kalp yetmezliği
+-Çevresi zehre duyarlı
+-Yağlanma önce orta bölgeden başlar
+#Böbrek
+-Yumak (glomerül): süzme; amiloid burada birikir
+-Kıvrımlı borucuk: geri emme; aminoglikozid, NSAİİ ve meşe burayı bozar
+-Toplayıcı: yoğunlaştırma
+#Sayılar
+Böbrek işlevinin yaklaşık üçte ikisi kaybolunca yoğunlaştırma, dörtte üçü kaybolunca kreatinin bozulur.
+=karaciger,idrarsis
+@Meme bezi dokusu|Mammary gland histology
+>Süt damlası bir alveolde doğar: tek kat salgı hücresi, çevresinde sıkan kas sepeti.
+#Birimler
+Alveol, lopçuk, lop, kanallar, sarnıç. Her lob birbirinden ayrıdır: enfeksiyon kendiliğinden komşu loba duvardan geçmez, sağımla taşınır.
+#Dönemler
+|Dönem|Doku
+|Gebeliğin son üçte biri|Alveoller çoğalır
+|Kuru dönem ilk 3-4 hafta|Eski hücreler ölür, yenilenir
+|Doğumdan önce 2-3 hafta|Ağız sütü yapımı
+#Kuru dönem kısaysa
+40 günün altında yenilenme eksik kalır; sonraki verim düşebilir.
+#Mastitisten sonra
+Ölen alveolün yerini bağ dokusu alır: sert, az süt veren lob. Bu kayıp o laktasyonda geri gelmez.
+=mast
+@Rahim duvarı ve karunkül|Uterine wall and caruncles
+>Rahimde 75-120 karunkül vardır ve doğuştan belirlidir: yırtılanın yerine yenisi gelmez.
+#Katlar
+İç örtü (bezler ve karunkül), iki kat kas, dış zar.
+#Bezler
+İlk haftalarda embriyoyu “rahim sütü” besler: embriyo yaklaşık 3 hafta bağlanmadan yaşar.
+#Döngüde
+|Dönem|İç örtü
+|Östrojen|Ödemli, parlak; ultrasonda koyu kıvrımlar
+|Progesteron|Bezler salgılar
+#Doğum sonrası
+Karunkül 12 günde ölür ve dökülür, örtü 25-30 günde kapanır, derin onarım 6-8 hafta sürer. Erken yıkama ve transfer için uygun dönem bu onarımdan sonradır.
+=uterus,plasenta
+@Yumurtalık ve folikül dokusu|Ovarian histology
+>Her yumurta bir hücre ordusunun içinde büyür; ordu zayıfsa yumurta da zayıftır.
+#Folikül basamakları
+|Folikül|Çap|Süre
+|İlkel|0,03 mm|Yıllarca bekler
+|Birincil-ikincil|0,2 mm’ye kadar|Aylar
+|Boşluklu (antral)|0,3 mm ve üzeri|Yaklaşık 40 gün
+|Seçilen|8,5 mm|Dalgada gün 3
+|Ovulasyon|15-20 mm|
+#Hücreler
+Granüloza östrojen yapar, teka ona hammadde verir; ikisi sarı cisme dönüşür. 
+#Uygulamada
+Oosit büyümeye aylar önce başladığından doğum sonrası hastalık ve sıcak, 2-3 ay sonraki embriyo kalitesine yansır. OPU 2-8 mm folikülleri hedefler.
+=embriyogel
+@Testis ve sperma kanalcıkları|Testis and seminiferous tubules
+>Bugünkü sperma iki ay önce yapılmaya başlandı.
+#Yapı
+-Kanalcık: sperm hücreleri ve Sertoli hücresi
+-Arada Leydig hücresi: testosteron
+-Sertoli sayısı ilk aylarda belirlenir; testis boyunun üst sınırını koyar
+#Takvim
+|Basamak|Süre
+|Sperm yapımı|Yaklaşık 61 gün
+|Epididimde olgunlaşma|8-14 gün
+#Isı hasarı
+Ateş ya da sıcaktan 2 hafta sonra kusurlar artar, 3-6 haftada en kötü, 8-10 haftada düzelir.
+#Kusurun anlamı
+Baş kusuru testisten, damlacık olgunlaşmadan, kıvrık kuyruk epididim ya da soğuk şokundan gelebilir. Ayrıntı: [[sperma-muayene|sperma muayenesi]].
+=spermdondur
+@Tırnak ve deri|Claw and skin histology
+>Tırnak, sertleşmiş deridir. Canlı tabaka (korium) ile boynuz arasındaki bağ zayıflarsa kemik çöker.
+#Katlar
+Dış boynuz, üreten epitel, korium (damar, sinir), ökçede yağ yastığı, uç kemik.
+#Lezyonun kökeni
+-Doğum çevresinde bağ gevşer, kemik hafifçe iner
+-Zayıflayan inekte yağ yastığı incelir
+-Korium ezilir: 6-8 hafta sonra taban kanaması, ardından [[taban|ülser]]
+#Büyüme
+|Yer|Hız
+|Duvar|Ayda 5 mm
+|Taban|Ayda 3-5 mm
+Kalınlık 5-7 mm’nin altına inmemeli.
+#Beslenme
+Çinko, biyotin, kükürtlü amino asit boynuz kalitesini etkiler; etkisi aylar sonra zeminde görülür.
+=topal
+@Yumurta ve sperma oluşumu|Gametogenesis
+>Dişi sermayesiyle doğar ve harcar, erkek her gün yeniden üretir.
+#Karşılaştırma
+|Konu|Yumurta|Sperma
+|Başlangıç|Yavruyken|Ergenlikte
+|Sayı|Doğumda 100-150 bin folikül|Günde milyarlarca
+|Mayoz|Yıllarca durur, LH ile sürer|Kesintisiz
+|Sonuç|1 büyük hücre, 2 küçük cisim|4 sperm
+#Uygulamadaki karşılığı
+-FSH, zaten büyümüş foliküllerin ölmesini önler; rezervden yenisini çıkarmaz
+-Ovulasyondan yaklaşık 24-30 saat önceki LH dalgası yumurtayı uyandırır; erken alınan yumurta olgunlaştırma ister (IVF)
+-Gebelikte aç kalan annenin kızında folikül sayısı düşük olabilir
+=embriyogel
+@Döllenme|Fertilization
+>Binlercesi yola çıkar, kanalda birkaç yüz kalır, biri girer. Zar o an kapanır.
+#Yolculuk
+|Süre|Olay
+|Dakikalar|Birkaç sperm kanala itilir, genellikle dölleyemez
+|6-8 saat|Kanal girişinde depo
+|8 saat|Kapasitasyon: dölleme yeteneği
+|Ovulasyon|Depodan salınma
+#Ömür
+Sperm kanalda yaklaşık 24-30 saat, yumurta ise 8-12 saat (en iyi ilk 6-10) canlıdır. <b>Sperm yumurtayı beklemelidir.</b>
+#Çok sperm girmesi
+Yaşlanmış yumurtada artar ve embriyo ölür: geç tohumlamanın bedeli.
+#Oran
+Düvede döllenme yaklaşık %90; yüksek verimli inekte daha düşük, sıcakta belirgin azalır.
+=tohum,embriyogel
+@Embriyonun uzaması ve yerleşmesi|Conceptus elongation and implantation
+>Bir haftada noktadan ipliğe: gebeliğin en çok kaybolduğu dönem.
+#Takvim
+|Gün|Olay
+|7-8|Blastosist
+|9-10|Zonadan çıkış
+|12-14|Oval, sonra tüp
+|16-17|İplik, 10 cm ve üzeri; interferon tau en yüksek
+|19-22|Rahme tutunma başlar
+|28-35|İlk plasentomlar
+#Kritik an
+15-17. günde interferon tau yeterli değilse prostaglandin salınır, sarı cisim biter, inek kızgınlığa döner.
+#Uzamayı destekleyenler
+Erken yükselen progesteron, sağlıklı rahim bezleri. Laboratuvarda embriyo uzamaz: rahim salgısı zorunludur.
+#Alıcı seçimine yansıması
+Transfer günü sarı cisim ve eşzamanlılık bu iletişimin ön koşuludur.
+=ivm1,ivm2
+@Organ taslaklarının oluşumu|Organogenesis
+>20-45. günler arası her organın temeli atılır; kusur yapan etkenler en çok burada vurur.
+#Takvim
+|Gün|Gelişen
+|14-16|Üç hücre tabakası
+|20-22|Sinir borusu, kalp atımı başlar (ultrasonda 24-26. günden sonra)
+|25-28|Bacak tomurcukları
+|30-35|Göz, yüz
+|43-45|Parmaklar; embriyodan fetüse geçiş
+|55-60|Dış cinsiyet: genital tüberkül yeri
+#Kaynaklandıkları tabaka
+Dış: deri, sinir. Orta: kas, kemik, kalp, böbrek, üreme. İç: bağırsak, akciğer, karaciğer.
+#Dikkat
+İlk iki ayda gereksiz ilaç ve aşıdan kaçının; [[gebelikte-ilac-kullanimi|gebelikte ilaç]].
+=embriyogel
+@Gelişim bozuklukları (teratoloji)|Teratology
+>Kusurun türünden çok <b>gebeliğin kaçıncı gününde</b> olduğu neden hakkında ipucu verir.
+#Nedenler
+|Neden|Örnek
+|Virüs|BVD beyincik, Schmallenberg eklem ve omurga
+|Bitki|Acı bakla (40-70. gün) bükük bacak
+|İlaç|Bazı benzimidazoller ilk haftalarda
+|Eksiklik|Manganez, iyot, A vitamini
+|Kalıtım|[[kalitsal|Kalıtsal hastalıklar]]
+|Fiziksel|Aşırı erken makat muayenesinde bağırsak kapalılığı tartışmalıdır
+#Araştırma
+-Kaç buzağı, aynı boğa mı, aynı dönem mi?
+-Annelerin 20-150. gününde ne oldu: yem, hastalık, hareket
+-Emmemiş buzağı kanı ve beyin örneği
+#Kayıt
+Kusurlu her buzağının fotoğrafı ile boğa, donör ve alıcı numarasını birlikte saklayın.
+=genel,embriyo
+@Kan hücreleri ve pıhtılaşma|Blood and hemostasis
+>Erişkin inekte canlı ağırlığın yaklaşık %7-8’i kandır: 600 kg’da 40-48 litre.
+#Görevler
+Oksijen, savunma, ısı, tampon, taşıma.
+#Pıhtılaşma
+|Basamak|Test
+|Damar kasılması, trombosit tıkacı|Trombosit sayısı, kanama süresi
+|İç yol|APTT
+|Dış yol|PT; fare zehirinde ilk uzayan
+|Eritme|D-dimer
+Kalsiyum gereklidir: EDTA ve sitrat onu bağladığı için tüpteki kan pıhtılaşmaz.
+#Kan verme
+Sağlıklı vericiden canlı ağırlığın %1-1,5’i alınabilir (600 kg’da 6-9 litre). Sığırda 11 kan grubu sistemi vardır; ilk nakil genellikle çapraz testsiz yapılabilir.
+=hemato
+@Kalp döngüsü ve tansiyon|Cardiac cycle and blood pressure
+>Dinlerken sayı, ritim, şiddet, ek ses: dört soru.
+#Sayılar
+Erişkinde dinlenme nabzı dakikada 48-84; buzağıda 100-140. 100 üzeri süren nabız ağır hastalık göstergesidir.
+#Sesler
+|Ses|Yorum
+|Çalkalama, makine|[[rpt|Yabancı cisim perikarditi]]
+|Üfürüm|Endokarditis, buzağıda kalp deliği; kansızlıkta hafif
+|Düzensiz|Karıncıklanma; mide sorunu ve elektrolit düzelince geçebilir
+|Zayıf, hızlı|Hipokalsemi, perikard sıvısı
+#Boyun damarı
+Baş normal duruştayken alt üçte birin üstünde dolgunluk ve vurum sağ kalp sorununa işaret eder.
+#Elektrolit
+Yüksek potasyum kalbi yavaşlatır; kalsiyum hızlı verilirse ritmi bozar.
+=muayene
+@Solunum ve gaz değişimi|Respiration and gas exchange
+>Sığır akciğeri küçük, yedeği azdır; bu yüzden solunum hastalığı hızlı yıkar.
+#Sayılar
+Erişkinde dinlenirken dakikada yaklaşık 15-35, sıcakta 60 ve üzeri. Karın-göğüs birlikte çalışmalı.
+#Özellikleri
+-Lopçuklar arası kalın bağ dokusu: iltihap mermer deseni verir, amfizem araya hava doldurur
+-Komşu alveoller arası bağlantı az: tıkanan bölge söner
+-Oksijen azalınca damarlar güçlü kasılır: yüksek rakımda göğüs ödemi
+#Gaz dengesi
+Hızlı soluma karbondioksiti atar: sıcakta alkaloz, sonra bikarbonat kaybı.
+#Sahada
+Sayıyı hayvan sizi fark etmeden, açlık çukurundan bir dakika izleyerek alın.
+=muayene
+@Abomazum ve bağırsakta sindirim|Abomasal and intestinal digestion
+>Rumeni geçen protein ve yağ burada emilir; ineğin aldığı proteinin yarıdan çoğu aslında rumen mikrobudur.
+#Abomazum
+pH 2-3; sürekli salgı. Kalsiyum düşüklüğü, uçucu asit ve endotoksin hareketini yavaşlatır, gaz birikir: [[abomazum|kayma]].
+#İnce bağırsak
+|Besin|Ne olur?
+|Protein|Amino asit olarak emilir
+|Nişasta|Sınırlı; fazlası kalın bağırsağa geçer
+|Yağ|Emilir, doğrudan süte gider
+#Kalın bağırsak
+Su ve mineral emilimi, ikinci mayalanma. Fazla nişasta gelirse köpüklü, asit dışkı.
+#Dışkıyı okuma
+Tane görünmesi, mukus ipliği, köpük: rasyon ve geçiş hızını sorgulayın.
+=rumenf
+@Buzağıda yemek borusu oluğu ve rumen gelişimi|Esophageal groove and rumen development
+>Emme refleksi sütü rumenden atlatıp abomazuma indirir. Rumeni büyüten ise süt değil, <b>yemdir</b>.
+#Oluğu kapatan
+Emme, biberon, alışılmış saat, sıcaklık, süt proteini. Sonda ile bu olmaz: süt rumene gider, oradan abomazuma geçer (ağız sütünde kabul edilebilir).
+#Rumen gelişimi
+|Yaş|Durum
+|Doğum|Abomazum en büyük mide
+|2-3 hafta|Yem yemeye başlar
+|6-8 hafta|Papillalar gelişir
+|3-4 ay|Erişkin oranına yakın
+#Ne geliştirir?
+-Başlangıç yemindeki nişastadan oluşan bütirat ve propiyonat
+-Serbest temiz su: içilen sütün suyu rumene gitmez
+-Az miktarda kıyılmış iyi ot kas ve geviş için
+#Sütten kesme ölçütü
+Üç gün üst üste 1-1,5 kg başlangıç yemi.
+=rumenf,duve
+@Karaciğerin görevleri|Functions of the liver
+>Sütçü inekte en çok çalışan organ: günde 2-3 kg glikozu o yapar.
+#Görevler
+|Görev|Bozulunca
+|Glikoz yapma|Ketozis
+|Yağ asidini yakma, taşıma|Yağlı karaciğer
+|Amonyağı üreye çevirme|Sinir belirtisi
+|Albümin, pıhtılaşma proteinleri|Ödem, kanama
+|Zehir ve hormon temizliği|Progesteron hızla yıkılır
+|Safra|Yağ emilimi, ışığa duyarlılık
+#Üremeye etkisi
+Çok yiyen ineğin karaciğerinden geçen kan artar, progesteron ve östradiol hızlı temizlenir: kızgınlık kısa, erken embriyo desteği zayıf olabilir.
+#Koruma
+Kuru dönemde 3-3,25 kondisyon, yemlikte süreklilik, ani kilo kaybını önleme.
+=karaciger
+@Yem tüketimini düzenleyenler|Regulation of feed intake
+>İnek iki nedenle yemeyi bırakır: rumeni dolmuştur ya da karaciğeri “yeter” der.
+#Denetim
+|Dönem|Sınırlayan
+|Taze inek|Hormon, yağ yıkımı, iltihap
+|Yüksek verim|Rumen doluluğu (lif)
+|Geç dönem|Enerji doygunluğu
+#Azaltanlar
+Sıcak, kirli su, bozuk silaj, kalabalık yemlik, ağrı, asidoz, hipokalsemi.
+#Artıranlar
+-Günde 21 saat ve üzeri yem bulunması; sık itme
+-Başına 60-75 cm yemlik (taze ve yakın dönemde 75)
+-Başına en az 10 cm suluk
+-İlk yavrulayanları ayrı grup
+#Erken uyarı
+Doğumdan önceki iki haftada yeme süresi azalan ineklerde metritis ve ketozis daha sık görülür.
+=besihtiyac
+@Böbreğin çalışması|Renal function
+>Böbrek kanı süzer, sonra süzdüğünün %99’unu geri alır. İneğin idrarı günde 10-20 litredir.
+#Görevler
+Su ve tuz dengesi, asit atılımı, üre ve kreatinin, D vitaminini etkinleştirme, alyuvar yapımını uyarma.
+#Bozulma yeri
+|Yer|Örnek|Bulgu
+|Önce|Su kaybı, şok|Yoğun idrar, üre yüksek
+|Böbrek|Piyelonefrit, meşe, aminoglikozid, amiloid|Yoğunluk düşük, protein
+|Sonra|Taş, yırtık|İdrar yok, potasyum yüksek
+#Sığırda fark
+Ürenin bir bölümü rumene döner; bu yüzden böbrek hastalığında <b>kreatinin üreden daha güvenilirdir</b>.
+#Koruma
+NSAİİ ve aminoglikozid vermeden önce sıvı açığını kapatın.
+=idrarsis
+@Su ve elektrolit dengesi|Water and electrolytes
+>Sağmal inek günde 80-150 litre su içer; bir öğün susuzluk sütü aynı gün düşürür.
+#Ana elektrolitler
+|Elektrolit|Yaklaşık değer|Düşünce/yükselince
+|Sodyum|135-150 mmol/l|Düşük: ishal; yüksek: susuzluk
+|Potasyum|4-5,5|Düşük: yemeyen inek, güçsüzlük; yüksek: asidozlu buzağı, kalp
+|Klorür|95-110|Düşük: abomazum tıkanması, kayma
+|Kalsiyum|2,1-2,6|[[fz-kalsiyum|Kalsiyum dengesi]]
+Laboratuvarınızın aralığını kullanın.
+#Su kaybı
+|%|Bulgu
+|5|Hafif, göz parlaklığı azalır
+|8|Göz çökük, deri kıvrımı 2-4 saniye
+|10-12|Yatma, soğuk uçlar
+#Hesap
+Açık (litre) = ağırlık (kg) × yüzde. 45 kg buzağıda %8: 3,6 litre; üstüne günlük gereksinim ve süren kayıp eklenir.
+=biyokim
+@Asit-baz dengesi|Acid-base balance
+>Basit ezber: erişkin inek çoğunlukla <b>alkaloza</b>, ishalli buzağı <b>asidoza</b> gider.
+#Dört tablo
+|Bozukluk|Örnek|Yaklaşım
+|Metabolik asidoz|İshalli buzağı, rumen asidozu|Bikarbonat, sıvı
+|Metabolik alkaloz|Abomazum kayması, iştahsızlık|Klorürlü sıvı, potasyum
+|Solunumsal asidoz|Zor doğan buzağı, ağır pnömoni|Havalandırma; bikarbonat ikinci planda
+|Solunumsal alkaloz|Sıcakta hızlı soluma|Serinletme
+#Sahada buzağı asidozu
+Ayakta ama sendeleyen: hafif; emmiyor: orta; yatıyor, tepkisiz: ağır. Klinik derece, kan gazı yoksa karar verdirir: [[ishal|sıvı tedavisi]].
+#Yapmayın
+Alkalozlu erişkine bikarbonat ya da magnezyum hidroksit vermeyin; tabloyu ağırlaştırır.
+=biyokim
+@Isı düzenlenmesi|Thermoregulation
+>Sütçü ineğin rahat aralığı yaklaşık 0-20 °C’dir: soğuğu sever, sıcağı sevmez.
+#Isı kaynakları
+Rumen mayalanması ve süt yapımı; 40 litre veren inek, kurudakinin iki katına yakın ısı üretir.
+#Isı atma
+|Yol|Ne zaman işe yarar?
+|Işıma, hava akımı|Hava, deriden serinken
+|Değme|Serin, ıslak kum
+|Buharlaşma|Sıcakta tek yol; nem yüksekse zayıflar
+#Belirti
+Solunum 60’ın üzerinde, yatma süresi azalır, vücut ısısı 39 °C’yi aşar.
+#Gece
+Gündüzün ısısı gece atılır. Gece 21-22 °C’nin altına inmiyorsa ertesi gün sıcak stresi ağırlaşır: fan gece de çalışmalı.
+#Buzağı
+Yenidoğanın rahat aralığı 15-25 °C; kış soğuğunda ek süt gerekir.
+=havalandir
+@Sinir iletimi ve refleksler|Nerve conduction and reflexes
+>Refleks, devrenin sağlam olduğunu; bilinçli tepki, beynin haber aldığını gösterir.
+#Muayenede
+|Refleks|Normal|Kaybı
+|Tehdit|Göz kırpar; buzağıda 1 haftadan sonra|Körlük, yüz siniri, beyincik
+|Göz kapağı|Dokununca kapanır|Yüz siniri, derin anestezi
+|Işık|Göz bebeği daralır|Göz, görme siniri
+|Geri çekme|Ayağı çeker|Çevre siniri, omurilik
+|Makat|Büzülür|Kuyruk sokumu
+|Emme|Buzağıda güçlü|Asidoz, septisemi
+#İletim
+Kas-sinir kavşağında asetilkolin salınır; kalsiyum gerekir. Botulizm salınımı durdurur (gevşek felç), organofosfor yıkımını engeller (aşırı uyarı), tetanoz frenleri söker (sertlik).
+=toksper
+@Kas çalışması|Muscle function
+>Kas üç şeye bakar: enerji, kalsiyum, kan akımı. Yatan inekte üçü de bozulur.
+#Kasılma
+Sinir uyarısı, kalsiyum salınması, liflerin kayması; gevşemek için de ATP gerekir. ATP bitince kas kilitlenir: ölü katılığı.
+#Yatan inekte
+600 kg ağırlık alttaki budu ezer: 6 saatten sonra kan akımı bozulur, kas şişer, ölür. Bu yüzden:
+-Derin yumuşak altlık (kum, toprak)
+-<b>3-4 saatte bir</b> öbür yana çevirme
+-CK izlemi: yüksek ve artıyorsa beklenti düşer
+#Kesim öncesi
+Stresle glikojen biter, et asitleşemez: koyu, sert, kuru et (DFD).
+#Besin
+Selenyum ve E vitamini kas zarını oksitlenmeden korur.
+=ustbacak
+@Tiroit, böbrek üstü ve pankreas hormonları|Thyroid, adrenal and pancreatic hormones
+>Üreme hormonları orkestraysa, bunlar elektrik ve yakıttır.
+#Hormonlar
+|Hormon|İş|Sahadaki karşılığı
+|T3, T4|Metabolizma hızı|İyot eksikliği: guatrlı, tüysüz, zayıf buzağı
+|Kortizol|Stres, glikoz|Doğumu başlatır; fazlası bağışıklığı baskılar
+|Aldosteron|Sodyum tutma, potasyum atma|Yemeyen inekte potasyum kaybı
+|Adrenalin|Kaç-savaş|Süt indirmeyi durdurur
+|İnsülin|Glikozu dokuya sokar|Doğum çevresinde direnç: glikoz memeye gider
+|Glukagon|Karaciğerde glikoz yapımı|Ketozise karşı
+#İnsülin direnci
+Erken sağmalda olağandır; aşırı yağlı inekte abartılıdır: yağ yıkımı artar, [[yagli-karaciger|karaciğer yağlanır]].
+#Meme
+Meme, glikozu insülinsiz alır: süt, ineğin kendisinden önce gelir.
+=besihtiyac
+@Büyüme hormonu ve IGF-1|Growth hormone and IGF-1
+>Doğumdan sonra büyüme hormonu yüksek, IGF-1 düşüktür. Bu kopukluk süte enerji, yumurtalığa bekleme getirir.
+#Nasıl?
+-Enerji açığında karaciğer büyüme hormonuna yanıt vermez, IGF-1 düşer
+-Büyüme hormonu yağı çözer, glikozu memeye ayırır
+-IGF-1 düşükken folikül LH’ye az yanıt verir, östrojeni yetmez: ilk ovulasyon gecikir
+#Düzelme
+Enerji dengesi toparlanınca, çoğu inekte 4-10. haftalarda IGF-1 yükselir; gebelik şansı da artar.
+#Buzağıda
+İyi süt ve ağız sütü IGF-1’i yükseltir, meme dokusu ve bağırsak gelişir.
+#Not
+Yapay büyüme hormonu (bST) AB’de yasaktır; Türkiye’deki durumu mevzuattan doğrulayın.
+=rahimbag,besihtiyac
+@Stres fizyolojisi|Stress physiology
+>Kısa stres korur, süren stres çürütür.
+#İki dalga
+|Dalga|Süre|Etki
+|Adrenalin|Saniye-dakika|Nabız, süt tutma, kaçma
+|Kortizol|Dakika-saat|Glikoz, bağışıklığın baskılanması
+#Üremede
+Kortizol LH dalgasını geciktirir ya da bastırır: ovulasyon kayar. Kritik anlar: tohumlama öncesi 2 gün, FSH programı, transferden sonraki ilk 2 hafta.
+#Sık stres kaynakları
+Grup değiştirme, kalabalık, sıcak, ağrı ve topallık, kaba tutma, gürültü, uzun kilitte bekletme.
+#Uygulama
+-Tedavi ve tohumlamada kilit süresi 1 saati, günlük toplam 2-3 saati geçmesin
+-Transferden sonraki 3-4 haftada alıcının grubu, rasyonu, yeri değiştirilmesin
+-Sakin yürüyen ekip, sopasız ve bağırmadan
+=refah
+@Boğada üreme fizyolojisi|Male reproductive physiology
+>LH testosteronu, FSH sperma yapımını besler; gerisini serinlik tamamlar.
+#Hormon zinciri
+GnRH, LH ve FSH; Leydig testosteron, Sertoli inhibin. Dışarıdan verilen testosteron bu zinciri kapatır ve <b>sperma yapımını azaltır</b>.
+#Üretim
+Olgun boğada günde gram testis başına yaklaşık 12 milyon; testisi büyük boğa daha çok üretir.
+#Ejakülat
+|Ölçü|Yaygın aralık
+|Hacim|4-10 ml
+|Yoğunluk|0,8-1,5 milyar/ml
+#Sıklık
+Sık alım depoyu boşaltır ama üretimi artırmaz; uzun dinlenme yaşlı ve kopuk başlı sperm biriktirir. İlk ejakülatta gerekirse ikinciyi bekleyin.
+#Mevsim
+Yaz ortası ateş ya da sıcaklığın izi eylül-ekim spermasında görülür.
+=bogamuayene
+@Doğumun başlaması|Initiation of parturition
+>Doğum gününü inek değil, buzağı belirler; saatini ise kısmen inek.
+#Zincir
+Yavrunun böbrek üstü bezi kortizol salar; plasenta progesteronu östrojene çevirir; prostaglandin sarı cismi bitirir; rahim oksitosine duyarlı olur.
+#Evreler
+|Evre|Süre|İşaret
+|1. Açılma|2-6 saat, düvede uzun|Huzursuzluk, kuyruk kaldırma
+|2. Çıkış|0,5-2 saat|Su kesesi, ıkınma
+|3. Zarların atılması|12 saat içinde|
+#Belirteçler
+Progesteron doğumdan yaklaşık 24-36 saat önce düşer. Vücut ısısı son 24 saatte 0,3-0,5 °C azalır. Kuyruk sokumu bağları gevşer.
+#Neden önemli?
+Hipofizi gelişmemiş yavruda sinyal yoktur: gebelik uzar. Kortizon ve prostaglandin iğnesi bu zinciri taklit eder.
+=dogum,uzamis
+@Laktasyon eğrisi|Lactation curve
+>Doruktaki her fazladan 1 litre, laktasyon boyunca yaklaşık 200 litre demektir.
+#Biçim
+|Dönem|Gün|Özellik
+|Yükselme|0-60|Hücre etkinliği artar
+|Doruk|40-70|Yem tüketimi geriden gelir
+|Azalma|Sonrası|Ayda %5-8; ilk yavrulayanda %3-5
+#Eğriyi okuma
+-Düşük doruk: geçiş dönemi, kondisyon, düve büyüklüğü
+-Hızlı düşüş: mastitis, rasyon, gebelik, sıcak
+-Çift tepe: ilk ayda hastalık
+#Süreklilik
+İlk yavrulayanın doruğu, yaşlı ineğinkinin yaklaşık %75-80’i olmalı; altındaysa düve yetiştirmeyi sorgulayın.
+#Üreme
+Sürekliliği iyi ineklerde biraz uzun bekleme süresi ekonomik olabilir; karar [[gosterge-ureme|sürü göstergeleri]] ve genetik değere göre verilir.
+=besihtiyac
+@Normal sığır davranışları|Normal cattle behaviour
+>Normali bilmeyen anormali göremez. Günde on dakika, hayvanlar sizi unutana kadar izleyin.
+#Normal
+-Yatınca baş hareketi için önde boşluk arama; öne atılarak kalkma
+-Yatanların yarısı geviş getirir
+-Doğuma yakın gruptan ayrılma
+-Kızgınlıkta çene dayama, atlama, huzursuzluk
+-Buzağıda oyun koşusu: iyi beslenmenin işareti
+#Kaçış alanı
+Hayvanın hareket etmeye başladığı uzaklık. Sınırında çalışın; omuz hizası denge noktasıdır: arkasından girerseniz ileri, önünden girerseniz geri gider.
+#Öğrenme
+Ağrılı işlemi yapanı ve yeri aylarca hatırlar. İlk sağımhane deneyimi düvenin sonraki davranışını belirler.
+=refah
+@Yatma, yeme ve geviş süreleri|Time budget
+>İneğin günü 24 saat ve doludur: yatmadan çalınan saat sütten ve ayaktan ödenir.
+#Günlük bütçe
+|İş|Saat
+|Yatma|12-14
+|Yeme|3-5,5 (9-14 öğün)
+|Geviş|7-10
+|Ayakta, yürüme|2-3
+|Su|0,5
+|Sağım için ayrı kalma|En çok 2,5-3,5
+#Ölçü
+-Durak rahatlığı: durakta bulunan ineklerin en az %85’i yatıyor olmalı (sağımdan önceki saatte)
+-Gevişte azalma çoğu hastalıktan 1-2 gün önce görülür
+#Neden önemli?
+Yatınca memeye giden kan artar, tırnak dinlenir. Yatma 10 saatin altına inerse topallık ve kortizol yükselir.
+=refah,durak
+@Sosyal düzen ve gruplama|Social order and grouping
+>Yeni gelen her inek iki gün kavga, bir hafta süt kaybı demektir.
+#Hiyerarşi
+Yaş, ağırlık, boynuz ve kıdem belirler; 48-72 saatte oturur. İlk yavrulayan ve topal inek en alttadır.
+#Kurallar
+-Tek hayvan değil, 2-4’lü küçük gruplar halinde taşıma
+-Akşamüstü, taze yem verildikten sonra
+-Yoğunluk: taze ve yakın grupta %80-85, diğerlerinde %100 dolayı
+-Doğuma son 2-7 gün kala grup değiştirmeme
+-İlk yavrulayanlara ayrı grup: yem tüketimi artar
+#Buzağı
+İkili ya da küçük grup büyütme yem öğrenmeyi hızlandırır.
+#Embriyo alıcısı
+Transfer gününden birkaç hafta önce kurulan grubu bozmayın.
+=gecisbarinak,refah
+@Anormal davranışlar|Abnormal behaviours
+>Her tuhaf davranışın arkasında önce hastalığı ve eksikliği, sonra çevreyi arayın.
+#Sık görülenler
+|Davranış|Olası neden
+|Dil yuvarlama|Kaba yem azlığı, can sıkıntısı
+|Birbirini emme|Az süt, emziksiz besleme
+|Pika: toprak, kemik, tahta yeme|Fosfor, sodyum, lif
+|İdrar içme|Tuz ya da su eksikliği
+|Durakta ters ya da yarı yatma|Kötü durak ölçüsü
+|At gibi oturma|Öndeki engel
+|Sürekli bağırma|Kist, ayrılma, açlık
+|Saldırganlık|Anne koruması, ağrı, kuduz
+#Dikkat
+Ani huy değişikliği, yutamama ve böğürme: <b>kuduz</b> dışlanana kadar elle muayene etmeyin.
+#Sürüde
+Aynı davranış %5’in üzerindeyse tek hayvanı değil ahırı ve rasyonu inceleyin.
+=refah

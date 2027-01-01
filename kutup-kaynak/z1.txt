@@ -1,0 +1,1366 @@
+@Proteinler ve amino asitler|Proteins and amino acids
+>İnek protein değil amino asit ister; onu da çoğunlukla rumen mikrobundan alır.
+#Kaynak
+|Kaynak|Pay
+|Mikrop proteini|Yaklaşık %50-60
+|Rumeni geçen protein|%35-40
+|Vücudun kendi proteini|Kalan
+#Sınırlayıcılar
+Lizin ve metiyonin. Oranın emilen proteinde yaklaşık 3:1 olması hedeflenir.
+#Fazlası
+Rumende yıkılan protein fazlası amonyak, sonra üre olur: enerji harcar, süt üresini yükseltir, döllenmeyi olumsuz etkileyebilir.
+#Kan proteini
+Albümin karaciğer ve beslenmeyi, globulin süren iltihabı gösterir. Buzağıda total protein ağız sütünün ölçüsüdür.
+=besihtiyac
+@Yağlar ve yağ asitleri|Lipids and fatty acids
+>Yağ üç kılıkta gelir: yemde, vücut deposunda, sütte. Ketozis ikinciyle ilgilidir.
+#Türler
+|Tür|Anlamı
+|Uçucu yağ asidi|Rumende; ineğin ana enerjisi
+|NEFA|Depodan çözülen yağ; enerji açığı göstergesi
+|Trigliserit|Karaciğerde birikince yağlanma
+|Omega-3|İltihap ve prostaglandin dengesi
+|Kolesterol|Hormonların hammaddesi
+#Rumende ne olur?
+Doymamış yağlar doyurulur; fazla sıvı yağ lifi yıkan bakteriyi baskılar ve süt yağını düşürür.
+#Sınır
+Toplam yağ kuru maddede %6-7’yi geçmez; fazlası korunmuş olmalı.
+#Ölçü
+Doğumdan önceki 2 haftada NEFA 0,3 mmol/l üzeri, sonrasında 0,6-0,7 üzeri riski artırır.
+=ketoz,besihtiyac
+@Enzimler|Enzymes
+>Enzim hızlandırır; kanda yükselmesi ise bir hücrenin kırıldığını söyler.
+#Kural
+Yükselme hasarı gösterir, işlevi göstermez. Yarı ömrü kısa olan (CK) yeni, uzun olan (AST, GGT) eski hasarı anlatır.
+#Sıkça istenenler
+|Enzim|Kaynak
+|CK|Kas
+|AST|Kas ve karaciğer
+|GLDH, SDH|Karaciğer hücresi
+|GGT|Safra yolu; yenidoğanda ağız sütünden
+|ALP|Kemik, safra; sığırda oynak
+|GPx|Selenyum durumu
+#Yanıltan
+Alyuvarı parçalanmış örnek AST ve potasyumu yükseltir. Kas içi iğne CK’yı birkaç kat artırır.
+#Yem enzimleri
+Rumende çoğu hızla parçalanır; etkileri tutarsızdır.
+=biyokim
+@Vitaminler ve koenzimler|Vitamins and cofactors
+>B ve K’yi rumen yapar, C’yi karaciğer; A, D, E’yi siz verirsiniz.
+#Tablo
+|Vitamin|Görev|Eksiklik
+|A|Görme, örtü dokusu|[[a-vitamini-eksikligi|Körlük, zayıf buzağı]]
+|D|Kalsiyum|Raşitizm
+|E|Zar koruma|Beyaz kas, sonun atılamaması
+|K|Pıhtılaşma|Küflü tatlı yonca, fare zehiri
+|B1|Enerji|Polioensefalomalazi
+|B12|Kobaltla yapılır|Zayıflama, iştahsızlık
+|Niasin, biyotin, kolin|Enerji, tırnak, karaciğer|Ek katkı tartışmalı
+#Kim risk altında?
+Rumeni gelişmemiş buzağı, asidozlu inek (B1 yıkılır), yeşil yem görmeyen sürü.
+#Fazlası
+A ve D birikir ve zehirler: premiks, iğne ve mamayı birlikte toplayın.
+=besihtiyac
+@Mineraller|Minerals
+>Makroların eksikliği doğum haftasında, izlerin eksikliği aylar sonra tohumlama kaydında görünür.
+#Makro
+|Mineral|Öne çıkan
+|Kalsiyum|Süt humması
+|Fosfor|Yatma, pika; fazlası çevreye
+|Magnezyum|Tetani; kalsiyum dengesine yardım
+|Potasyum|Fazlası kuru dönemde zararlı
+|Sodyum, klorür|İştah, su
+|Kükürt|Fazlası bakırı bağlar, beyni hasta eder
+#İz
+|Mineral|Öne çıkan
+|Bakır|Tüy, üreme
+|Çinko|Tırnak, deri
+|Selenyum|Kas, bağışıklık
+|İyot|Guatr
+|Mangan|Kızgınlık, buzağı iskeleti
+|Kobalt|B12
+#Ölçme
+Kanda bakır ve kalsiyum geç değişir: karaciğer örneği ve rasyon analizi daha doğru söyler. [[mineral|Mineraller ve üreme]].
+=besihtiyac
+@Üre döngüsü ve amonyak|Urea cycle and ammonia
+>Rumende çıkan amonyak ya mikroba protein olur ya da karaciğerde üreye döner. Belirleyen, eldeki enerjidir.
+#Yol
+Yem proteini, amonyak, mikrop proteini. Fazla amonyak kana, karaciğere; üre idrara, süte ve tükürükle rumene geri.
+#Süt üre azotu
+|Değer (mg/dl)|Yorum
+|8 altı|Protein az
+|10-14|Uygun
+|16 üzeri|Protein fazla ya da enerji az
+Birim önemlidir: süt üresi = süt üre azotu × 2,14.
+#Üreme
+Çok yüksek düzeyler rahim ortamını ve embriyoyu olumsuz etkileyebilir; etki sürüden sürüye değişir.
+#Zehirlenme
+Kanda amonyak karaciğerin gücünü aşınca: [[rumen-alkalozu-ve-ure-zehirlenmesi|üre zehirlenmesi]].
+=ure,besihtiyac
+@Süt şekeri, yağı ve proteininin yapımı|Milk synthesis
+>Bir litre süt için memeden yaklaşık 400-500 litre kan geçer.
+#Bileşenler
+|Bileşen|Hammadde|Ne belirler?
+|Laktoz|Glikoz|<b>Süt hacmini</b>
+|Yağ|Asetat, bütirat, kan yağı|Lif, rumen
+|Protein|Amino asit|Enerji, lizin, metiyonin
+#Anlamı
+-Glikoz azalınca süt litre olarak düşer: ketozis
+-Lif azalınca yağ düşer, litre düşmeyebilir
+-Enerji azalınca protein düşer
+#Oranla okuma
+Yağ/protein 1,4-1,5’in üzerinde: erken laktasyonda ketozis kuşkusu. 1,1’in altında: asidoz ya da yağ düşüklüğü.
+#Mastitiste
+Laktoz ve kazein düşer, tuz ve hücre artar: süt tuzlu, peynir verimi az.
+=besihtiyac
+@Oksidatif stres ve antioksidanlar|Oxidative stress
+>Çok çalışan hücre çok duman çıkarır. Antioksidan, bacanın filtresidir.
+#Ne zaman artar?
+Doğum çevresi, sıcak stresi, iltihap, hızlı yağ yıkımı, paslı yağ içeren yem.
+#Filtreler
+|Madde|Yer
+|E vitamini|Zar
+|Selenyum (GPx)|Hücre içi
+|Bakır, çinko, mangan (SOD)|Hücre içi
+|Beta-karoten, A|Sarı cisim, rahim
+#Sonuçları
+Nötrofil zayıflar: sonun atılamaması, mastitis. Oosit ve erken embriyo hasarı: sıcakta düşük gebelik.
+#Uygulama
+-Eksikliği düzeltmek yarar sağlar; yeterli hayvanda fazlası <b>ek yarar göstermez</b> ve selenyumda tehlikelidir
+-Asıl önlem serinletme ve geçiş dönemidir
+#IVF
+Kültürde oksijenin %5’e düşürülmesi bu nedenledir.
+=rahimbag
+@Karaciğer enzimleri (AST, GGT, GLDH)|Liver enzymes
+>Tek enzimle karar verilmez: GLDH hücreyi, GGT safra yolunu, AST ise kası da söyler.
+#Okuma
+|Örüntü|Düşündürür
+|AST yüksek, CK normal|Karaciğer
+|AST ve CK yüksek|Kas: yatan inek
+|GLDH yüksek|Yeni karaciğer hücre hasarı
+|GGT yüksek|Kelebek, safra tıkanması
+|Bilirubin hafif yüksek|Yemeyen inek: yalnız açlık yapabilir
+#Yaklaşık erişkin aralıkları (MSD)
+AST 60-125, GGT 6-17, CK 0-350 U/l. Kendi laboratuvarınızın aralığı geçerlidir.
+#Yağlı karaciğerde
+Enzimler hafif yüksek olabilir; NEFA, BHB ve biyopsi daha anlamlıdır.
+#Buzağıda
+İlk haftalarda yüksek GGT, karaciğer hastalığı değil <b>ağız sütü aldığının</b> işaretidir.
+=biyoref,biyokim
+@Böbrek testleri (üre, kreatinin)|Renal tests
+>Kreatinin soruyu sorar, idrar yoğunluğu cevabını verir.
+#Okuma
+|Kreatinin|İdrar yoğunluğu|Yorum
+|Yüksek|1,025 üzeri|Su kaybı
+|Yüksek|1,008-1,015|Böbrek hasarı
+|Çok yüksek, idrar yok|Karında sıvı|Tıkanma, mesane yırtığı
+#Üre
+Proteinli yemle ve kanamayla yükselir; karaciğer yetmezliğinde düşer. Sığırda rumene geri döndüğü için tek başına zayıf göstergedir.
+#Eşlik eden
+Sığırda böbrek yetmezliğinde klorür ve kalsiyum düşer, fosfor yükselebilir.
+#İzlem
+Sıvı verip 24-48 saat sonra yineleyin: düşüyorsa sorun böbrekten önceydi.
+#Sıvıda
+Karın sıvısı kreatinini kandakinin 2 katıysa idrar karına kaçıyordur.
+=biyokim,idrarsis
+@Kas enzimleri (CK)|Muscle enzymes
+>CK saatlerle, AST günlerle konuşur. İkisine birlikte bakan, hasarın bitip bitmediğini anlar.
+#Zaman
+|Enzim|Tepe|Yarı ömür
+|CK|4-12 saat|Birkaç saat
+|AST|24-48 saat|Birkaç gün
+#Okuma
+-CK yüksek ve artıyor: hasar sürüyor
+-CK düşüyor, AST yüksek: geçmiş
+#Yatan inekte
+Uzun yatanda binlerle on binler görülür. Yaygın kullanılan eşikler (ikinci günde 12.000 U/l gibi) beklentiyi zayıflatır, ama <b>tek değerle ötenazi kararı verilmez</b>; gün, duruş ve iştah birlikte değerlendirilir.
+#Yanıltan
+Kas içi iğne, damar dışına kaçma, taşıma, zorlu tutma.
+#Buzağıda
+Beyaz kasta çok yüksek; selenyum ve GPx ile birlikte isteyin.
+=biyokim,ustbacak
+@Akut faz proteinleri (haptoglobin)|Acute phase proteins
+>Sığırda sağlıklıyken neredeyse hiç bulunmaz; iltihapta yüz katına çıkar.
+#Karşılaştırma
+|Protein|Hız|Kullanım
+|Haptoglobin|1-2 günde yükselir|Metritis, mastitis, pnömoni
+|Serum amiloid A|Saatler|En erken
+|Fibrinojen|2-3 gün, 1-2 hafta kalır|Ucuz; apse, peritonit
+#Yorum
+-Tanı koymaz, “bir yerde iltihap var” der
+-Doğum çevresinde sağlıklı inekte de hafif yükselir
+-Düşmesi tedavinin işe yaradığını gösterir
+#Fibrinojen oranı
+Su kaybında da yükselir. (Total protein - fibrinojen) / fibrinojen: 10’un altı iltihabı, 15’in üstü su kaybını destekler.
+#Sahada
+Gizli iltihabı aramak ve kesime gönderme kararını desteklemek için.
+=rahimbag,biyokim
+@DNA, gen ve kromozom|DNA, genes and chromosomes
+>Sığırın 30 çift kromozomunda yaklaşık 22 bin gen vardır; verim farkının çoğu tek gende değil binlerce küçük farktadır.
+#Kavramlar
+|Kavram|Anlamı
+|Kromozom|29 çift vücut, 1 çift cinsiyet
+|Gen|Protein tarifi
+|Alel|Aynı genin çeşidi
+|SNP|Tek harf farkı; genomik testin işareti
+|Haplotip|Birlikte geçen parça
+#Cinsiyet
+İnek XX, boğa XY. Buzağının cinsiyetini <b>sperm</b> belirler; X’li sperm yaklaşık %4 fazla DNA taşır, [[cinsiyet-ayirma-teknolojisi|ayırma]] buna dayanır.
+#Mitokondri
+DNA’sı yalnız anneden gelir: embriyo transferinde buzağının mitokondrisi donörden gelir, alıcıdan değil.
+=genom
+@Mendel kalıtımı|Mendelian inheritance
+>Çekinik hastalık, sağlam görünen iki taşıyıcının buzağısında ortaya çıkar.
+#Çiftleşme sonuçları (çekinik gen)
+|Çift|Sağlam|Taşıyıcı|Hasta
+|Temiz × taşıyıcı|%50|%50|0
+|Taşıyıcı × taşıyıcı|%25|%50|%25
+|Temiz × temiz|%100|0|0
+#Baskın özellikler
+Siyah renk kırmızıya, boynuzsuzluk boynuza baskındır: bir kopya yeter.
+#Uygulama
+-Taşıyıcı boğa yasak değildir; <b>taşıyıcı inekle çiftleştirilmez</b>
+-Gebelik kaybettiren haplotiplerde belirti hasta buzağı değil, tekrarlayan kızgınlıktır
+-Donör seçmeden önce kalıtsal test sonucu boğanınkiyle eşleştirilir
+Ayrıntı: [[kalitsal|kalıtsal hastalıklar]].
+=ahdbhap
+@Kromozom bozuklukları (Robertson 1/29)|Chromosomal abnormalities
+>İki kromozom yapışır, hayvan tamamen normal görünür, döl verimi yaklaşık %5-10 düşer.
+#1/29 translokasyonu
+-Taşıyıcıda 60 yerine 59 kromozom
+-Bazı yumurta ve spermlerde denge bozulur, embriyo erken ölür
+-Birçok etçi ırkta bildirilmiştir
+#Diğerleri
+|Bozukluk|Sonuç
+|Freemartin (XX/XY karışımı)|Kısır ikiz dişi
+|X eksikliği ya da fazlalığı|Gelişmemiş yumurtalık
+|Karşılıklı translokasyon|Boğada çok düşük gebelik
+#Test
+Canlı kan örneğinden karyotip (heparinli tüp, soğukta bekletmeden); freemartinde PCR.
+#Ne zaman?
+Boğa istasyonuna alınacak aday, sebepsiz düşük gebelikli boğa, kızgınlık göstermeyen düve, değerli donör.
+=genom
+@Renk, boynuzsuzluk ve süt proteini genleri|Genes for colour, polledness and milk proteins
+>Tek genle yönetilen, bu yüzden hızlı değiştirilebilen özellikler.
+#Başlıcaları
+|Gen|Çeşit|Ne yapar?
+|MC1R|Siyah / kırmızı|Renk
+|Polled|P / p|Boynuzsuz; PP boğanın bütün yavruları boynuzsuz
+|Kappa-kazein|A, B, E|B: daha iyi peynir verimi
+|Beta-kazein|A1, A2|A2A2 pazarı; sağlık iddiaları kanıtlanmış değildir
+|DGAT1|K / A|Süt yağı
+|Miyostatin|Çift kaslılık|Et; güç doğum
+#Dikkat
+Tek geni hızla yaymak az sayıda boğaya yönelmek demektir: [[akrabalik|akrabalık]] artar ve toplam değer geriler. Bunları eşit boğalar arasında ek ölçüt olarak kullanın.
+=genom
+@Moleküler yöntemler: PCR, SNP çipi, dizileme|Molecular methods
+>Kulaktan alınan pirinç tanesi kadar doku, ineğin hem kimliğini hem geleceğini anlatır.
+#Yöntemler
+|Yöntem|Ne sorar?|Kullanım
+|PCR|Belirli bir dizi var mı?|Etken, cinsiyet, tek gen
+|Gerçek zamanlı PCR|Ne kadar var?|BVD, mastitis
+|SNP çipi|Binlerce işaret|Genomik değer, ebeveyn doğrulama
+|Dizileme|Bütün metin|Yeni hastalık, salgın izleme
+#Örnek
+Kıl kökü, kulak dokusu, kan, sperma. Küpeyle aynı anda numaralayın: <b>en sık hata yanlış hayvandır</b>.
+#Ebeveyn doğrulama
+Sürü kayıtlarında yanlış baba oranı %10 dolayında olabilir; embriyo buzağılarında donör ve boğa doğrulaması soy kütüğünün güvencesidir.
+=genom
+@Epigenetik|Epigenetics
+>Gen aynı kalır, açık mı kapalı mı olduğu değişir. Annenin yaşadığı, kızının verimine böyle yansır.
+#Bilinen örnekler
+-Kuru dönemde sıcak stresi: buzağı daha hafif, ilk laktasyonda daha az süt
+-Gebeliğin ilk üçte birinde yetersiz beslenme: kızında folikül sayısı düşük
+-IVF kültür koşulları: iri buzağı sendromu
+#Nasıl?
+DNA’ya metil eklenmesi, sarmalın sıkılığı, küçük RNA’lar.
+#Ne kadar kesin?
+Gruplar arası farklar gösterilmiştir; tek hayvana bakıp öngörü yapılamaz. Nesiller boyu kalıcılık sığırda tartışmalıdır.
+#Uygulama
+Kuruda serinletme ve alıcının iyi beslenmesi, iki kuşağa birden yatırımdır.
+=embriyogel
+@Ortalama, yüzde ve değişkenlik|Averages, percentages and variation
+>“Ortalama 120 açık gün” sürünün yarısının 90, yarısının 150 olduğunu saklayabilir.
+#Hangisi ne zaman?
+|Ölçü|Ne zaman?
+|Ortalama|Dağılım düzgünse: süt
+|Ortanca|Uç değer varsa: açık gün, tedavi süresi
+|Yüzde|Olay sayısı: gebelik
+|Standart sapma|Yayılım
+#Payda
+Her oranın altında ne olduğunu sorun. Gebelik oranı, <b>muayene edilene mi, tohumlanana mı</b> bölündü?
+#Az sayı
+10 transferin 6’sı gebe: %60, ama gerçek değer kabaca %26 ile %88 arasında olabilir. 200’de 120: %53-67.
+#Öneri
+Her yüzdeyi payı ve paydasıyla yazın: %45 (54/120).
+=epi1
+@Örnek büyüklüğü: kaç hayvan gerekir?|Sample size
+>Küçük fark aramak büyük sayı ister. Denemeye başlamadan hesaplayın.
+#Gebelik oranında fark (güven %95, güç %80)
+|Karşılaştırma|Grup başına yaklaşık
+|%40’a karşı %60|97
+|%40’a karşı %50|387
+|%40’a karşı %45|1.530
+#Anlamı
+Yılda 300 transferle 5 puanlık farkı kanıtlamak mümkün değildir; 20 puanlık farkı görebilirsiniz.
+#Ne yapılabilir?
+-Daha çok değişen bir ölçü seçmek: embriyo sayısı, sarı cisim sayısı
+-Aynı donörü iki yöntemde kullanmak
+-Veriyi yıllar boyunca aynı tanımla toplamak
+#Hastalık saptama
+[[ornekleme-suruden-kac-hayvan-alinir|Sürüden kaç hayvan?]]
+=epi2
+@İki grubu karşılaştırma ve p değeri|Comparing groups and the p value
+>p değeri, farkın büyüklüğünü değil, şans eseri bu kadar fark çıkma olasılığını söyler.
+#Hangi test?
+|Veri|Test
+|İki yüzde|Ki-kare; sayı azsa Fisher
+|İki ortalama|t testi
+|Çok etken birlikte|Lojistik regresyon
+|Gebeliğe kadar süre|Yaşam analizi
+#Örnek
+A yöntemi 48/100, B yöntemi 40/100. Fark 8 puan, p yaklaşık 0,25: “fark yok” değil, <b>“bu sayıyla gösterilemedi”</b>.
+#Hatalar
+-p 0,05’in altında diye önemini sorgulamamak
+-On ayrı şeyi deneyip yalnız tutanı yazmak
+-Ara sonuca bakıp deneyi istediğiniz yerde kesmek
+=epi1
+@Güven aralığı ve risk oranı|Confidence interval and relative risk
+>Tek sayı yerine aralık isteyin: “%45” değil, “%38-52”.
+#Risk oranı
+|Değer|Anlamı
+|1|Fark yok
+|2|İki kat
+|0,5|Yarısı
+Aralık 1’i içeriyorsa sonuç belirsizdir.
+#Örnek
+Sonu atılmayan 50 ineğin 20’si metritis (%40), atılan 200’ün 20’si (%10). Risk oranı 4; fark 30 puan: her 3-4 olgudan biri bununla ilişkili.
+#Odds oranı
+Olay sık olduğunda risk oranından büyük görünür; ikisini karıştırmayın.
+#Tedavi gereken sayı
+1 ÷ fark. Aşı hastalığı %10’dan %6’ya indiriyorsa 25 hayvan aşılanır, 1 hastalık önlenir: maliyetle bu sayıyı karşılaştırın.
+=epi1
+@Deneme planlama ve sık hatalar|Trial design and pitfalls
+>Yeni yöntemi bir ahıra, eskisini öbürüne uygularsanız yöntemi değil ahırı ölçersiniz.
+#İyi deneme
+-Tek soru, tek ana ölçü; baştan yazılı
+-Aynı anda iki grup
+-Kura: küpe numarasının son hanesi basit bir yoldur
+-Gebelik muayenesini yapan, grubu bilmez
+-Çıkanlar da sayılır
+#Sık hatalar
+|Hata|Sonuç
+|Geçen yılla karşılaştırma|Mevsim, boğa, ekip değişti
+|İyi ineği yeni yönteme vermek|Yalancı başarı
+|Aynı anda iki şey değiştirmek|Hangisi, bilinmez
+|Erken sonuç ilan etmek|Ortalamaya dönüş
+#İzin
+Hayvana olağan dışı işlem ya da ruhsatsız ürün varsa [[hayvan-deneyleri-ve-etik-kurul-izni|etik kurul izni]] gerekebilir.
+=epi2
+@Makale nasıl okunur?|How to read a paper
+>Özetten sonra sonuç bölümüne değil, <b>yönteme</b> gidin.
+#Beş soru
+-Hayvanlar bizimkine benziyor mu? (ırk, verim, laktasyon, ülke)
+-Kura ile mi ayrıldı, kontrol var mı, kaç hayvan?
+-Ölçülen şey önemli mi? (gebelik mi, folikül çapı mı)
+-Fark ne kadar, aralığı ne?
+-Kim destekledi?
+#Kanıt sırası
+|Güç|Tür
+|1|Sistematik derleme, meta-analiz
+|2|Kura ile ayrılmış deneme
+|3|İzlem çalışması
+|4|Olgu bildirimi
+|5|Uzman görüşü
+#Kaynak bulma
+PubMed, dergi siteleri, VISGAR, DCRC, IETS. Açık erişimli tam metin için PubMed Central.
+#Not alma
+Her makale için üç satır: kim, ne buldu, bizde ne değişir?
+=epi1
+@Sütçü ırklar (Siyah Alaca, Jersey, Montofon)|Dairy breeds
+>Irk seçimi litreyle değil, satılan katı madde, sağlık ve ömürle yapılır.
+#Karşılaştırma
+|Özellik|Siyah Alaca|Jersey|Montofon
+|Ağırlık (kg)|650-750|400-450|600-700
+|Süt|En yüksek|Daha az|Orta
+|Yağ / protein|%3,6-3,9 / 3,1-3,3|%4,8-5,5 / 3,8-4|%4 / 3,4-3,5
+|Öne çıkan|Verim, geniş boğa seçimi|Kolay doğum, yem etkinliği|Ayak, peynir
+|Zayıf yanı|Üreme, akrabalık|Süt humması, erkek buzağı değeri|Geç gelişme
+Değerler yaklaşıktır; yönetim ırktan çok etkiler.
+#Üreme açısından
+Siyah Alaca embriyosu Jersey alıcıya konursa güç doğum artar; alıcı, yavrunun beklenen ağırlığını taşıyabilmeli.
+=irk
+@Etçi ve kombine ırklar (Simental, Angus, Limuzin)|Beef and dual-purpose breeds
+>Sütçü sürüde etçi sperma, değeri düşük ineğin buzağısını değerli yapar; boğanın doğum kolaylığı önce gelir.
+#Tablo
+|Irk|Öne çıkan|Dikkat
+|Simental|Süt ve et birlikte|Orta doğum ağırlığı
+|Angus|Kolay doğum, mermerleşme, boynuzsuz|Karkas orta
+|Limuzin|Et oranı|Huyu canlı
+|Şarole|Hızlı büyüme|Güç doğum
+|Belçika Mavisi|Çift kas|Sezaryen; düveye uygun değil
+|Hereford|Dayanıklılık|
+#Sütçüde etçi plan
+-Genomik olarak en iyi %30-40’a cinsiyeti belirlenmiş sütçü, alttakilere etçi
+-Önce kaç düve gerektiğini hesaplayın
+-Gebelik süresi birkaç gün uzayabilir
+#Kayıt
+Buzağının babası küpede ve satış belgesinde doğru yazılmalı.
+=irk
+@Türkiye yerli ırkları|Native breeds of Türkiye
+>Verimleri düşük, değerleri dayanıklılıkta: gelecekte gerekecek genlerin deposu.
+#Irklar
+|Irk|Bölge|Özellik
+|Boz Irk|Marmara, Trakya|Mera, analık
+|Yerli Kara|İç Anadolu|Küçük, kanaatkâr
+|Doğu Anadolu Kırmızısı|Doğu|Soğuğa, yetersiz yeme dayanıklı
+|Güney Anadolu Kırmızısı (Kilis)|Güney|Sıcağa, keneye dayanıklı
+|Zavot|Kars|Süt, kaşar
+#Neden korunur?
+Kene hastalıklarına ve sıcağa dayanım, küçük yapı, düşük girdi. Melezlemeyle saf sayı azalmıştır.
+#Koruma yolları
+Yerinde koruma sürüleri, destekler; spermanın ve <b>embriyonun dondurulması</b>.
+#Not
+Doğu’da melez sürülerde babezyoz ve theileriyoz şiddeti, kültür ırkı payı arttıkça ağırlaşabilir.
+=irk
+@Yaşa göre gruplama|Grouping by age and stage
+>Grup, yem karması değil gereksinim demektir. Az ama doğru grup, çok ama kalabalık gruptan iyidir.
+#Gruplar
+|Grup|Neden?
+|0-8 hafta|Hastalık, süt
+|Sütten kesilen|8-12’lik küçük grup
+|3-13 ay|Büyüme
+|Tohumlama düvesi|Kızgınlık takibi
+|Gebe düve|Kondisyon
+|Uzak kuru|Düşük enerji
+|Yakın kuru (son 21 gün)|DCAD, izlem
+|Taze (0-21)|Günlük bakış
+|İlk yavrulayan|Rekabetsiz
+|Yüksek, düşük verim|Rasyon
+|Hastane|Kalıntı, bulaşma
+#Kural
+Hastane ile doğum bölmesi asla ortak olmaz. Embriyo alıcıları transferden 60. güne kadar sabit grupta.
+#Düvede
+Gruptaki en büyük ile en küçük arasında 50-70 kg’dan çok fark olmamalı.
+=refah,gecisbarinak
+@Besi sığırcılığı|Beef fattening
+>Kâr, alım gününde kazanılır ya da kaybedilir: sağlıklı, doğru ağırlıkta, doğru fiyata hayvan.
+#Dönemler
+|Dönem|Süre|İş
+|Karşılama|21-28 gün|Dinlendirme, su, kaba yem, aşı, parazit
+|Büyütme|Aylar|Kaba yem ağırlıklı
+|Bitirme|90-150 gün|Yoğun yem
+#Ölçüler
+|Ölçü|Yaygın aralık
+|Günlük artış|1,2-1,6 kg
+|Yemden yararlanma|6-8 kg kuru madde / 1 kg artış
+|Ölüm|%1-2’nin altı
+#Sağlık
+İlk 30 gün solunum, sonra asidoz, idrar taşı, ayak.
+#Karar
+Kârlılık = satış - (alım + yem + sağlık + ölüm + finansman). Yem fiyatı ile karkas fiyatının oranı değişince hedef kesim ağırlığını yeniden hesaplayın.
+=besi
+@Serbest duraklı ahır ve durak ölçüleri|Free-stall barn and dimensions
+>Durağı cetvelle değil inekle ölçün: girip duraksıyor, yarım yatıyor ya da koridorda yatıyorsa durak yanlıştır.
+#Ölçüler (650-700 kg inek, yaklaşık)
+|Ölçü|Değer
+|Genişlik|120-127 cm
+|Uzunluk, duvara bakan|270-300 cm
+|Uzunluk, karşılıklı|240-260 cm
+|Boyun borusu yüksekliği|120-127 cm
+|Eşik yüksekliği|15-20 cm
+|Eğim|%2-4, başa doğru
+#Alan
+-İnek başına en az bir durak ve 60 cm yemlik
+-Yemlik yolu 4-4,3 m, durak arası yol 3-3,6 m
+-Her grupta en az iki suluk
+#Zemin
+Oluklu beton, kaygan olmayan; bekleme ve dönüş yerinde kauçuk.
+#Hızlı test
+Diz testi: durağa dizüstü düşün, acıyorsa altlık yetmez.
+=durakolc,durak
+@Buzağı ve düve barınağı|Calf and heifer housing
+>Buzağı için düşman soğuk değil; ıslak altlık, rüzgâr ve amonyaktır.
+#Alan (hayvan başına, yaklaşık)
+|Yaş|Dinlenme alanı
+|0-8 hafta|2,5-3 m²
+|2-6 ay|2,5-3,5 m²
+|6-12 ay|4-5 m²
+|12-24 ay|5-7 m² ya da yaşa uygun durak
+#Durak ölçüsü
+Düve durağı inekten dar ve kısadır; büyük durakta ters yatar, küçük durakta kirlenir. İki ayda bir grup boyu kontrol edilir.
+#Hava
+Kapalı buzağılıkta basınçlı boru havalandırma; yavaş ve eşit.
+#Akış
+Küçükten büyüğe tek yön; erişkin gübresi buzağı yoluna girmez.
+#Suluk ve yem
+Başa 45-60 cm yemlik; kışın donmayan suluk.
+Kulübe ayrıntısı: [[barindirma-ve-kulube-hijyeni|barındırma ve hijyen]].
+=buzbarinak,durakolc
+@Gübre yönetimi|Manure management
+>Gübre hem ayağın hem memenin hem çevrenin yazgısıdır. Bir inek günde 50-65 kg üretir.
+#Temizleme
+|Yol|Sıklık
+|Sıyırıcı|Günde 4-12 kez, yavaş
+|Traktör|Günde 2-3, inekler sağımdayken
+|Izgara|Sürekli; tırnak ve gaz riski
+#Ayırma
+Katı-sıvı ayırma; katı altlık olarak kullanılacaksa kuru madde %35’in üstünde, sık yenileme, Klebsiella riski.
+#Hijyen
+-Buzağı ve düve merasına paratüberkülozlu gübre atmayın
+-Kompost: 55 °C’de en az 3 gün, karıştırarak
+#Kullanma
+Toprak analizine göre; yağmur öncesi ve donmuş toprağa değil; suya uzak.
+#Güvenlik
+Çukur karıştırırken [[gaz-zehirlenmeleri-gubre-cukuru-silo-gazi|gaz zehirlenmesi]]. Depolama ve uygulama kuralları için güncel çevre ve nitrat mevzuatına bakın.
+=durak
+@Aydınlatma ve gün uzunluğu|Lighting and photoperiod
+>Sağmala uzun gün, kuruya kısa gün.
+#Program
+|Grup|Işık / karanlık|Beklenen
+|Sağmal|16-18 / 6-8 saat|Günde yaklaşık 2 kg fazla süt (kaynaklara göre %5-10)
+|Kuru|8 / 16 saat|Sonraki laktasyonda artış
+|Düve|16 / 8 saat|Büyüme, erken ergenlik
+#Koşullar
+-İnek göz hizasında 150-200 lüks; karanlıkta 50’nin altı
+-<b>24 saat aydınlık yarar sağlamaz</b>, kesintisiz karanlık gerekir
+-Gece bakım için sönük kırmızı ışık
+-Etki 2-4 haftada başlar
+#Uygulama
+Zamanlayıcı ve ışık sensörü; lambaları üç ayda bir silme. Lüksü telefonla değil ölçerle denetleyin.
+#Yan yarar
+Kızgınlık ve topallık gözlemi, çalışan güvenliği.
+=durakolc
+@Otomatik buzağı besleme|Automated calf feeding
+>Makine süt verir, bakmaz. Hastalığı haber veren, azalan içme hızı ve ziyaret sayısıdır; listeye bakan olmalı.
+#Ayar
+-Emzik başına en çok 20-25 buzağı
+-Günde 6-10 litre, 1,5-2,5 litrelik porsiyonlar
+-Porsiyon arası en az 2 saat
+-Sütten kesmeyi 10-14 günde azaltma
+#Hijyen
+|İş|Sıklık
+|Emzik değiştirme|Günde 1-2
+|İç devre yıkama|Günde 2-4
+|Hortum değişimi|2-4 haftada
+|Süt kültürü, makineden|Ayda
+#Tehlike işareti
+İçme hızında %20-30 düşme, tüketmeden ziyaret, günlük miktarı bitirmeme: aynı gün muayene.
+#Grup
+Yaş farkı en çok 2-3 hafta; sürekli akış yerine “hepsi içeri, hepsi dışarı”.
+#Kalibrasyon
+Mama tozu ve suyu haftada bir tartın; Brix ile yoğunluk.
+=buzbarinak,duve
+@Dane yemler ve nişasta|Grains and starch
+>Aynı nişasta miktarı: ince öğütülmüş arpa ateş, kırık mısır kordur.
+#Rumende yıkılma hızı
+|Yem|Hız
+|Buğday, arpa ince|Çok hızlı
+|Nemli ya da silajlanmış mısır|Hızlı
+|Buharla ezilmiş mısır|Hızlı, iyi sindirilir
+|Kuru öğütülmüş mısır|Orta
+|Kırık, bütün mısır|Yavaş; dışkıda tane
+#Hedef
+Sağmalda toplam nişasta kuru maddede %22-28; taze inekte alt sınıra yakın, lif etkin olacak biçimde.
+#Denetim
+-Dışkıda nişasta: %3’ün altı iyi, %5’in üstü kayıp
+-Mısır silajında tane ezilme: tanelerin en az %70’i parçalanmış
+#Değiştirirken
+Nişasta artışını 2-3 haftaya yayın. Yeni silaj açılınca rasyon yeniden hesaplanır: nişasta sindirimi silaj bekledikçe artar.
+=besihtiyac
+@Yem hijyeni ve depolama|Feed hygiene and storage
+>Yemlikte elinizi daldırın: sıcaksa yem, siz değil mikroplar tarafından yenmektedir.
+#Kayıplar
+|Yer|Önlem
+|Silaj yüzü|Günde 15-30 cm düz kesim; yazın daha çok
+|Kuru ot|%15’in altında nem; havalı, yerden yüksek
+|Dane|%13-14 nem, böcek ve kemirgen denetimi
+|Karma|Günde 1-2 taze; sıcakta 2
+|Yemlik|Her gün artığı alma
+#Tehlikeler
+Küf ve [[mikotoksin|mikotoksin]], Salmonella, botulizm (balyada ölü hayvan), kuş ve kedi dışkısı, tel ve plastik.
+#Mıknatıs
+Karma yem arabasında güçlü mıknatıs; haftalık temizlik.
+#Kayıt
+Parti, tarih, tedarikçi; her partiden 500 g şahit örnek 3 ay saklanır: sorun çıktığında tek kanıt odur.
+=besihtiyac
+@Enerji ve protein gereksinimi|Energy and protein requirements
+>İhtiyaç = yaşama + süt + gebelik + büyüme. Rasyon programı bunları toplar; siz girdiyi doğru verin.
+#Yaklaşık net enerji (NEL)
+|İhtiyaç|Değer
+|Yaşama, 650 kg|10-11 Mcal/gün
+|1 kg süt, %4 yağlı|0,75 Mcal
+|Gebelik, son ay|3-4 Mcal/gün
+40 kg süt için toplam yaklaşık 40 Mcal: 24 kg kuru maddede 1,65-1,70 Mcal/kg.
+#Protein
+Ham protein %16-17 çoğu sağmala yeter; asıl ölçü metabolize olabilir proteindir.
+#Açık
+İlk haftalarda tüketim ihtiyacın gerisindedir. 1 kondisyon puanı kaybı yaklaşık 50-60 kg doku ve 300-400 Mcal demektir; kaybı 0,5 puanda tutun.
+#Ekler
+Yürüyüş, soğuk, sıcak ve büyüyen ilk yavrulayan için artırılır.
+=besihtiyac
+@Kuru madde tüketimi|Dry matter intake
+>Rasyon kâğıtta, yemlikte ve ineğin karnında üç ayrı şeydir. Ölçülebilen tek gerçek tüketimdir.
+#Yaklaşık değerler
+|Grup|kg/gün
+|Yakın kuru|11-13
+|Taze, ilk hafta|12-16
+|Doruk|23-28
+|Düve, 12 ay|8-9
+Kabaca canlı ağırlığın %3,5-4’ü doruktaki inekte.
+#Ölçme
+(Verilen - artan) × kuru madde % ÷ inek sayısı; her gün, grup başına.
+#Kuru madde
+Silajı haftada en az bir kez, yağmurdan sonra hemen ölçün: 5 puanlık nem değişimi rasyonu sessizce bozar.
+#Düşüyorsa sırayla
+Yemlik boş kalıyor mu, yem kızışmış mı, su, sıcaklık, kalabalık, topallık, asidoz, yeni silaj.
+#Hedef
+Taze grupta 1 kg fazla kuru madde yaklaşık 2 kg süt demektir.
+=besihtiyac
+@Besi sığırı rasyonu|Feedlot rations
+>Hız kazandıran nişasta, aynı zamanda rumeni yakan nişastadır. Geçiş süresi pazarlık konusu değildir.
+#Geçiş
+|Gün|Kaba / yoğun (%)
+|1-5|60 / 40
+|6-12|45 / 55
+|13-20|30 / 70
+|21 sonrası|15-20 / 80-85
+Oranlar örnektir; yerel yeme göre düzenleyin.
+#Denge
+-Ham protein: genç %14-15, bitirmede %12-13
+-Kalsiyum/fosfor en az 1,5-2:1: idrar taşına karşı
+-Etkin lif: kesilmiş saman ya da kuru ot
+-Tuz ve serbest temiz su
+#Yönetim
+Aynı saat, aynı miktar; günlük artış en çok %5-10. Aç kalan hayvan sonraki öğünde asidoza girer.
+#Uyarı
+Gevişte azalma, köpüklü gri dışkı, ayakta kızarma: yoğun yemi bir basamak geri alın.
+=besi
+@Donör ve alıcı beslemesi|Nutrition of donors and recipients
+>Yumurta iki-üç ay önce yediğini hatırlar. Yıkamadan bir hafta önce başlanan katkı geçtir.
+#Hedefler
+|Konu|Donör|Alıcı
+|Kondisyon|2,75-3,25, sabit|Düve 3-3,25; inek kayıpta değil
+|Enerji|Dengede; aşırı yağlı değil|Hafif artıda
+|Protein|Süt üre azotu 16 mg/dl’nin altı|Aynı
+|Değişiklik|Programdan 6 hafta önce biter|Transferden sonra 3-4 hafta yok
+#Aşırı enerji
+Çok yoğun besleme, özellikle yağlı ve sık yıkanan donörde oosit ve blastosist oranını düşürebilir.
+#Mineral-vitamin
+Selenyum, bakır, çinko, mangan, E ve beta-karoten eksikse düzeltilir; yeterliyken iğne katkısının embriyoya etkisi tutarsızdır.
+#Yem güvenliği
+Küflü yem, zearalenon (östrojenik küf) ve pamuk küspesinden uzak durun.
+#Sıcakta
+Donörü serinletmeden hiçbir katkı işe yaramaz.
+=besihtiyac,visgar
+@Süt yağı düşüklüğü|Milk fat depression
+>Süt yağı 0,2 puandan çok düştüyse neden çoğunlukla son 10-20 günün yemindedir.
+#Üç etken
+|Etken|Örnek
+|Çok nişasta|Hızlı yıkılan dane
+|Çok doymamış yağ|Yağlı tohum, mısır posası
+|Az etkin lif|Kısa kıyım, eleme
+Üçü birleşince rumende oluşan bir yağ asidi memede yağ yapımını kapatır.
+#Ayırma
+Sıcak stresi, laktasyonun doruğu ve örnekleme hatası da düşürür. Yağ/protein oranı 1’in altında inek sayısını izleyin.
+#Denetim
+-Elek: üst 19 mm elekte %2-8, ikinci 8 mm elekte %30-50
+-Yağ kaynaklarının toplamı
+-Yemlikte seçme, öğün sayısı, asidoz
+#Düzelme
+Neden kalkınca 10-14 günde başlar, 3 hafta sürer. Tampon ve maya destek olur, asıl nedenin yerini tutmaz.
+=besihtiyac,beshast
+@Dış görünüş (tip) puanlaması|Linear type scoring
+>Güzellik yarışması değil, ömür tahminidir: memesi ve ayağı iyi olan inek daha uzun kalır.
+#Bölümler
+|Bölüm|Yaklaşık ağırlık (Siyah Alaca)
+|Meme sistemi|%40
+|Ayak ve bacak|%20-28
+|Gövde, kapasite|%15-20
+|Sütçülük, sağrı|Kalan
+#1-9 doğrusal puan
+Her özellik iki biyolojik uç arasında ölçülür; en iyi her zaman 9 değildir (bacak açısı, meme başı uzunluğunda orta idealdir).
+#Ömre en çok bağlı
+Meme tabanının topuktan yüksekliği, ön meme bağlantısı, arka meme başlarının arası, ayak açısı.
+#Uygulama
+-İlk laktasyonun 30-150. günlerinde
+-Boğa eşleştirirken ineğin <b>en zayıf bir-iki özelliğini</b> düzeltin
+-Aşırı iri boğa seçmeyin: durak ve ayak sorunu, düşük ömür
+#Kalıtım
+Meme yapısı %20-30, ayak %8-15 dolayında kalıtılır.
+=genom2
+@Süt maliyeti ve yem gideri|Cost of milk and feed
+>“Yem ucuz” değil, “yemden sonra ne kaldı” sorulur.
+#Dağılım
+Yem gideri toplamın yaklaşık %50-65’i; sonra düve, işçilik, sağlık, enerji, amortisman.
+#Gösterge
+|Gösterge|Hesap
+|Yem gideri üstü gelir|Süt geliri - yem gideri (inek/gün)
+|Yem etkinliği|Düzeltilmiş süt ÷ kuru madde; 1,4-1,7
+|1 litre yem maliyeti|Yem gideri ÷ litre
+|Başabaş|Toplam gider ÷ litre
+#Örnek (sayılar temsilidir)
+24 kg kuru madde × 10 TL = 240 TL; 36 litre × 20 TL = 720 TL; yem üstü 480 TL.
+#Karar
+Pahalı ama tüketimi 1 kg artıran rasyon daha kârlı olabilir. Kuru ve düve yemini de sağmalın üstüne ekleyin.
+#Kayıp
+Yemlikte %5 yerine %10 artık, 1000 inekte yılda yüzlerce ton demektir.
+=ekon
+@Açık gün maliyeti|Cost of days open
+>Açık gün tek başına zarar değildir; <b>uygun süreyi geçen</b> her gün zarardır.
+#Neden para kaybettirir?
+Laktasyonun verimsiz kuyruğu uzar, yılda doğan buzağı azalır, sürüden çıkarma artar, doğumda yağlı inek olur.
+#Nasıl hesaplanır?
+Günlük maliyet = (ortalama inek geliri - bu ineğin geliri) + buzağı ve ıslah kaybı + ek tohumlama + erken çıkarma olasılığı.
+#Değişir
+|Durum|Maliyet
+|150. günden önce, yüksek verim, ilk laktasyon|Düşük
+|200. günden sonra, düşük verim|Hızla artar
+Yurt dışı çalışmaları günlük 1-5 dolar arası bildirir; kendi süt, yem ve düve fiyatınızla hesaplayın.
+#Uygulama
+-Ortalama yerine <b>150 gün üzeri gebe olmayan</b> sayısını izleyin
+-21 günlük gebelik hızında 1 puanlık artışın değerini sürünüze göre hesaplayıp yeni yatırımla karşılaştırın
+=gost,ekon
+@Hastalık maliyeti hesabı|Cost of disease
+>İlaç faturası buzdağının ucudur; asıl kayıp satılamayan ve üretilemeyen süttür.
+#Kalemler
+|Kalem|Örnek
+|Tedavi|İlaç, hekim, işçilik
+|Dökülen süt|Tedavi + arınma günü × litre
+|Kaybolan süt|Laktasyon boyu
+|Üreme|Ek açık gün
+|Çıkarma, ölüm|Düve farkı
+|Bulaşma|Diğer hayvanlar
+#Örnek: klinik mastitis
+3 gün tedavi + 4 gün arınma = 7 gün × 30 litre = 210 litre dökülen süt; üstüne kalan laktasyonda yüzlerce litre kayıp.
+#Öncelik sırası
+Yıllık maliyet = olgu sayısı × olgu başı maliyet. Sık ve orta pahalı hastalık (topallık, mastitis, metritis) genellikle nadir ve pahalı olanı geçer.
+#Karar
+Önleme yatırımı, önlenmesi beklenen olgu sayısıyla çarpılıp karşılaştırılır. Tam önleme varsaymayın; %30-50 gerçekçidir.
+=gost,ekon
+@Yatırım ve ekipman değerlendirme|Evaluating investments
+>“Kendini kaç yılda öder?” iyi bir ilk sorudur; “ya varsayım tutmazsa?” ikincisi olmalı.
+#Basit hesap
+Geri ödeme = yatırım ÷ (yıllık net kazanç). Kazançtan bakım, sarf, lisans, eğitim ve işçilik düşülür.
+#Örnek: ultrason, aktivite ölçer
+|Soru|Neden
+|Hangi karar değişecek?|Karar değişmezse değer yok
+|Kaç hayvan, yılda kaç kez?|Birim maliyet
+|Kim kullanacak, yedeği kim?|Atıl kalma
+|Servis, yedek parça, süre|Duruş
+|Veriyi programa aktarıyor mu?|Çift kayıt
+#Duyarlılık
+Beklenen kazancın yarısıyla yeniden hesaplayın. Hâlâ 3 yıldan kısaysa güvenlidir.
+#Başlangıç
+Mümkünse kiralama ya da bir ahırda 3 aylık deneme; başarı ölçüsünü baştan yazın.
+#Sunum
+Yönetime tek sayfa: sorun, sayı, seçenekler, risk, öneri.
+=ekon
+@İş akışı ve standart işlem basamakları (SOP)|Workflow and SOPs
+>İyi SOP, yeni başlayanın tek başına okuyup yapabildiğidir: bir sayfa, fiille başlayan adımlar, resim.
+#Yapısı
+-Başlık, sorumlu, tarih ve sürüm
+-Amaç: tek cümle
+-Malzeme listesi
+-Adımlar: 5-10
+-<b>Yapılmayacaklar</b>
+-Sorun çıkarsa kim aranır
+-Kayıt: nereye, ne yazılır
+#Öncelikli konular
+Ağız sütü, doğum yardımı, taze inek bakışı, sağım, tohumlama, embriyo yıkama ve transfer, ilaç ve arınma, ölü hayvan.
+#Yazma yöntemi
+Masada değil işi en iyi yapanın yanında; sonra başka birine uygulatıp düzeltin.
+#Canlı tutma
+Altı ayda bir gözden geçirme; değişince eskisini toplama. Duvardaki kâğıtla yapılan iş farklıysa önce nedenini sorun: çoğu kez SOP yanlıştır.
+=ekon
+@Ekip eğitimi ve saha denetimi|Team training and field audit
+>Anlat, göster, yaptır, izle, geri bildir. Çoğu eğitim ikinci adımda kalır.
+#Saha günü planı
+|Süre|İş
+|15 dk|Haftanın üç sayısı
+|60 dk|Birlikte uygulama
+|20 dk|Tek konu eğitimi
+|15 dk|Sorunlar, kim ne zaman
+#Denetim formu
+10 madde, evet-hayır: su ısısı, eldiven, kayıt, pistole sıcaklığı, etiket, atık. Aynı form, farklı ekip: karşılaştırma kişiye değil <b>basamağa</b> yapılır.
+#Geri bildirim
+-Önce iyi yapılan, sonra tek bir düzeltme
+-Hatayı grup içinde isimle söylemeyin
+-Hata bildirene teşekkür; gizlenen hata büyür
+#Ölçme
+Eğitimden önce ve 4-6 hafta sonra aynı sayıya bakın: gebelik, geri alım oranı, eksik kayıt.
+#Süreklilik
+Her ekipten bir usta öğretici; yıllık beceri listesi.
+=ekon
+@İş sağlığı ve güvenliği|Occupational health and safety
+>Sahada en sık yaralayan tekme ve sıkışma, en çabuk öldüren gübre gazıdır.
+#Tehlikeler
+|Tehlike|Önlem
+|Hayvan|Kilit, kaçış geçidi, tek başına çalışmama
+|İğne batması|Kapak takmama, kesici kutusu; tilmikosin ve prostaglandinde özel dikkat
+|Sıvı azot|Yüz siperi, gevşek eldiven, havalı oda: <b>boğulma riski</b>
+|Zoonoz|Eldiven, maske; yavru atma
+|Gübre, silo gazı|Girilmez, 112
+|Sırt, omuz|Rektal muayenede sayı sınırı, kol değiştirme
+|Kimyasal|Güvenlik bilgi formu, asit-klor karıştırmama
+#Gebe çalışan
+Prostaglandin, yavru atma, anestezik gaz, röntgen ve doğum işinden uzak tutulur.
+#Düzen
+İlk yardım çantası, göz yıkama, ramak kala kaydı, aşı (tetanoz, kuduz risk grubunda). Yasal yükümlülükler 6331 sayılı Kanun kapsamındadır; iş güvenliği uzmanıyla yürütün.
+=halk
+@İnsidans ve prevalans|Incidence and prevalence
+>Prevalans havuzdaki su, insidans musluktan akandır.
+#Fark
+|Ölçü|Soru|Örnek
+|Prevalans|Şu an kaçı hasta?|Topallık taraması %22
+|İnsidans|Ayda kaç yeni?|100 inekte ayda 3 mastitis
+#İlişki
+Prevalans ≈ insidans × süre. Topallığın çok olması, çok çıktığını da gösterebilir, <b>geç tedavi edildiğini</b> de.
+#Payda
+Risk altındakiler: metritis için doğum yapanlar, gebelik kaybı için gebe bulunanlar.
+#Doğru hesap
+Metritis oranı = o ay metritis olan ÷ o ay doğuran. Toplam sağmala bölmek sorunu gizler.
+#Tanım
+“Yeni olgu” tanımını yazın: aynı lobda 14 gün içindeki yineleme yeni sayılmaz gibi.
+=epi1
+@Bulaşma yolları ve bulaşma zinciri|Transmission and chain of infection
+>Zincirin en zayıf halkasını kırın; hepsini birden kırmaya çalışmak çoğu kez hiçbirini kırmamaktır.
+#Halkalar
+Etken, kaynak, çıkış, yol, giriş, duyarlı hayvan.
+#Yola göre önlem
+|Yol|Örnek|En etkili önlem
+|Hava|BRSV, şap|Mesafe, havalandırma
+|Dışkı-ağız|Salmonella, paratüberküloz|Altlık, kova, çizme
+|Süt, ağız sütü|Mycoplasma, paratüberküloz|Pastörizasyon
+|Cinsel|BVD, Trichomonas|Testli sperma
+|İğne, eldiven|Löykoz, anaplazmoz|Tek kullanım
+|Böcek|LSD, mavidil|Aşı, sinek
+|Anneden yavruya|Neospora, BVD|Test, seçme
+#Çoğalma sayısı (R0)
+Bir hastanın bulaştırdığı ortalama sayı. Aşıda koruma hedefi 1 - 1/R0: R0 = 5 ise %80.
+=epi1
+@Duyarlılık, özgüllük ve test seçimi|Sensitivity, specificity and test choice
+>Testin iyi olması yetmez; hastalığın sürüde ne kadar yaygın olduğu sonucu değiştirir.
+#Tanım
+Duyarlılık: hastayı yakalama. Özgüllük: sağlamı temiz bulma.
+#Örnek: duyarlılık %90, özgüllük %95, 1000 hayvan
+|Yaygınlık|Pozitif çıkan|Gerçekten hasta olanı
+|%20|220|180 (%82)
+|%1|59|9 (%15)
+Nadir hastalıkta pozitiflerin çoğu yanlıştır: ikinci test şarttır.
+#Seçim
+|Amaç|Tercih
+|Kaçırmamak (tarama)|Duyarlı test
+|Kesin karar (çıkarma)|Özgül test
+#Birlikte
+Ardışık test özgüllüğü, paralel test duyarlılığı artırır.
+#Örnek kullanım
+Ultrasonla 28-30. günde “boş” deyip prostaglandin verecekseniz, boş tanısının yanlış olma olasılığını sıfıra yaklaştırın: şüphelide bekleyin.
+=epi1,tani
+@Örnekleme: sürüden kaç hayvan alınır?|How many animals to sample
+>İki ayrı soru: “var mı?” az hayvanla, “ne kadar var?” çok hayvanla cevaplanır.
+#Var mı? (güven %95, kusursuz test, büyük sürü)
+|Beklenen yaygınlık|Alınacak
+|%50|5
+|%20|14
+|%10|29
+|%5|59
+|%1|299
+Hepsi temizse “yaygınlık bundan düşük” denir, “yok” denmez.
+#Ne kadar var? (±%10 hata)
+%50 bekleniyorsa 97, %20 bekleniyorsa 62.
+#Seçim
+-Listeden kura; kapıya en yakın 20 hayvan örnek değildir
+-Hastalığa göre hedefleme: yeni ateşlenen, tekrarlayan, zayıf
+#Metabolik profil
+Ortalama değil eşik üstü oran: grupta 12 sağlıklı inek yaygın uygulamadır.
+=epi2
+@Salgın araştırması|Outbreak investigation
+>Önce sürüyü durdur, sonra örnek al, en son suçlu ara.
+#On adım, kısaltılmış
+|Adım|İş
+|1|Gerçekten artış mı? Geçen ayla karşılaştır
+|2|Olgu tanımı yaz
+|3|Say: kim, nerede, ne zaman; grafiğe dök
+|4|Giriş-çıkışı durdur, hastayı ayır
+|5|4-6 yeni ve tedavisiz hayvandan örnek
+|6|Hastalananla hastalanmayanı karşılaştır: yem, grup, yaş, aşı
+|7|Önlem al, sonucu izle
+#Eğrinin anlamı
+Tek sivri tepe: ortak kaynak (yem, su). Basamaklı dalga: hayvandan hayvana.
+#Bildirim
+Kabarcık, ani çoklu ölüm, sinir belirtisi, yavru atma dalgası: <b>resmî bildirim bekletilmez</b>.
+#Son
+Bir sayfalık rapor: ne oldu, neden, ne değiştirildi, hangi sayıyla izlenecek.
+=epi1
+@Kemirgen, kuş ve sinek kontrolü|Pest control
+>Görülen bir fare, görülmeyen yirmisi demektir. Zehirden önce yemek ve yuvayı kaldırın.
+#Kemirgen
+-Yem dökülmesi, çalı, eski saman: kaldır
+-6 mm’den geniş deliği telle kapat
+-Kilitli yem istasyonu, 10-15 m arayla duvar dibi, kroki ve haftalık kontrol
+-Taşıdıkları: Leptospira, Salmonella
+#Kuş
+-Silaj yüzü ve yemlikte ağ, şerit perde; su birikintisi yok
+-Günde yüzlerce kilo yem yiyebilirler; Salmonella ve paratüberküloz taşıyabilirler
+-Korunan türler için izin gerekir
+#Sinek
+[[sinek-mucadelesi|Sinek mücadelesi]]: gübre, ıslak altlık, buzağı bölmesi.
+#Kedi ve köpek
+Kedi yem deposunu kirletir (toksoplazma), köpek plasenta ve çiğ et yemez (neospora, kist hidatik).
+=biyog
+@Ölü hayvanın uzaklaştırılması|Carcass disposal
+>Karkas kapının dışına, aynı gün, damlatmadan. Başıboş köpeğin ulaştığı ölü hayvan, sonraki yılın neosporozudur.
+#İlk iş
+-Ani ölümde şarbonu düşün: açma, sürükleme, bildir
+-Küpe, fotoğraf, kayıt düşümü
+-Nekropsi yapılacaksa beton ve yıkanabilir yerde, ilk 12 saatte
+#Yollar
+|Yol|Not
+|Yetkili toplama, işleme tesisi|İlk tercih
+|Yakma|Yetkili tesis
+|Derin gömme|Su kaynağı ve eğime dikkat; yerel izin, kireç
+|Kompost|Mevzuat izin veriyorsa, çitli, denetimli
+#Hayvansal yan ürün
+Ölü hayvan ve plasenta, kategorisine göre işlenir. Güncel “insan tüketimi amacıyla kullanılmayan hayvansal yan ürünler” yönetmeliğine uyun.
+#Temizlik
+Yeri yıka, dezenfekte et; kepçeyi yem işinde kullanmadan önce yıka.
+=biyog
+@Refah ölçütleri|Animal welfare assessment
+>Ahıra değil ineğe bakın: durağın ölçüsü kâğıtta doğru, ineğin dizi şişse durak yanlıştır.
+#Beş alan
+Beslenme, çevre, sağlık, davranış, duygusal durum.
+#Hayvan üzerinde ölçüm
+|Ölçü|Uyarı eşiği (örnek)
+|Topallık (belirgin ve ağır)|%15-20 üzeri
+|Diz-topuk lezyonu|%15-20 üzeri
+|Zayıf (kondisyon 2 ve altı)|%5 üzeri
+|Kirli meme|%20 üzeri
+|Yıllık inek ölümü|%5 üzeri
+|Buzağı ölümü, 2 gün-60 gün|%5 üzeri
+#Yöntem
+50-100 inek, aynı kişi, üç ayda bir. Fotoğraflı puan kartı.
+#İnsan-hayvan ilişkisi
+Kaçış mesafesi, sağımda tekme, bağırma sayısı.
+#Neden iş için de önemli?
+Topallık ve ağrı gebelik oranını düşürür; refah göstergesi aynı zamanda üreme göstergesidir.
+=refah,durak
+@Hayvana yaklaşma ve tutma|Handling and restraint
+>Acele eden yarım saat kaybeder. Sakin inek geri gelir, korkan inek bir dahakine kaçar.
+#Yaklaşma
+-Sesle haber ver, yandan, omuz hizasından
+-Arkadan ve önden doğrudan yürüme
+-Kaçış alanının kenarında çalış, geri çekilerek ödüllendir
+#Tutma araçları
+|Araç|Kullanım
+|Yemlik kilidi|Toplu işlem, en çok 1 saat
+|Sıkıştırma bölmesi|Transfer, ayak, ameliyat
+|Yular|Baş yana, yere yakın düğüm çözülür olmalı
+|Burunsalık|Kısa süre
+|Kuyruk kaldırma|Dipten ve nazik; kırılabilir
+#Yapılmaz
+Elektrikli dürtü, sopa, kuyruk bükme.
+#Yatırma
+Halatla (Reuff) yumuşak zeminde, aç karınla; işlem 30 dakikayı geçmesin.
+#Transfer ve yıkamada
+Kaymaz zemin, karanlık olmayan koridor, düşük epidural, aynı sakin ekip: kasılan inekte kateter zorlanır.
+=refah
+@Ötenazi kararı ve yöntemi|Euthanasia decision and method
+>Geciken ötenazi, ineğe çektirilen ve hiçbir şey kazandırmayan süredir. Karar ölçütlerini sakin bir günde yazın.
+#Ne zaman?
+-İyileşme olasılığı çok düşük ve ağrı denetlenemiyor
+-24-48 saat uygun bakıma yanıtsız yatan inek
+-Uzun kemik kırığı, yaygın peritonit, soluksuzluk, yaygın kanser
+-Taşınması acı verecek hayvan; kesime gönderilmez
+#Kim ve nasıl?
+Veteriner hekim tarafından, eğitimli kişiyle:
+-Damar içi ruhsatlı ötenazi ilacı, öncesinde derin sedasyon
+-Uygun mekanik yöntem; ardından ikinci öldürme basamağı
+Yalnız ksilazin, potasyum ya da hava vermek <b>kabul edilemez</b>; potasyum ancak bilinci tamamen kapalı hayvanda.
+#Ölümü doğrulama
+Kalp sesi 5 dakika yok, solunum yok, kornea refleksi yok.
+#Sonra
+İlaçlı karkas zehirlidir: köpek ve yaban hayatına ulaşmadan kaldırılır, et olarak kullanılamaz.
+#İnsan
+Bu işi yapan ekip zorlanabilir; nöbetleşin ve konuşun.
+=refah,mevref
+@Sütün bileşimi ve kalitesi|Milk composition and quality
+>Süt parası dört sayıyla hesaplanır: yağ, protein, hücre, bakteri.
+#Bileşim (Siyah Alaca, yaklaşık)
+|Bileşen|%
+|Su|87
+|Yağ|3,6-4
+|Protein|3,1-3,4
+|Laktoz|4,6-4,9
+|Mineral|0,7
+#Kalite
+|Ölçü|Normal|Bozulursa
+|Donma noktası|-0,520 °C ve altı|Su karışması
+|pH|6,6-6,8|Düşük: ekşime; yüksek: mastitis
+|Asitlik|6-8 °SH|Soğutma
+|Yabancı koku|Yok|Silaj, ahır havası, yağ bozulması
+#Değişmenin nedeni
+Yağ rasyon ve lif, protein enerji, laktoz meme sağlığı, donma noktası yıkama suyu ve tuz.
+#Örnek alma
+Tankı 5-10 dakika karıştır, üstten steril kepçe, 4 °C. Karışmamış tanktan alınan yağ sonucu geçersizdir.
+=mast,besihtiyac
+@Süt soğutma, tank ve taşıma|Milk cooling and transport
+>Bakteri sayısını düşüren soğutma değildir; soğutma yalnız artışı durdurur. Temizlik sağımda başlar.
+#Hedef
+-İlk sağımdan sonra 2 saat içinde 4 °C
+-Sonraki sağım eklenince tank 7-10 °C’yi geçmesin
+-Ön soğutucu (plaka) enerji ve kalite kazandırır
+#Bakteri türü neyi gösterir?
+|Sayım|Yüksekse
+|Toplam|Genel temizlik, soğutma
+|Isıya dayanıklı|Makinede süt taşı, eski lastik
+|Koliform|Kirli meme, düşen sağım başlığı
+|Soğuk seven|Yavaş soğutma, kirli tank
+#Yıkama
+Ön durulama 35-40 °C, alkali 70-75 °C başla 45 °C üstünde bitir, durulama; asit düzenli. Kireçli suda asit sıklaşır.
+#Denetim
+Termometre ve yıkama suyunu ayda bir ölçün; meme lastiği üreticinin sağım sayısında değiştirilir.
+=mast
+@Pastörizasyon ve sütle geçen hastalıklar|Pasteurization and milk-borne disease
+>Sağlıklı görünen ineğin çiğ sütü de hastalık taşıyabilir. Kaynatma ya da pastörizasyon pazarlık konusu değildir.
+#Yöntem
+|Yöntem|Isı-süre
+|Düşük|63 °C, 30 dakika
+|Yüksek|72 °C, 15 saniye
+|UHT|135 °C ve üzeri, saniyeler
+|Ağız sütü|60 °C, 60 dakika
+#Geçebilenler
+Brucella, M. bovis, Salmonella, Listeria, Campylobacter, E. coli O157, Coxiella, kene ensefaliti (bölgesel).
+#Öldürmedikleri
+Spor, bazı toksinler (stafilokok zehiri) ve <b>antibiyotik kalıntısı</b>.
+#Denetim
+Alkali fosfataz testi negatif olmalı.
+#Peynir
+Çiğ sütten taze peynir bruselloz için yüksek risktir; olgunlaştırma güvence sayılmaz, mevzuata uyun.
+#Buzağıda
+Atık süt pastörize edilse de antibiyotik kalır: direnç seçer.
+=zoonoz
+@Süt ürünleri teknolojisine giriş|Introduction to dairy technology
+>Ahırdaki hücre sayısı, fabrikada peynir kaybıdır.
+#Ürün ve hammadde
+|Ürün|Belirleyen
+|Peynir|Kazein, kappa-kazein B, hücre sayısı
+|Yoğurt|Protein, antibiyotiksiz süt
+|Tereyağı|Yağ, yağ asidi yapısı
+|Süt tozu|Kuru madde
+#Hücre sayısının bedeli
+200.000’den 500.000’e çıkınca peynir verimi birkaç yüzde düşer; enzimler tadı ve raf ömrünü bozar.
+#Antibiyotik
+Maya kültürünü öldürür: yoğurt tutmaz, peynir şişer.
+#Silaj ve spor
+Kötü silajdaki Clostridium sporu süte geçer, sert peynirde aylar sonra “geç şişme” yapar: temiz meme, iyi silaj.
+#Ortak dil
+Fabrika sonuçlarını (hücre, bakteri, donma, kalıntı, spor) her hafta ahır ekibiyle paylaşın; nedeni ahırda, sonucu fabrikadadır.
+=mast
+@Kesim öncesi muayene|Ante-mortem inspection
+>Kesildikten sonra görülemeyen tek şey, canlıyken nasıl davrandığıdır.
+#Amaç
+Hasta, ilaçlı ve acı çeken hayvanı ayırmak; zoonoz ve ihbarı zorunlu hastalığı kapıda yakalamak.
+#Bakılan
+-Kimlik, pasaport, sevk belgesi, <b>arınma beyanı</b>
+-Duruş, yürüyüş, solunum, salya, sinir belirtisi
+-Ateş kuşkusunda termometre
+-Temizlik: kirli deri, kirli karkas
+#Karar
+|Sonuç|Ne yapılır?
+|Uygun|Kesim
+|Ertelenir|Yorgun, yeni doğum yapmış, arınması dolmamış
+|Ayrı kesim|Şüpheli; en sona
+|Kesilmez|Kuduz, şarbon, tetanoz, ağır genel hastalık
+#Dinlendirme
+Su her zaman; uzun yolculuktan sonra dinlenme.
+#Çiftlikte
+Ayağa kalkamayan hayvan kamyona yüklenmez.
+=codex,etmuayene
+@Kesim sonrası et muayenesi|Post-mortem inspection
+>Kafa, akciğer, kalp, karaciğer, bağırsak, böbrek, karkas: bir düzen içinde, lenf yumrularıyla.
+#Nereye bakılır?
+|Yer|Ne aranır?
+|Kafa|Çiğneme kasında kist, lenfte tüberküloz, dil
+|Akciğer|Lenf, kist, apse
+|Kalp|Kapak, kist, yabancı cisim
+|Karaciğer|Kelebek, apse, kist
+|Böbrek|Renk, apse
+|Karkas|Morluk, iğne yeri, sarılık, ödem
+#Karar
+Uygun, bölge çıkarılır, koşullu (ısıl işlem, dondurma), tümü imha. Tek apsede organ, yaygın hastalıkta karkas imha edilir.
+#Riskli dokular
+Yaşa göre beyin, omurilik, bademcik ayrılır ve işaretlenir.
+#Geri bildirim
+Karaciğer apsesi ve kelebek oranı, çiftliğin bedava sağlık raporudur: kesimhaneden düzenli isteyin.
+=codex,etmuayene
+@Et kalitesi ve koyu et (DFD)|Meat quality and DFD
+>Kesimden önceki son 24 saat, aylarca süren besiyi bozabilir.
+#DFD nedir?
+Koyu, sert, kuru et. Stresle glikojen biter, et asitleşemez: pH 24 saatte 6,0’ın üzerinde kalır. Çabuk bozulur, vitrinde satılmaz.
+#Nedenler
+Yabancı hayvanlarla karıştırma, uzun yol, açlık-susuzluk, soğuk ve yağmur, kızgın düve, genç boğa.
+#Önleme
+-Aynı grubu birlikte taşı, karıştırma
+-Yükleme rampası eğimi az, sopasız
+-Kesimhanede su, kısa bekleme
+-Kızgınlıktaki dişiyi ertele
+#Diğer ölçüler
+|Ölçü|Neye bakılır?
+|Mermerleşme|Kas içi yağ: ırk, enerji, süre
+|Gevreklik|Yaş, olgunlaştırma (7-21 gün)
+|Renk ve yağ rengi|Yaş, mera (sarı yağ)
+|Morluk ve iğne izi|Tutma, iğne yeri: boyun
+=besi,codex
+@Yan ürünler ve imha|By-products and disposal
+>Çöp değil, sınıflandırılmış malzeme: yanlış kutuya atılan ürün hayvan yemine dönebilir.
+#Kategori (AB ile uyumlu sınıflama)
+|Kategori|Örnek|Sonu
+|1, en riskli|BSE riskli doku, yasak madde kalıntısı|Yakma
+|2|Ölü hayvan, kalıntılı ürün, gübre|Yakma, gübre, biyogaz
+|3, düşük|İnsan tüketimine uygunken kullanılmayan|İşlenip yem, pet maması
+#Çiftlikte doğanlar
+Ölü buzağı, plasenta, atık süt, ilaçlı süt, kesici atık.
+#Tıbbi atık
+İğne ve bistüri delinmez kutuya, ilaç kalıntıları ayrı; çöpe ve gübre çukuruna atılmaz.
+#Yasak
+Geviş getirene hayvansal protein yedirmek. Köpeğe çiğ sakatat vermek.
+#Kayıt
+Teslim belgesi: tarih, miktar, alan firma. Saklama süresi için yürürlükteki yönetmeliğe bakın.
+=codex,bse
+@HACCP ve izlenebilirlik|HACCP and traceability
+>HACCP kâğıt işi değildir: “tehlike nerede girer, nerede durdurabilirim, durdurduğumu nasıl bilirim?”
+#Yedi ilke
+Tehlike analizi, kritik nokta, sınır, izleme, düzeltme, doğrulama, kayıt.
+#Çiftlik örneği
+|Kritik nokta|Sınır|İzleme
+|Antibiyotikli süt|Kalıntı testi negatif|Her tedavi, tank öncesi
+|Tank ısısı|4 °C, 2 saat|Her sağım
+|Kesim sevki|Arınma dolmuş|Çift imza
+|Mama ve atık süt|60 °C, 60 dk|Kayıt cihazı
+#Düzeltme
+Sınır aşılınca ne yapılacağı önceden yazılı: tankı ayır, fabrikayı ara, kayda al.
+#İzlenebilirlik
+Bir adım geri, bir adım ileri: yem partisi, ilaç partisi, hayvan, süt. Deneme: rastgele bir tarihin yem partisini 2 saat içinde bulabiliyor musunuz?
+=codex
+@Gıda kaynaklı enfeksiyonlar|Foodborne infections
+>Sağlıklı inek taşır, hijyen kırar, pişirme öldürür.
+#Başlıcaları
+|Etken|Kaynak|İnsanda
+|E. coli O157|Az pişmiş kıyma, çiğ süt; sığır belirtisiz taşır|Kanlı ishal, böbrek
+|Salmonella|Et, süt|İshal, kan zehirlenmesi
+|Campylobacter|Çiğ süt|İshal
+|Listeria|Yumuşak peynir|Gebede düşük
+|S. aureus|Soğutulmamış süt|Saatler içinde kusma
+|C. perfringens|Yavaş soğuyan yemek|Kramp
+#Çiftlikte önlem
+Kesime temiz hayvan, temiz meme, hızlı soğutma, sinek ve kemirgen denetimi, ziyaretçinin el yıkaması.
+#Evde
+Çiğ süt içilmez; kıyma 71 °C. Çocuk, yaşlı ve gebe risk altındadır.
+=zoonoz
+@Zoonozlara genel bakış|Overview of zoonoses
+>Hekim hastalığı eve götürür: eldiven ve el yıkama, en ucuz aşıdır.
+#Yola göre
+|Yol|Hastalık
+|Yavru atık, zar, doğum|Bruselloz, Q humması, leptospiroz, listeriyoz, klamidya
+|Süt, et|Bruselloz, tüberküloz, Salmonella, E. coli
+|Deri teması|Mantar, şarbon, psödokaupoks
+|Isırık, salya|Kuduz
+|Dışkı, ishalli buzağı|Kriptosporidyum, Salmonella
+|Kene|Kırım-Kongo kanamalı ateşi
+#KKKA
+Sığırda belirti vermez, insanda öldürücüdür: <b>kene çıplak elle ezilmez</b>, kesim ve kan alımında eldiven.
+#Yüksek risk grubu
+Gebe, bağışıklığı baskılanmış, küçük çocuk: doğum ve hasta buzağı bölmesine girmez.
+#Belirti varsa
+Uzayan ateş, gece terlemesi, eklem ağrısında hekime “sığırla çalışıyorum” deyin.
+=zoonoz
+@Tek Sağlık ve antibiyotik direnci|One Health and antimicrobial resistance
+>Direnç ahırda da hastanede de aynı gendir. Birinde seçilen öbürüne gider.
+#Öncelik sınıfları (ilke)
+|Basamak|Örnek|Kullanım
+|İlk|Penisilin, tetrasiklin|Uygun tanıda
+|Dikkatli|Makrolid, amoksisilin-klavulanat|İlk seçenek yetmezse
+|Kısıtlı|3-4. kuşak sefalosporin, florokinolon, kolistin|Antibiyogramla, son
+#Sürüde ölçme
+Yılda inek başına tedavi günü; kısıtlı grup payı (%5’in altı hedef); kuruya çıkarmada antibiyotiksiz oran.
+#En çok kazandıran üç iş
+-Hafif ve orta mastitiste kültüre göre tedavi
+-Seçici kuruya çıkarma
+-Buzağı ishalinde rutin antibiyotiğin kalkması
+#Ekip
+Yazılı tedavi protokolü; kısıtlı ilaç yalnız hekim imzasıyla; altı ayda bir gözden geçirme. Ayrıntı: [[recete|reçete ve antibiyotik]].
+=farma,zoonoz
+@Kist hidatik ve köpek kontrolü|Echinococcosis and dog control
+>Hastalığın sigortası çoban köpeğinin tabağındadır: çiğ sakatat girmezse döngü biter.
+#İnsanda
+Köpek dışkısındaki yumurta el, sebze ve tüyle alınır; yıllar sonra karaciğer ve akciğerde kist. Etten bulaşmaz.
+#Çiftlik kuralları
+|Kural|Sıklık
+|Köpeklere prazikuantel|Riskli bölgede 4-6 haftada bir; hekim planıyla
+|İlaçtan sonra 2-3 gün bağlama, dışkıyı imha|Her uygulama
+|Sakatatı kilitli kapta toplama|Her kesim, ölüm
+|Başıboş köpeğe karşı çit|Sürekli
+|Bahçe ve yem deposuna köpek girmemesi|Sürekli
+#Ek yararlar
+Aynı önlemler neosporoz ve sarkosistozu da azaltır.
+#Çalışana
+Köpeği sevdikten sonra el yıkama; aile taraması için halk sağlığı birimi.
+Hayvandaki bulgu: [[kist-hidatik|kist hidatik]].
+=sestod,zoonoz
+@Çevre sağlığı ve atık yönetimi|Environmental health and waste
+>Beş atık, beş ayrı yol. Karışınca hepsi pahalı atık olur.
+#Ayırma
+|Atık|Yol
+|Gübre|Sızdırmaz depo, analizli uygulama
+|Ölü hayvan, plasenta|Hayvansal yan ürün
+|İğne, bistüri|Delinmez kutu, lisanslı firma
+|İlaç artığı, hormonlu malzeme|Tehlikeli/tıbbi atık; lavaboya dökülmez
+|Plastik, balya ipi|Geri kazanım; yakılmaz
+#Azot ve metan
+Süt üre azotunu 12 dolayında tutmak, hastalığı ve açık günü azaltmak, litre başına salımı da düşürür.
+#Su
+Ayak banyosu çözeltisi (bakır, formalin) toprağa ve dereye verilmez; bakır toprakta birikir.
+#Ayak izi
+En etkili yol verimli ve uzun ömürlü inek: sürü yenileme oranı azaldıkça süt başına çevre yükü düşer.
+#Mevzuat
+İzin ve depolama koşulları işletme büyüklüğüne göre değişir; il çevre müdürlüğünden doğrulayın.
+=zoonoz,biyog
+@Embriyo ve sperma üretimi mevzuatı|Rules for embryo and semen production
+>Form doldurmak işin sonu değil, hayvanın hukuki kimliğidir. Eksik form, soy kütüğüne giremeyen buzağı demektir.
+#Dayanak
+-5996 sayılı Kanun
+-Embriyo Üretimine Dair Tebliğ, No 2026/8 (22 Haziran 2026)
+-Sperma Üretimine Dair Tebliğ (2026/4) ve 19 Aralık 2026 tarihli ekler
+#Sık kullanılan ekler
+|Ek|İçerik
+|EK-10|İn vivo embriyo üretimi bilgi formu (donör başına)
+|EK-12|Embriyo üretim, satış, transfer bilgi formu
+#Dikkat
+-Cinsiyeti belirlenmiş sperma formda belirtilir
+-Evre, kod, sayı ve tarih etiketle aynı olmalı
+-Donör ve alıcı küpesi kayıt sistemiyle eşleştirilir
+-Formun özgün düzeni değiştirilmez
+#Güncellik
+Tebliğler değişir; her yılın başında Resmî Gazete ve il müdürlüğünden sürümü doğrulayın. Bu sayfa hukuki görüş değildir.
+=embteblig,spermteblig
+@Hayvan refahı mevzuatı|Animal welfare legislation
+>Sahada en çok ilgilendiren üç yönetmelik: çiftlik hayvanları, buzağı, nakil.
+#Başlıcaları
+|Düzenleme|Konu
+|5996 sayılı Kanun|Genel yükümlülük
+|Çiftlik Hayvanlarının Refahına İlişkin Yönetmelik (23.12.2011)|Bakım, kayıt, barınak
+|Buzağıların Korunması Yönetmeliği (22.11.2014)|Bölme, ışık, besleme
+|Nakil sırasında refah yönetmeliği|Araç, süre, belge
+#Buzağı yönetmeliğinden
+-6 aya kadar sığır “buzağı” sayılır
+-Günde en az iki kez besleme
+-Sürekli karanlık yasak
+-Yemdeki demir ortalama en az 4,5 mmol/l kan hemoglobini sağlamalı
+-Otomatik donanım günde en az bir kez denetlenir
+#Nakilde
+Yolculuğa uygun olmayan (ayağa kalkamayan, yeni doğum yapmış, ağır yaralı) hayvan taşınmaz.
+#Güncellik
+Ayrıntı ve cezalar değişebilir: metni mevzuat.gov.tr’den doğrulayın.
+=buzmevzuat,mevref,nakil
+@Veteriner hekimliği tarihi|History of veterinary medicine
+>Mesleğin okulunu açtıran sığır vebasıdır.
+#Dönüm noktaları
+|Yıl|Olay
+|1762|İlk veteriner okulu, Lyon: Claude Bourgelat
+|1842|İstanbul’da ilk veteriner eğitimi: Godlewsky
+|1902|Sığır vebası etkeninin süzülebilir olduğunun gösterilmesi: Adil Bey ve Nicolle
+|1949|Spermanın gliserolle dondurulması: Polge ve arkadaşları
+|1951|Embriyo transferiyle ilk buzağı, Wisconsin
+|1981|İlk IVF buzağısı, ABD
+|1996|Koyun Dolly: erişkin hücreden ilk klon memeli
+|2009|Sığırda genomik değerlendirmenin yaygın kullanımı
+|2011|Sığır vebasının yok edildiğinin ilanı
+#Türkiye’de
+Mehmet Âkif Ersoy’un veteriner hekim olması mesleğin kültürel belleğinde özel yer tutar. Pendik ve Etlik enstitüleri aşı ve tanıda öncülük etti.
+=vettarih
+@Mesleki etik ve hekim sorumluluğu|Professional ethics
+>Dört taraf vardır: hayvan, sahibi, toplum, meslek. İyi karar dördüne de açıklanabilendir.
+#İlkeler
+Yarar, zarar vermeme, özerklik (bilgilendirilmiş onam), adalet.
+#Sahada ikilemler
+|Durum|İlke
+|Arınma dolmadan kesim isteği|Halk sağlığı önce gelir: <b>hayır</b>
+|Tedavi pahalı, hayvan acı çekiyor|Seçenek olarak ötenazi konuşulur
+|İhbarı zorunlu hastalığı gizleme isteği|Bildirim hekimin yükümlülüğüdür
+|Kayıtta tarih değiştirme isteği|Yapılmaz; belge sahteciliğidir
+|Hata yaptım|Söyle, kaydet, düzelt
+#İşletme hekimi
+Bağlılık ile mesleki bağımsızlık çatışabilir: karşı görüşünüzü yazılı ve gerekçeli verin.
+#Gizlilik
+İşletme ve hayvan verisi izinsiz paylaşılmaz; yasal bildirim istisnadır.
+=vettarih
+@Hayvan deneyleri ve etik kurul izni|Animal experiments and ethics approval
+>“Küçük bir deneme yapacağız” cümlesi izin gerektirebilir. Önce sor, sonra başla.
+#Kurullar
+-HADMEK: merkezi etik kurul
+-HADYEK: yerel etik kurullar (üniversite, araştırma kuruluşu)
+Dayanak: 15 Şubat 2014 tarihli yönetmelik.
+#Gerekebilir mi?
+|İş|Genel eğilim
+|Ruhsatlı ilacın olağan kullanımı, sürü kaydını inceleme|Yönetmelik deneysel olmayan tarımsal ve klinik uygulamayı ayrı tutar
+|Ek kan, biyopsi, ruhsatsız ürün, kontrol grubunu tedavisiz bırakma|Sorulmalı
+|Yayın yapılacaksa|Dergi belge ister
+Karar kurulundur; yazılı görüş alın.
+#Başvuruda
+Amaç, hayvan sayısının hesabı, ağrı yönetimi, sonlandırma ölçütü, sorumlu hekim. 3R: yerine koyma, azaltma, iyileştirme.
+#İpucu
+İzin geriye dönük verilmez: makale düşüncesi varsa denemeden <b>önce</b> başvurun.
+=hadyek
+@Çiftlik sahibi ve ekiple iletişim|Communication with owners and teams
+>Doğru öneri, anlaşılmadıysa yapılmamış öneridir.
+#Dört adım
+-Sor: “Siz sorunu nasıl görüyorsunuz?”
+-Dinle ve özetle
+-Bir ya da iki öneri, nedeni ve beklenen sayıyla
+-Kim, ne zaman, nasıl bakacağız
+#Veriyle konuşma
+|Yerine|Böyle
+|“Tohumlama kötü”|“Haziranda 100 tohumlamadan 28 gebe; geçen yıl 36”
+|“Kim yaptı?”|“Hangi basamakta kayıyor?”
+|“Hep böyle”|“Son üç ayda 9 olgu”
+#Zor haber
+Kısa ve açık söyleyin, susun, seçenekleri sıralayın. Beklentiyi olasılıkla anlatın: “on hayvandan ikisi düzelir”.
+#Yönetime
+Tek sayfa: sorun, bedeli, öneri, gereken, risk. Eki sonra.
+#Ekipte
+Yeni fikri sahada çalışanla birlikte deneyin: sahiplenilen değişiklik kalıcı olur.
+=vettarih
+@Mesleki terimler sözlüğü|Glossary of terms
+>Parçaları bilen, duymadığı terimi çözer.
+#Ön ekler
+|Ek|Anlamı|Örnek
+|hipo-|Az|Hipokalsemi
+|hiper-|Çok|Hiperketonemi
+|an-, a-|Yok|Anöstrus
+|dis-|Güç, bozuk|Distosi
+|endo-|İç|Endometrium
+|peri-|Çevre|Perikard
+|poli-|Çok|Poliartrit
+#Son ekler
+|Ek|Anlamı|Örnek
+|-itis|İltihap|Mastitis
+|-ektomi|Çıkarma|Ovariektomi
+|-otomi|Kesme, açma|Rumenotomi
+|-ostomi|Ağızlaştırma|Üretrostomi
+|-oz|Durum|Asidoz
+|-emi|Kanda|Septisemi
+|-üri|İdrarda|Hematüri
+#Üreme kısaltmaları
+|Kısaltma|Açılımı
+|CL|Sarı cisim
+|ET|Embriyo transferi
+|MOET|Süperovulasyon ve ET
+|OPU|Canlıdan oosit toplama
+|IVF, IVP|Laboratuvarda dölleme, üretim
+|TAI|Sabit zamanlı tohumlama
+|DIM|Sağılan gün
+|PR|Gebelik hızı
+|VWP|Gönüllü bekleme süresi
+|PAG|Gebelik proteini
+=vettarih

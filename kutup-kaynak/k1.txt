@@ -1,0 +1,619 @@
+@Genel muayene sırası|Order of the physical examination
+>Uzaktan bakış, arkadan başlama, soldan sağa dolaşma. Aynı sıra her seferinde yapılırsa atlanan olmaz.
+#Sıra
+|Nerede|Ne
+|Uzaktan|Duruş, sırt, iştah, solunum, karın biçimi
+|Arkada|Ateş, dışkı, idrar (keton), mukoza, akıntı
+|Solda|Kalp, akciğer, rumen hareketi, ping
+|Sağda|Akciğer, karaciğer, ping, çalkalama
+|Önde|Burun, göz, ağız, kulak ısısı
+|Altta|Meme, ayak, göbek
+|Son|Makattan muayene
+#Beş dakikalık taze inek bakışı
+Ateş, iştah, rumen, rahim akıntısı, meme, keton.
+#Kayıt
+Normal bulguyu da yazın; “bakılmadı” ile “normal” aynı şey değildir.
+=muayene
+@Ateşi olan inekte ayırıcı tanı|Differential diagnosis of fever
+>Eşik genellikle 39,5 °C’dir. Ateş tanı değil, aramaya başlama işaretidir.
+#Nereye bakılır?
+|Sistem|İpucu
+|Rahim|Doğumdan sonra ilk 10 gün, kötü kokulu akıntı
+|Meme|Sert lob, sulu süt
+|Akciğer|Hızlı solunum, akıntı, öksürük
+|Karın|Sırtı kambur, inleme
+|Ayak|Şiş, sıcak tırnak çevresi
+|Kan|Solukluk, sarılık, koyu idrar; kene mevsimi
+|Birden çok hayvan|Bulaşıcı hastalık
+#Yanıltan
+Sıcak stresinde vücut ısısı yükselir; gölgede ve sabah yeniden ölçün.
+#Kaynak bulunamazsa
+Kan yayması, kan sayımı, süt ve idrar kontrolü. Körlemesine antibiyotik sonraki tanıyı zorlaştırır.
+=muayene
+@Ağrı belirtileri ve ağrı skoru|Pain signs and scoring
+>Sığır av hayvanıdır, ağrısını saklar. İnsan uzaktayken bakmak gerekir.
+#Belirtiler
+-Kulaklar geride ve düşük, göz çevresi gergin
+-Sırt kambur, baş omuz hizasının altında
+-Yaklaşınca geç tepki, ayrı durma
+-İştah ve geviş azalması, diş gıcırdatma, inleme
+#Basit puan
+|Başlık|0|1|2
+|İlgi|Çevreye bakar|İsteksiz|İlgisiz
+|Baş|Omuz üstü|Hizada|Altında
+|Kulak|Önde, hareketli|Yana|Geride
+|Sırt|Düz|Hafif|Belirgin kambur
+Toplam 4 ve üzeriyse ağrı kesici değerlendirin.
+#Ne zaman beklenir?
+Güç doğum, mastitis, topallık, boynuz köreltme, her ameliyat. Ağrı kesici işlemden <b>önce</b> verilirse daha iyi çalışır.
+=muayene
+@Şok ve endotoksemi|Shock and endotoxemia
+>Koliform mastitis, metritis, abomazum dönmesi ve kanamalı bağırsak aynı tabloya çıkar: dolaşım çöküşü.
+#Belirtiler
+-Soğuk kulak ve ayak, nabız 100’ün üzerinde
+-Dişeti koyu kırmızı ya da mor, dolma süresi 2 saniyenin üzerinde
+-Göz çökmesi, yatma; ateş önce yüksek, sonra düşük
+#İlk saat
+-Nedeni bulun: meme, rahim, karın
+-Damar içi hipertonik tuzlu su, ardından bol su içirme
+-Endotoksin etkisi için NSAİİ; kurumuş hayvanda böbreğe dikkat
+-Kalsiyum düşüklüğü eşlik eder: kalbi dinleyerek yavaş
+#İzlem
+Nabız, dişeti ve idrar çıkışı düzeliyor mu? Ayrıntı: [[sivilar|damar içi sıvılar]].
+=muayene
+@Subklinik hipokalsemi|Subclinical hypocalcemia
+>İnek ayaktadır ama kalsiyumu düşüktür. İlk günlerde çok yaygındır ve metritis, ketozis, abomazum kaymasına zemin hazırlar.
+#Eşik
+Toplam kalsiyum için 2,0-2,15 mmol/l (8,0-8,6 mg/dl) altı kullanılır. Doğumdan hemen sonraki geçici düşüş yerine <b>2-4. günde süren düşüklük</b> daha anlamlıdır.
+#Kimde?
+İkinci ve sonraki doğumlar, önceki süt humması, yüksek potasyumlu kuru dönem yemi.
+#Yaklaşım
+-Ayaktaki ineğe damar içi kalsiyum değil, ağızdan bolus
+-Herkese değil; yaşlı, topal, yüksek verimli ineğe öncelik
+-Sürüde: [[dcad|negatif DCAD]] ve magnezyum
+#İzleme
+Ayda 10-12 taze inekten kan; oran yüksekse kuru dönem rasyonuna dönün.
+=sutku
+@Doğum sonrası hemoglobinüri|Postparturient hemoglobinuria
+>Doğumdan 1-6 hafta sonra, yüksek verimli inekte fosfor düşüklüğüyle alyuvarların parçalanması.
+#Belirtiler
+Koyu kırmızı-kahverengi idrar, solukluk, sarılık, hızlı nabız, halsizlik. Ateş genellikle yoktur.
+#Zemin
+Fosforca fakir yem, fazla lahanagil ve pancar yaprağı, bakır eksikliği.
+#Ayırma
+[[babezyoz|Babezyozda]] ateş ve kene, basiller hemoglobinüride yüksek ateş ve ani ölüm vardır. Kan yayması ve serum fosforu isteyin.
+#Yaklaşım
+-Fosfor: sodyum fosfat bileşikleri; yalnız hipofosfit ya da organik fosfor içeren ürün serum fosforunu yükseltmez
+-Ağır kansızlıkta kan nakli
+-Stressiz ortam, rasyonda fosfor
+=beshast
+@Basit hazımsızlık|Simple indigestion
+>Başka hastalık bulunamayınca konan tanıdır. Yem değişikliği öyküsü olmadan “hazımsızlık” demeyin.
+#Nedenler
+Ani yem değişimi, bozuk silaj, donmuş ya da küflü yem, aşırı yeme.
+#Bulgu
+-İştah ve süt birden düşer, rumen yavaş
+-Ateş, nabız ve genel durum normal
+-Çoğu kez birkaç inek birden
+#Önce dışlayın
+Ketozis, abomazum kayması, hipokalsemi, yabancı cisim, başlangıç asidozu.
+#Yaklaşım
+-Şüpheli yemi kaldırın, iyi kuru ot ve su verin
+-Ağızdan sıvı, rumen hareketi sürmüyorsa rumen içeriği aktarımı
+-24-48 saatte düzelmiyorsa tanı yanlıştır, baştan muayene edin
+=hazim
+@Rumen alkalozu ve üre zehirlenmesi|Rumen alkalosis and urea toxicity
+>Rumende amonyak hızla birikir, pH 7,5’in üzerine çıkar. Dakikalar içinde ölümcül olabilir.
+#Nedenler
+İyi karışmamış üre, alışmadan üre, üreli yem suyu, çok proteinli ama az enerjili rasyon.
+#Belirtiler
+Yemden 30-120 dakika sonra titreme, salya, sancı, şişkinlik, sendeleme, kasılma.
+#İlk iş
+-Yemi hemen çekin
+-Rumene sirke ve bol soğuk su: asit amonyağı bağlar, soğuk su yıkımı yavaşlatır
+-Şişkinlikte sonda ya da trokar
+-Ağırda rumen boşaltma
+#Önleme
+Üreyi 2-3 haftada alıştırın, buzağıya ve aç hayvana vermeyin, karışımı denetleyin.
+=ure
+@Vagus hazımsızlığı (Hoflund)|Vagal indigestion
+>Karın haftalar içinde büyür, inek zayıflar, dışkı azalır. Arkadan bakınca <b>solda elma, sağda armut</b> biçimi tipiktir.
+#Nedenler
+Yabancı cismin yapışıklığı, abomazum dönmesi sonrası, karaciğer ya da retikulum apsesi, löykoz, ileri gebelik.
+#Türleri
+|Tıkanma yeri|Bulgu
+|Retikulum-omazum çıkışı|Rumen dolu, köpüklü; kan klorürü normal
+|Pilor|Abomazum dolu, kan klorürü düşük, rumen klorürü yüksek
+Nabız yavaşlayabilir.
+#Yaklaşım
+-Nedeni ultrason ve rumenotomiyle arayın
+-Sıvı, elektrolit, rumen boşaltma
+-İleri gebelikte doğumdan sonra düzelebilir
+-Abomazum dönmesinden sonra gelişende beklenti kötüdür
+=vagus
+@Abomazum tıkanması|Abomasal impaction
+>Kalitesiz, lifli kaba yem ve az suyla abomazumun kuru içerikle dolmasıdır. Sütçü inekte çoğu kez vagus sorununun parçasıdır.
+#Zemin
+Soğuk kış, su donması, saman ağırlıklı yem, kum ve toprak.
+#Bulgu
+Günler süren iştahsızlık, sağ alt karında dolgunluk, az ve sert dışkı, kilo kaybı. Kanda klorür ve potasyum düşük, alkaloz.
+#Yaklaşım
+-Sıvı ve elektrolit
+-Kaydırıcı ve yumuşatıcı ağızdan; yanıt yavaştır
+-Değerliyse ameliyat, geç olguda sonuç kötü
+#Önleme
+Kışın ılık su, kaba yem kalitesi, yeterli protein ve enerji.
+=abomtik
+@Çekum genişlemesi ve dönmesi|Cecal dilatation and volvulus
+>Sağ arka karında ping. Sağ abomazum kaymasından ayırmak tedaviyi değiştirir.
+#Ayırma
+|Özellik|Çekum|Sağ abomazum
+|Ping yeri|Açlık çukurunun arka üst bölümü, leğene doğru|8-13. kaburga, öne doğru
+|Makattan|Leğene uzanan kör uçlu silindir|Genelde ele gelmez
+#Zemin
+Doğum sonrası, hipokalsemi, çok nişastalı yem.
+#Yaklaşım
+-Yalnız genişleme, iyi genel durum: kaba yem, kalsiyum, sıvı ve yakın izlem
+-Dönme, hızlı nabız, dışkı yokluğu: sağ yandan acil ameliyat, çekumu boşaltma
+-Yineleme olabilir
+=bagirsak
+@İnvaginasyon|Intussusception
+>Bağırsağın bir bölümü öbürünün içine girer. Başta sancı, sonra sessizlik ve kanlı mukus gelir.
+#Kimde?
+Her yaşta; 1-2 aylık buzağıda daha sık. İshal, parazit ve polip zemin hazırlar.
+#Bulgu
+-İlk 12-24 saat tekmeleme, yatıp kalkma
+-Sonra dışkı kesilir, <b>koyu kanlı mukus</b> gelir
+-Makattan sert, sosis biçimli ağrılı yapı; ultrasonda iç içe halkalar
+#Yaklaşım
+Tek tedavi ameliyattır: etkilenen bölüm çıkarılır. Sıvı ve antibiyotikle beklemek zaman kaybıdır. Erken ameliyat edilende şans vardır.
+=bagtikan
+@Bağırsak düğümlenmesi|Intestinal volvulus
+>Bağırsak ya da askısı kendi çevresinde döner. Saatler içinde şoka götürür.
+#Bulgu
+-Ani, şiddetli sancı, sağda şişkinlik
+-Çok sayıda küçük ping, çalkalama sesi
+-Nabız 120’nin üzerinde, soğuk uçlar
+-Makattan gergin, şiş bağırsak halkaları
+#Ayırma
+Kanamalı bağırsak, invaginasyon, çekum dönmesi, rahim dönmesi.
+#Yaklaşım
+-Ağrı kesici ve damar sıvısı verip <b>hemen karar</b>: ameliyat ya da kesim veya ötenazi
+-Birkaç saat “izleyelim” demek şansı bitirir
+-Arınması süren ilaç verildiyse kesime gönderilemez; ilaçtan önce kararı düşünün
+=bagtikan
+@Kanamalı bağırsak sendromu|Hemorrhagic bowel syndrome
+>Ani süt kesilmesi, sağ karında şişlik, böğürtlen reçeli gibi dışkı. Çoğu hayvan iki günde ölür.
+#Ne biliniyor?
+İnce bağırsağa kanama olur, pıhtı bağırsağı tıkar. C. perfringens A ve Aspergillus fumigatus suçlanır, ama <b>neden kesin değildir</b>.
+#Kimde?
+Yüksek verimli, doğumdan sonraki ilk 3-4 ayda, çok nişastalı rasyon alan inek.
+#Bulgu
+Solukluk, soğuk uçlar, dışkının kesilmesi ya da koyu pıhtı; ultrasonda içi yoğun genişlemiş halkalar.
+#Yaklaşım
+Ameliyatta pıhtıyı ezip ilerletme en iyi şanstır, yine de ölüm yüksektir. Sürüde rasyon geçişini, küflü yemi ve lif düzeyini gözden geçirin.
+=bagirsak
+@Peritonitis|Peritonitis
+>Sığır karın iltihabını çoğu kez sınırlar. Yerel olan iyileşir, yaygın olan hızla öldürür.
+#Nedenler
+Yabancı cisim, delinen abomazum ülseri, rahim yırtığı, sezaryen, trokar, karın içi iğne.
+#Bulgu
+|Yerel|Yaygın
+|Hafif ateş, sırt kambur, inleme|Şok, nabız 100 üzeri
+|Rumen yavaş|Rumen durmuş, dışkı yok
+|İştah azalmış|Yatma, soğuk uçlar
+#Tanı
+Geri ağrı testi, ultrasonda fibrin ve sıvı, karın sıvısında bulanıklık, yüksek fibrinojen.
+#Yaklaşım
+Nedeni gidermek, geniş etkili antibiyotik, NSAİİ, sıvı. Yaygın peritonitte beklenti kötüdür. Ayrıntı: [[rpt|yabancı cisim hastalığı]].
+=periton
+@Karın ağrısı (kolik) ayırıcı tanısı|Differential diagnosis of colic
+>Sığırda şiddetli kolik seyrektir. Görülüyorsa ciddiye alın ve sağ tarafa bakın.
+#Hızlı ayrım
+|Bulgu|Düşündürür
+|Kuyruk sallama, sık idrar duruşu|İdrar taşı
+|Sağda ping ve sancı|Abomazum ya da çekum dönmesi
+|Kanlı mukus, dışkı yok|İnvaginasyon
+|İleri gebe, burgu vajina|Rahim dönmesi
+|Birden çok hayvan, salya|Zehirlenme
+|Yemden sonra hafif sancı, gazlı dışkı|Kas kaynaklı kolik
+#Ameliyat işaretleri
+Ağrı kesiciye rağmen süren sancı, nabız 100 üzeri, 24 saattir dışkı yok, makattan şiş halkalar.
+#Not
+Ağrı kesici belirtiyi saklar; verdiğiniz saati yazın ve 2-3 saat sonra yeniden muayene edin.
+=bagtikan
+@Erişkin sığırda ishal: ayırıcı tanı|Diarrhea in adult cattle
+>Üç soru yolu açar: kaç hayvan, kaç gündür, ateş ya da kan var mı?
+#Ayırma
+|Tablo|Düşündürür
+|Sürünün çoğu, kış, kısa süreli, süt düşer|Kış dizanterisi
+|Tek inek, haftalardır, iştahı iyi, zayıflıyor|[[paratb|Paratüberküloz]]
+|Ateş, kan, zar parçaları|[[salmonella|Salmonelloz]]
+|Ağız yarası, genç hayvan|[[bvd|BVD]], CGK
+|Merada, genç, zayıf|[[mide-kurt|Kurt]], [[kelebek|kelebek]]
+|Yem değişiminden sonra, asit kokulu|Asidoz, hazımsızlık
+|Ani, sinir belirtisiyle|Zehirlenme
+#İlk örnekler
+Dışkı (kültür, PCR, yumurta sayımı), kan, gerekirse yem. Örneği antibiyotikten önce alın.
+#Hemen yapılacak
+Su ve tuz, ağırda sıvı; hasta bölmesi; elden ele bulaşmaya karşı çizme ve eldiven. Salmonella insana geçer.
+=bagirsak
+@Kış dizanterisi|Winter dysentery
+>Birkaç gün içinde ahırın yarısına yayılan, koyu, bazen kanlı, sulu ishal. Ölüm azdır, süt kaybı büyüktür.
+#Etken
+Bovine koronavirüs baş şüphelidir. Dışkı ve solunumla yayılır, taşıyıcı hayvan ve kirli çizme getirir.
+#Belirtiler
+-Kuluçka 2-8 gün
+-Hafif ateş, öksürük, burun akıntısı eşlik edebilir
+-Süt %10’dan fazla düşebilir; eski düzeye dönüş haftalar alır
+-Genç ineklerde daha ağır
+#Yaklaşım
+-Temiz su, tuz, iyi kuru ot; ağır ineğe sıvı
+-Antibiyotik virüse etkisizdir
+-Kanlı ishalde salmonella ve koksidiyozu dışlayın
+#Önleme
+Yeni hayvanı ayırma, çizme temizliği, havalandırma.
+=bagirsak
+@Beslenme kaynaklı ishal|Nutritional diarrhea
+>Ateş yoktur, aynı grubu aynı gün vurur, yem düzelince 2-3 günde geçer.
+#Nedenler
+|Yem|Dışkı
+|Fazla nişasta, hızlı geçiş|Köpüklü, gri, tane görülür
+|Çok genç ot, fazla protein|Koyu yeşil, sulu
+|Küflü, kızışmış silaj|Değişken, iştah düşük
+|Fazla tuz, kükürtlü su|Sulu
+|Fazla bypass yağ|Parlak, yumuşak
+#Yaklaşım
+-Yemlikte eleme, karıştırma süresi ve partikül boyunu ölçün
+-Son 10 gündeki yem değişikliğini yazın
+-Kaba yemi artırın, tamponu değerlendirin
+#Uyarı
+Süren, zayıflatan ya da kanlı ishal beslenmeye bağlanmaz; örnek alın.
+=beshast
+@Karaciğer yetmezliği ve sarılık|Hepatic failure and jaundice
+>Sarılık önce “kan mı yıkılıyor, karaciğer mi bozuk?” sorusunu sordurur.
+#Ayırma
+|Tür|Bulgu|Örnek
+|Kan yıkımı|Solukluk, koyu idrar|Babezyoz, leptospiroz
+|Karaciğer|İştahsızlık, sinirsel dalgınlık|Yağlanma, zehirli bitki, aflatoksin
+|Safra tıkanması|Kaşıntı, ışığa duyarlılık|Kelebek, taş
+#Testler
+GGT ve bilirubin safra; AST, GLDH ve SDH hücre hasarı; albümin ve üre uzun süreli işlev. Safra asitleri sığırda oynaktır.
+#Yaklaşım
+-Nedeni kaldırın
+-Glikoz ve yem alımı; protein fazlasını azaltın
+-Karaciğerden atılan ilaçlarda doz ve arınmaya dikkat
+-Sinir belirtisi başladıysa beklenti kötüdür
+=karaciger
+@Karaciğer apsesi ve arka ana toplardamar trombozu|Liver abscess and caudal vena cava thrombosis
+>Asidoz rumen duvarını bozar, bakteri karaciğere gider, apse damara açılır. Son sahne: <b>burundan kan gelen inek</b>.
+#Zincir
+Rumenitis, karaciğer apsesi, damar pıhtısı, akciğere pıhtı atması, akciğer damarında balonlaşma ve kanama.
+#Etkenler
+Fusobacterium necrophorum, Trueperella pyogenes.
+#Bulgu
+-Apse çoğu kez sessizdir; kesimde bulunur
+-Tromboz: süren öksürük, hızlı solunum, kilo kaybı, solukluk
+-Burun ya da ağızdan parlak kan: günler içinde ölüm olasıdır
+#Yaklaşım
+Kanama başladıysa tedavi yararsızdır. Korunma: besi ve taze inekte [[asidoz|asidozu]] önlemek, yem geçişini yaymak.
+=venacava
+@Safra yolu hastalıkları|Biliary diseases
+>Tek başına seyrek tanınır. Yüksek GGT ve sarılık varsa aklınıza kelebek gelsin.
+#Nedenler
+-Büyük ve küçük karaciğer kelebeği
+-Salmonella Dublin taşıyıcılığında safra kesesi
+-Bağırsaktan yukarı çıkan iltihap
+-Safra taşı: çoğu rastlantı
+#Bulgu
+Ara ara sarılık, hafif sancı, ışığa duyarlılık, zayıflama. Ultrasonda genişlemiş safra yolları ve kalın duvar görülür.
+#Yanıltan
+Yem yemeyen ineğin safra kesesi dolu ve büyük olur; bu hastalık değildir.
+#Yaklaşım
+Kelebek tedavisi, bakteriyelde uzun antibiyotik; tıkanmada beklenti kötüdür. Ayrıntı: [[kelebek|karaciğer kelebeği]].
+=karaciger
+@Işığa duyarlılık (fotosensitizasyon)|Photosensitization
+>Yalnız <b>beyaz ve tüysüz deri</b> yanar: burun, meme başı, beyaz lekeler. Siyah bölge sağlamdır.
+#Türleri
+|Tür|Neden
+|Birincil|Binbirdelik otu gibi bitkiler, bazı ilaçlar
+|Karaciğer kaynaklı|Karaciğer bozulunca filoeritrin birikir; en sık
+|Kalıtsal|Porfiri: pembe diş, kırmızı idrar
+#Bulgu
+Kızarıklık, şişlik, kaşıntı, gölge arama; sonra deri kurur, soyulur.
+#Yaklaşım
+-Hemen gölgeye, gece otlatma
+-Merayı ve yemi değiştirin
+-Karaciğer enzimlerine bakın
+-Erken dönemde iltihap giderici, yara bakımı, sineğe karşı koruma
+=memederi
+@Aspirasyon pnömonisi|Aspiration pneumonia
+>Çoğu kez bizim elimizden çıkar: yanlış giden sonda, yatan ineğe ağızdan kalsiyum, başı yukarıda içirme.
+#Kimde?
+Süt hummalı, anestezili, yutması bozuk hayvan; biberon deliği büyük ya da sondayla beslenen buzağı.
+#Bulgu
+1-3 gün sonra ateş, kötü kokulu nefes, tek ya da iki yanlı ön-alt akciğer sesi, iştahsızlık.
+#Yaklaşım
+-Erken, geniş ve anaerobları da kapsayan antibiyotik; NSAİİ
+-Büyük hacim ya da yağlı ilaç kaçmışsa beklenti kötüdür
+#Önleme
+-Sondanın yerini boyunda elle, koklayarak ve dinleyerek doğrulayın
+-<b>Yatan, yutkunamayan ineğe ağızdan sıvı vermeyin</b>
+-Yatan ineği göğsü üzerinde tutun
+=aspir
+@Çayır amfizemi (AIP)|Atypical interstitial pneumonia, fog fever
+>Kuru meradan gür, yeşil otlağa geçtikten 4-10 gün sonra birden nefes darlığı. Ateş ve enfeksiyon yoktur.
+#Nasıl olur?
+Ottaki triptofan rumende 3-metilindole çevrilir, akciğeri zehirler.
+#Bulgu
+-Ağızdan soluma, köpük, boyun uzatma, soluk verirken inilti
+-Öksürük az; deri altında hava olabilir
+-Grupta çoğu hafif, birkaçı ağır
+#Yaklaşım
+-Ağır hayvanı <b>yürütmeyin</b>, en küçük zorlama öldürür
+-Kalanları sakince meradan çekin
+-Kanıtlanmış ilaç yoktur; destek
+#Önleme
+Yeni meraya saatlik, kademeli geçiş; önce kuru otla doyurma. Besi sığırında benzer tablo yem ve tozla da görülür.
+=aip
+@Plöritis ve plevral sıvı|Pleuritis and pleural effusion
+>Her solukta ağrı: dirsekler dışa dönük, kısa soluk, kaburga arasına basınca inleme.
+#Nedenler
+Ağır Mannheimia pnömonisi, göğse geçen yabancı cisim, aspirasyon, tüberküloz, löykoz.
+#Bulgu
+-Erken: sürtünme sesi
+-Sıvı birikince altta ses yok, üstte sert
+-Ultrason: siyah sıvı, fibrin perdeleri; en iyi yöntem
+#Yaklaşım
+-Uzun süreli antibiyotik ve NSAİİ
+-Solunumu bozan sıvıda ultrason eşliğinde boşaltma, sıvıdan kültür
+-Yapışıklık kalırsa verim düşer
+#Beklenti
+Bol fibrin ve apsede kötü. Yabancı cisim kaynaklıysa çıkarma ya da kesim kararı erken verilmelidir.
+=brdbakteri
+@Larenjit ve buzağı difterisi|Necrotic laryngitis, calf diphtheria
+>Nefes <b>alırken</b> hırıltı, ağrılı öksürük, kötü ağız kokusu. Akciğer değil, gırtlak hastalığıdır.
+#Etken
+Fusobacterium necrophorum; gırtlak mukozasındaki küçük yaradan girer.
+#Kimde?
+En çok 3-18 aylık; daha küçük buzağıda da olur.
+#Bulgu
+Salya, yutma güçlüğü, 41 °C’ye varan ateş, boyun uzatma. Ağız biçiminde yanakta sarı-gri ölü doku görülür.
+#Yaklaşım
+-Erken ve uzun antibiyotik, NSAİİ
+-Boğulma varsa [[soluk-borusu-acma-trakeotomi|soluk borusu açma]]
+-Gecikende kıkırdak bozulur, hırıltı kalıcı olur
+#Önleme
+Biberon, sonda ve kovaların temizliği; sert sondayla zorlamama.
+=larenks
+@Burun ve sinüs hastalıkları|Nasal and sinus diseases
+>Tek taraflı akıntı yerel, çift taraflı akıntı yaygın hastalık düşündürür.
+#Sinüzit
+-Boynuz kesiminden haftalar sonra ya da diş kaynaklı
+-Tek taraflı irinli akıntı, baş eğik, parmakla vurunca donuk ses
+-Delik açıp günlerce yıkama, antibiyotik; drenaj olmadan iyileşmez
+#Burun kanaması
+|Kaynak|İpucu
+|Travma, sonda|Tek taraflı, kısa süreli
+|Vena kava trombozu|Yineleyen, öksürükle, çift taraflı
+|Pıhtılaşma bozukluğu|Başka yerde de kanama
+#Diğer
+Alerjik rinit: aksırma, kaşınma, mevsimsel. IBR: kızarık burun, ateş, çok hayvan. Kitle ve yabancı cisim: ses ve kötü koku.
+=brd
+@Nefes darlığında ayırıcı tanı|Differential diagnosis of dyspnea
+>Önce solukta zorlanma yönüne bakın: alırken üst yol, verirken akciğer.
+#Ayırma
+|Bulgu|Düşündürür
+|Alırken hırıltı|Larenjit, boğaz apsesi, yabancı cisim
+|Verirken zorlanma, ateş|Pnömoni
+|Ani, ateşsiz, meradan sonra|Çayır amfizemi
+|İğneden dakikalar sonra|Anafilaksi
+|Dolgun boyun damarı, göğüs altı ödem|Kalp, perikardit
+|Çikolata renkli kan|Nitrat zehirlenmesi
+|Soluk mukoza|Kansızlık
+|Sürünün hepsi, sıcak gün|Sıcak stresi
+#İlk iş
+Zorlamayın, gölge ve hava, başı serbest. Muayeneyi kısa tutun; anafilaksi ve boğulmada tanıyla tedavi birlikte yürür.
+=brd
+@Damar iltihabı (tromboflebit)|Thrombophlebitis
+>Boyun toplardamarında sert, ağrılı ip. Nedeni genellikle yineleyen iğne ve damar dışına kaçan kalsiyum ya da dekstrozdur.
+#Bulgu
+Damar dolmaz, çevresi şiş ve sıcak; ateş ve apse olabilir. Ultrasonda damar içinde pıhtı.
+#Sonuçları
+Kalp iç zarı iltihabı, akciğere pıhtı, baş ödemi.
+#Yaklaşım
+-O damara bir daha girmeyin
+-Sıcak uygulama, NSAİİ; enfekteyse uzun antibiyotik, apsede boşaltma
+-Damar dışına kaçan ilaçta bölgeyi steril sıvıyla seyreltin
+#Önleme
+Temiz deri, yeni iğne, yineleyen tedavide kateter, yakıcı ilaçları yavaş verme. <b>Meme toplardamarını kullanmayın.</b>
+=tromboz
+@Kansızlık: ayırıcı tanı|Differential diagnosis of anemia
+>Üç yol vardır: kaybediyor, yıkıyor ya da yapamıyor.
+#Ayırma
+|Yol|Bulgu|Nedenler
+|Kayıp|Protein de düşük|Abomazum ülseri, kurt, bit, kene, kanama
+|Yıkım|Sarılık, koyu idrar|Babezyoz, anaplazmoz (idrar normal), fosfor düşüklüğü, leptospira
+|Yapamama|Yavaş gelişir|Süren iltihap, löykoz, eksiklik
+#İlk testler
+Hematokrit ve toplam protein (beş dakikalık test), kan yayması, dışkı yumurta ve gizli kan.
+#Ne zaman kan nakli?
+Ani kayıpta hematokrit yaklaşık %12-15’in altı ya da nabız-solunum belirgin yüksek. Yavaş gelişende daha düşük değer tolere edilir. Hayvanı yormayın.
+=hemato
+@Pıhtılaşma bozuklukları|Coagulation disorders
+>İğne yerinden durmayan kan, mukozada nokta kanamalar, büyük hematom: pıhtılaşmayı düşünün.
+#Nedenler
+|Neden|İpucu
+|BVD tip 2|Genç hayvan, ateş, trombosit düşük
+|Küflü tatlı yonca|Kuru otta küf, birden çok hayvan
+|Fare zehiri|Ahırda yem, çuval
+|Yaygın damar içi pıhtılaşma|Ağır mastitis, şok
+|Buzağıda kanamalı pansitopeni|İlk ay, aşı öyküsü olan anneler
+|Eğrelti otu|Merada haftalarca
+#Testler
+Trombosit sayısı, PT, APTT; mavi kapaklı tüpü tam çizgiye doldurun.
+#Yaklaşım
+Ameliyat ve kas içi iğneyi erteleyin. K1 vitamini yalnız dikumarol ve fare zehirinde işe yarar; ağırda taze tam kan.
+=hemato
+@Kırmızı idrar: ayırıcı tanı|Red urine
+>Bir tüp idrarı bekletin. Altta çöküyorsa kan, berrak kırmızı kalıyorsa pigmenttir.
+#Ayırma
+|Tür|Çökme|Plazma|Nedenler
+|Kan (hematüri)|Evet|Normal|Sistit, piyelonefrit, eğrelti, taş
+|Hemoglobin|Hayır|Pembe|Babezyoz, leptospiroz, basiller hemoglobinüri, fosfor düşüklüğü, su zehirlenmesi
+|Miyoglobin|Hayır|Normal|Yatan inek, beyaz kas
+|İlaç, porfiri|Hayır|Normal|Rifampisin, kalıtsal
+#Sık yanılgı
+Doğum sonrası vajina akıntısı idrara karışır; örneği ortadan ya da kateterle alın.
+#İlk iş
+Ateş, kene, kan yayması, şerit test, CK. Birden çok hayvanda bulaşıcı neden önceliklidir.
+=idrar
+@Amiloidoz|Renal amyloidosis
+>Uzun süren iltihabın geç bedeli: böbrek protein kaçırır, inek sulu ishal ve ödemle erir.
+#Zemin
+Süren mastitis, metritis, ayak apsesi, yabancı cisim.
+#Bulgu
+-Bol ve köpüklü idrar, güçlü protein
+-Göğüs altı ve çene altı ödem, süren ishal, hızlı zayıflama
+-Kanda albümin çok düşük
+-Makattan büyümüş, ağrısız sol böbrek
+#Ayırma
+Paratüberkülozda idrar proteini normaldir. Piyelonefritte idrarda irin vardır.
+#Karar
+Tedavisi yoktur. Tanı kesinleşince sürüden çıkarılır; ödemli karkas kesime uygun olmayabilir.
+=idrarsis
+@Buzağıda menenjitis|Meningitis in calves
+>İki haftadan küçük, dalgın, boynu sert, başı geride buzağı. Çoğu kez [[septisemi|septiseminin]] uzantısıdır.
+#Bulgu
+Ateş, emme refleksinin kaybı, dokunmaya aşırı tepki, gözde bulanıklık, kasılma.
+#Ayırma
+Kan şekeri düşüklüğü, asidoz, tuz fazlalığı, BVD’ye bağlı beyincik kusuru (ateş yok, doğuştan).
+#Tanı
+Bel bölgesinden beyin omurilik sıvısı: bulanık, hücre ve protein yüksek.
+#Yaklaşım
+-Beyne geçebilen antibiyotik, yüksek doz ve en az 2 hafta
+-NSAİİ, sıvı, glikoz; kasılmada sedatif
+-Beklenti çekinceli; 48 saatte yanıt yoksa kötü
+#Önleme
+Ağız sütü ve göbek bakımı.
+=sepsis
+@Omurilik hasarı ve omurga apsesi|Spinal cord injury and vertebral abscess
+>Baş normal, bilinç açık, ama arka taraf tutmuyorsa sorun omuriliktedir.
+#Yer bulma
+|Bulgu|Bölge
+|Dört bacak güçsüz|Boyun
+|Arka bacaklar, köpek oturuşu|Sırt-bel
+|Kuyruk ve makat gevşek, idrar birikmesi|Kuyruk sokumu
+#Nedenler
+-Genç hayvanda omurga apsesi: göbek ve kuyruk enfeksiyonundan
+-Kırık: düşme, sert yakalama, mineral eksikliği
+-Erişkinde [[loykoz|löykoz]] kitlesi
+-Aşım ve atlama zedelenmesi, hipoderma larvası
+#Yaklaşım
+Derin ağrı duyusu yoksa beklenti kötüdür. Apsede uzun antibiyotik denenir, geç olguda sonuç vermez. Yatan inekte kas ve sinir hasarını ayırın.
+=genel
+@Yüz ve kulak siniri bozuklukları|Facial and vestibular disorders
+>Tek kulak düşük, göz kapanmıyor: yüz siniri. Baş eğik, daire çiziyor: denge.
+#Nedenler
+|Neden|İpucu
+|Orta kulak iltihabı|Buzağı, ateş, Mycoplasma bovis
+|[[listeria|Listeriyoz]]|Erişkin, silaj, dalgınlık
+|Baskı|Yular, boyun kilidi, yan yatma
+|Apse|Çene köşesinde şişlik
+#Ayırma
+Orta kulakta hayvan uyanıktır; listeriyozda dalgın ve iştahsızdır.
+#Yaklaşım
+-Kapanmayan göze merhem, gölge
+-Orta kulakta erken ve uzun antibiyotik; geciken iç kulağa ilerler
+-Baskı felci haftalar içinde düzelebilir
+=kulak
+@BSE|Bovine spongiform encephalopathy
+>Erişkin sığırda yavaş ilerleyen, tedavisi olmayan prion hastalığıdır. Şüphesi <b>ihbarı zorunludur</b>.
+#Belirtiler
+Ortalama 4-6 yaş. Aylar içinde ürkeklik, sese ve dokunmaya aşırı tepki, sendeleme, zayıflama; iştah korunur.
+#Bulaşma
+Prionlu et-kemik unu. Hayvandan hayvana temasla geçmez. Nadir “atipik” tür yaşlı hayvanda kendiliğinden çıkar.
+#Ayırma
+Listeriyoz, ketozisin sinirsel biçimi, hipomagnezemi, kuduz, kurşun.
+#Yapılacak
+-Hayvanı ayırın, kesime göndermeyin
+-İl ya da ilçe müdürlüğüne bildirin
+-Tanı beyin sapından resmî laboratuvarda konur
+#Korunma
+Geviş getirene geviş getiren proteini yedirmeme ve riskli dokuların ayrılması.
+=bse,ihbar
+@Ürtiker ve alerjiler|Urticaria and allergic reactions
+>Dakikalar içinde çıkan kabarıklar, şiş göz kapağı ve vulva. Solunuma bakın: öldüren odur.
+#Nedenler
+İlaç ve aşı, kan nakli, böcek sokması, yem değişikliği, ezilen hipoderma larvası, süt alerjisi (sağımı geciken inek).
+#Ağırlık
+|Hafif|Ağır
+|Deri kabarığı, kaşıntı|Nefes darlığı, köpük, yatma
+|İzle, nedeni kes|Hemen [[acil-ilaclar-ve-adrenalin|adrenalin]]
+#Yaklaşım
+-İlacı hemen durdurun
+-Hafifte antihistaminik ya da kısa etkili kortizon; gebede kortizona dikkat
+-Süt alerjisinde memeyi boşaltın
+#Kayıt
+İlacın adı, partisi ve saat yazılır; farmakovijilans bildirimi yapılır. Aynı ürün o hayvana verilmez.
+=anafilaksi
+@Apse, hematom ve selülitis|Abscess, hematoma and cellulitis
+>Kesmeden önce ne olduğunu bilin: taze hematomu açmak ölümcül kanama yapabilir.
+#Ayırma
+|Özellik|Hematom|Apse|Selülit
+|Başlangıç|Ani, vurma sonrası|Günler-haftalar|1-2 gün
+|Isı ve ağrı|Az|Var|Belirgin
+|Kıvam|Dalgalı|Kapsüllü, bir yeri yumuşar|Yaygın sert
+|Ultrason|Siyah-gri, ağ görünümü|Parlak bulanık|Doku ödemi
+#Yaklaşım
+-Hematom: dokunmayın; gerekirse 2-3 hafta sonra
+-Apse: olgunlaşınca en alttan geniş açın, günlük yıkayın
+-Selülit: sistemik antibiyotik ve NSAİİ
+#Dikkat
+Boyunda ve göbekte fıtık, damar ve tükürük kesesini dışlayın. İrini yere akıtmayın.
+=yara
+@Diz ve tarsal eklem şişlikleri|Carpal and tarsal swellings
+>Diz ve topukta tüysüz, şiş bölge ahırın notudur: durak sert, kısa ya da altlık azdır.
+#Dereceler
+|Derece|Görünüm
+|1|Tüy dökülmesi
+|2|Yara, hafif şişlik
+|3|Belirgin şişlik, ağrı, topallık
+#Ayırma
+Kese şişliği eklemle ilişkisizdir ve çoğu kez topallatmaz. Eklem iltihabında şiddetli topallık ve ateş vardır.
+#Yaklaşım
+-Hayvanı yumuşak altlığa alın
+-Temiz keseye <b>iğneyle girmeyin</b>, enfeksiyon yapar
+-Açık yara ve ağrıda antibiyotik, NSAİİ
+#Sürüde
+50 inekte puanlayın; %15-20’nin üzerinde belirgin lezyon varsa durak ölçüsünü ve altlığı düzeltin.
+=durak
+@Dermatofiloz|Dermatophilosis
+>Yağmur ve kenelerle gelen deri hastalığı: tüyler boya fırçası gibi kümelenir, kabuk altından irin çıkar.
+#Etken
+Dermatophilus congolensis. Islak deride çoğalır, kene ve sinekle yayılır.
+#Yer
+Sırt, boyun, kuyruk sokumu, bacaklar, skrotum.
+#Tanı
+Taze kabuğun alt yüzünden boyama: tren rayı gibi dizilmiş kok zincirleri.
+#Ayırma
+[[mantar|Mantarda]] yuvarlak, kuru, gri kabuk; uyuzda şiddetli kaşıntı; LSD’de deriden kabarık düğüm.
+#Yaklaşım
+-Kuru tutma, kabukların yumuşatılıp alınması
+-Yaygında sistemik antibiyotik
+-Kene denetimi; eldiven kullanın, insana geçebilir
+=genel
+@A vitamini eksikliği|Vitamin A deficiency
+>Yeşil yem görmeyen, eski samanla beslenen sığırda gece körlüğü ilk işarettir.
+#Kimde?
+Uzun kuraklık, beklemiş kuru ot, tahıl ağırlıklı besi, ağız sütü almamış buzağı.
+#Belirtiler
+-Alacakaranlıkta çarpma, göz bebeği büyük ve tepkisiz
+-Kasılma nöbetleri, kör ve zayıf buzağı doğumu
+-Döl tutmama, sonun atılamaması, boğada sperma bozukluğu
+-Solunum ve ishale yatkınlık
+#Ayırma
+Kurşun ve polioensefalomalazide körlükte göz bebeği tepkisi korunur.
+#Yaklaşım
+İğneyle A vitamini ve rasyon düzeltme. Yem etiketindeki miktarı yeniden hesaplayın; <b>fazlası da zehirlidir</b>, gebede doz aşmayın.
+=beshast

@@ -1,0 +1,779 @@
+@Zayıf buzağı sendromu ve asfiksi|Weak calf syndrome and asphyxia
+>Canlı doğan buzağının ilk beş dakikası: solunum, ısı, göğüs üstü duruş.
+#Puanla
+|Bakılan|İyi|Kötü
+|Solunum|30 saniyede başlar|Aralıklı iç çekme ya da yok
+|Kas|Başını kaldırır|Gevşek
+|Mukoza|Pembe|Mavi, beyaz
+|Göğüs üstüne dönme|15 dakika içinde|Dönemez
+#İlk iş
+-Ağız ve burnu temizleyin; <b>ters asmayın</b>, bağırsak akciğere baskı yapar
+-Göğsü üzerine oturtun, kuru havluyla sertçe ovun, buruna saman çöpü
+-Soğuk suyu enseye azıcık; oksijen varsa maske
+-Nefes yoksa maske ya da tüple solutma
+#Sonra
+Asidozlu buzağı emmez: ağız sütünü sondayla verin. 2 ve 12. saatte yeniden bakın.
+#Sürüde çoksa
+Uzayan doğum, BVD, selenyum ve iyot eksikliği, düve rasyonu.
+=dogum
+@Vücut ısısı düşmesi|Hypothermia
+>Islak ve emmemiş buzağı saatler içinde soğur. 37 °C’nin altında bağırsak ağız sütünü iyi ememez.
+#Derece
+|Isı|Durum
+|38-37|Hafif: titrer, emer
+|37-34|Orta: titreme azalır, emme zayıf
+|34 altı|Ağır: bilinç kapalı
+#Yaklaşım
+-Kurut, sıcak hava kutusu ya da 38-40 °C su banyosu; sudan çıkınca tam kurut
+-Önce ısıt, sonra ılık ağız sütü
+-Ağırda damar içi ılık dekstrozlu sıvı
+-Isıtıcı lamba en az 50-60 cm uzakta: yanık ve yangın
+#Önleme
+Kuru derin altlık, ilk 2 saatte ağız sütü, 10 °C’nin altında buzağı yeleği, fazladan süt.
+=sepsis
+@Doğuştan bozukluklar (damak yarığı, anüs kapalılığı)|Congenital defects of the calf
+>Her buzağıda bir dakikalık bakış: ağız, göz, göbek, anüs, kuyruk, bacak.
+#Başlıcaları
+|Bozukluk|İşaret|Karar
+|Damak yarığı|Burundan süt gelmesi|Çoğunda ötenazi
+|Anüs kapalılığı|Dışkı yok, şişlik|Basitse ameliyat
+|Kolon kapalılığı|Dışkı yok, anüs var; 2-3 günde şişer|Ameliyat, beklenti kötü
+|Kiriş kısalığı|Bilek bükük|Hafifte atel ve egzersiz
+|Beyincik kusuru|Sendeleme, doğuştan|BVD testi
+|Kalp deliği|Üfürüm, gelişmeme|Damızlık değil
+#Neden?
+Kalıtım, gebelikte BVD, mavidil ve Schmallenberg, zehirli bitki, ilaç.
+#Kayıt
+Boğa ve donör bilgisiyle yazın. Aynı boğada ikinci olguda o çiftleşmeyi durdurun.
+=genel
+@Giardiyoz|Giardiosis
+>İki haftadan büyük buzağıda süren, mukuslu, yapışkan ishal. Kriptosporidyumun “arkadan gelen” kuzenidir.
+#Tanı
+Kist ara ara atılır: 3 gün arayla 3 dışkı; antijen testi ve flotasyon.
+#Ayırma
+[[kripto|Kriptosporidyozda]] buzağı çoğunlukla 1-3 haftalıktır; [[koksidiyoz|koksidiyozda]] kan ve ıkınma vardır.
+#Yaklaşım
+-Sıvı ve elektrolit, süt devam
+-Fenbendazol gibi benzimidazoller kullanılır; Türkiye’deki ruhsatlı endikasyon ve süreyi prospektüsten doğrulayın
+-Ortam temizlenmezse hızla yineler
+#Ortam
+Kist nemli yerde haftalarca yaşar, kurulukta ölür: bölmeyi yıkayıp <b>tam kurutun</b>. İnsana da geçebilir.
+=buzishal
+@Rumende süt birikmesi (ruminal drinker)|Ruminal drinking
+>Süt abomazuma değil rumene gider, orada ekşir. Buzağı içer ama gelişmez.
+#Neden?
+Sonda ile uzun besleme, kovadan hızlı içme, soğuk süt, ağrı, ishal sonrası emme isteksizliği.
+#Bulgu
+-Sütten sonra solda çalkalama sesi
+-Kil gibi, yapışkan dışkı; mat tüy, kel bölgeler
+-Yineleyen şişkinlik, rumen sıvısı asit
+#Yaklaşım
+-Ilık suyla rumeni yıkayıp boşaltma
+-Birkaç öğün biberonla, az ve sık, vücut ısısında süt
+-Asidozda damar içi bikarbonat
+-Düzelmeyende erken sütten kesme (yaşı uygunsa)
+#Önleme
+Biberon ya da emzikli kova, 38-40 °C süt, sabit saat.
+=buzishal
+@Buzağıda demir eksikliği|Iron deficiency anemia in calves
+>Yalnız süt içen buzağıda kaçınılmaz derecesi vardır; süt demirce fakirdir.
+#Kimde?
+Uzun süre yalnız süt ya da mamayla beslenen, bit ve ülserle kan kaybeden, ikiz ve prematüre buzağı.
+#Bulgu
+Soluk mukoza, çabuk yorulma, yavaş büyüme, yerdeki toprağı yalama, pnömoniye yatkınlık.
+#Tanı
+Küçük ve soluk alyuvar, hemoglobin düşük. Türkiye mevzuatı buzağı yeminin ortalama en az <b>4,5 mmol/l</b> hemoglobini sağlayacak demiri içermesini ister.
+#Yaklaşım
+-İlk haftadan başlangıç yemi
+-Gerekende demir iğnesi; alerji ve fazla doza dikkat
+-Solukluk ağırsa kan kaybını ve paraziti arayın
+=buzmevzuat
+@Süt ve mama ile besleme|Milk and milk replacer feeding
+>Az süt, sağlıklı buzağı değil aç buzağı demektir. İlk ayda günde 6-8 litre hedeflenir.
+#Plan
+|Yaş|Günlük süt
+|1. gün|Ağız sütü
+|2-7. gün|5-6 litre, 2-3 öğün
+|2-6. hafta|6-8 litre
+|Sonrası|1-2 haftada azaltarak [[sutten|sütten kesme]]
+#Mama seçimi
+-Ham protein %22-28, yağ %15-20, lif düşük
+-Protein kaynağı ilk 3 haftada süt kökenli olmalı
+-Kuru madde %12,5-15; <b>tartarak</b> hazırlayın
+-Karıştırma ve verme ısısı etikette
+#Kurallar
+-Antibiyotikli ve mastitisli süt verilmez; direnç ve hastalık taşır
+-Atık süt verilecekse pastörize
+-Ilık su ilk günden, başlangıç yemi 3-4. günden
+-Ekipman her öğünde yıkanır
+#Ölçü
+8 haftada doğum ağırlığının iki katı.
+=buzbarinak,duve
+@Barındırma ve kulübe hijyeni|Calf housing and hygiene
+>Kuru, rüzgârsız ama havası değişen yer. Diz çöküp bir dakika durun: pantolonunuz ıslanıyorsa altlık yetersizdir.
+#Kulübe ya da bölme
+-Tek bölme en az yaklaşık 1,2 x 2,1-2,4 m
+-Aralar dolu panel, ama birbirini görebilmeli
+-Altlık: buzağı yattığında bacakları görünmeyecek kadar saman
+-Her buzağıdan sonra boşalt, yıka, dezenfekte et, kurut, en az 1-2 hafta boş bırak; mümkünse yer değiştir
+#Havalandırma
+Kışın buzağı başına saatte yaklaşık 34 m³ temiz hava; baş hizasında amonyak kokusu olmamalı.
+#Gruplama
+Yaş farkı en çok 2 hafta, küçük grup. Hasta bakımı en son yapılır.
+#Mevzuat
+Sekiz haftadan büyük buzağı, hekim gerekçesi yoksa tek bölmede tutulmaz; bölmeler temas etmeye izin vermelidir. Güncel metni doğrulayın.
+=buzbarinak,buzmevzuat
+@Yaz mastitisi|Summer mastitis
+>Kurudaki inekte ve düvede, sineklerin taşıdığı, lobu çürüten irinli mastitis.
+#Etken
+Trueperella pyogenes başta, anaerob bakteriler ve streptokoklarla birlikte. Baş sineği taşır.
+#Bulgu
+Sert, şiş, ağrılı tek lob; <b>kötü kokulu, koyu irin</b>; ateş, arka bacakta tutukluk, yavru atma.
+#Yaklaşım
+-Sistemik antibiyotik ve NSAİİ, günde birkaç kez boşaltma
+-Lob çoğunlukla kaybedilir; apse için açma ya da meme başını boydan yarma
+-Gebelik riski için izleyin
+#Önleme
+-Sinek mevsiminde kovucu, meme başı tıkacı
+-Kuruya çıkarken doğru uygulama, orman ve su kenarı meradan uzak
+=mast
+@Düve mastitisi|Heifer mastitis
+>“Hiç sağılmamış meme temizdir” doğru değildir. Düvelerin bir bölümü doğuma enfekte lobla girer.
+#Etkenler
+Koagülaz negatif stafilokoklar en sık; S. aureus ve çevresel streptokoklar.
+#Risk
+Birbirini emme, sinek, kirli altlık, meme ödemi, mastitisli sütle besleme.
+#Bulgu
+Doğumda asimetrik meme, pıhtı, kör lob; ilk tahlilde yüksek hücre sayısı.
+#Yaklaşım
+-Emen düveyi ayırın, burunluk takın
+-Sinek denetimi, kuru altlık
+-Doğumdan önceki son haftada sağımhaneye alıştırma
+-Sorunlu sürüde doğum öncesi meme içi tedavi hekim kararıdır, kalıntı testiyle
+#Ölçü
+İlk tahlilde 200.000’in üzerindeki düve oranı; %15’in üzerindeyse araştırın.
+=mast
+@Meme ödemi|Udder edema
+>Doğum çevresinde meme ve göbek altında ağrısız, parmak izi bırakan şişlik.
+#Zemin
+Düve, yüksek verim, fazla sodyum-potasyum, hareketsizlik, aşırı yağlılık.
+#Ayırma
+Mastitiste sıcaklık, ağrı ve bozuk süt; hematomda ani tek taraflı şişlik; kalp yetmezliğinde boyun damarı dolgunluğu vardır.
+#Yaklaşım
+-Günde birkaç kez masaj, yürüyüş, sık sağım
+-Ağırda idrar söktürücü: doğum sonrası ilk günlerde, hekim kararı; <b>süt hummasını artırabilir</b>
+-Meme askısı, çatlak bakımı
+#Önleme
+Kuruda tuz ve potasyumu azaltma, düvede ayrı grup. Uzun süren ödem meme bağlarını kalıcı gevşetir.
+=memeyap
+@Kanlı süt|Blood in milk
+>Doğumdan sonraki ilk günlerde pembe süt çoğu kez kılcal damar kanamasıdır ve kendiliğinden geçer.
+#Ayırma
+|Bulgu|Anlamı
+|Dört lob, pembe, ilk 1-2 hafta|Fizyolojik
+|Tek lob, pıhtı, öykü|Travma
+|Ateş, sulu kırmızı|Ağır mastitis
+|Başka yerde de kanama|Pıhtılaşma sorunu, leptospiroz
+#Yaklaşım
+-Nazik ve tam sağım; masaj yapmayın
+-Travmada ilk gün soğuk uygulama
+-Pıhtı kanalı tıkıyorsa elle çıkarma
+-İki haftayı aşarsa kültür ve kan sayımı
+#Süt
+Kanlı süt tanka verilmez. Kan mastitis etkenine besi yeridir; CMT izleyin.
+=memeyap
+@Meme nekrozu ve çıkarılması|Gangrenous mastitis and udder amputation
+>Lob soğuk, mavi-siyah ve duyarsızsa doku ölmüştür. Artık amaç lobu değil ineği kurtarmaktır.
+#Etken
+S. aureus toksini, klostridyum, E. coli; zayıf savunmalı taze inek.
+#Bulgu
+Soğuk meme başı, kırmızı-kahve sulu, gazlı salgı; şok. Sınır birkaç günde belirginleşir.
+#Yaklaşım
+-Sıvı, NSAİİ, sistemik antibiyotik
+-Meme başını kesip boşalmayı sağlama
+-Ölü doku haftalar içinde ayrılır; günlük yıkama, sineğe karşı bakım
+-Kesi ve çıkarma: değerli, dengelenmiş hayvanda; büyük damarlar nedeniyle kanama riski yüksek
+#Karar
+Genel durumu ağır, çok loblu olguda ötenaziyi geciktirmeyin.
+=mast
+@Robotlu sağım|Automatic milking
+>Robot ineği değil, ineğin robota gelmesini yönetirsiniz. Topal inek gelmez.
+#Hedefler
+|Gösterge|Yaygın hedef
+|Robot başına inek|55-65
+|Günlük sağım sayısı|2,5-3
+|Getirilen inek|%10’un altında
+|Yarım kalan sağım|%5’in altında
+#Sağlık verisi
+-İletkenlik, renk, hücre sayısı, süt akışı, geviş
+-Alarm listesi sabah ve akşam aynı kişi tarafından bakılır
+-Alarm tanı değildir: ineğe CMT ve muayene
+#Hijyen
+Fırça temizliği, kol ve lazer bakımı, meme kılı kısaltma, daldırma püskürtmesinin gerçekten değdiğini gözle doğrulama.
+#Meme yapısı
+Arka meme başı çok yakın ya da çok kısa ineklerde takma başarısızdır; boğa seçiminde hesaba katın.
+=mast
+@Topal ineğin muayenesi ve ayak sinir blokajı|Lame cow examination and regional block
+>Sığır topallığının yaklaşık onda dokuzu tırnaktadır, çoğu arka dış tırnakta. Kalçaya bakmadan ayağı kaldırın.
+#Sıra
+-Yürürken skor, hangi bacak
+-Ayağı kaldır, yıka, iki tırnak arasına bak
+-Taban ince yontma; renk, çatlak
+-Tırnak pensi: ağrı noktası
+-Ökçe, tırnak üstü şişlik; sonra eklem ve kas
+#Damar içi bölgesel anestezi
+-Turnike tarsal ya da karpal eklemin altına ya da üstüne
+-Yüzeysel damara adrenalinsiz lokal anestezik; 5-10 dakikada etki
+-Turnikeyi 1 saati geçirmeyin, yavaş gevşetin
+-Ürün, doz ve arınma için prospektüs
+#Kayıt
+Lezyonun adı, tırnak, ağırlık; aynı dille yazılırsa sürü analizi yapılır.
+=topal,yara
+@Parmak ucu ülseri ve nekrozu|Toe ulcer and toe necrosis
+>Ön uçta siyah nokta ve kötü koku. Çoğu kez fazla kısaltılan ya da aşınan tırnağın sonucudur.
+#Neden
+Tırnak ucunu 7,5 cm’den kısa kesme, aşındırıcı beton, uzun yürüyüş, digital dermatitisin yerleşmesi.
+#Bulgu
+Uçta ağrı, beyaz çizgide ayrılma, kemiğe ulaşan kanal; röntgende uç kemikte erime.
+#Yaklaşım
+-Ölü boynuz ve dokuyu bölgesel anesteziyle temizleme
+-Sağlam tırnağa takoz
+-Kemik tutulmuşsa uç kemiğin bir bölümünü ya da parmağı çıkarma
+-Yüzeysel spreyle geçiştirmeyin; yineler
+#Önleme
+Doğru [[tirnak|tırnak kesimi]], aşındırıcı zeminde kauçuk.
+=topal
+@Taban incelmesi|Thin soles
+>Taban parmakla bastırınca esniyorsa inek çıplak ayakla yürüyor gibidir.
+#Neden
+Yeni ve pürüzlü beton, uzun sağımhane yolu, ıslak zemin, kum sıyrılması, aşırı kesim.
+#Bulgu
+Birden çok inekte tutuk yürüyüş, taban kanaması, uçta ve beyaz çizgide çatlak.
+#Yaklaşım
+-Kesmeyin; yalnız dengesizlik giderilir
+-Tek tırnağa takoz, iki tırnak inceyse yumuşak zemin
+-Yumuşak altlıklı küçük gruba, günde iki sağım
+#Önleme
+Yol ve bekleme yerine kauçuk, yeni betonun keskinliğini alma, ayakta kalma süresini 3 saatin altına indirme.
+=topal,durak
+@Burgu tırnak|Corkscrew claw
+>Dış tırnak kendi ekseninde döner, yan duvar taban yerine basar. Kalıtsal yatkınlık vardır.
+#Bulgu
+Çoğunlukla arka dış tırnaklar, iki ayakta birden, 3-4 yaştan sonra. Kemik de dönük olduğundan düzelmez, yönetilir.
+#Yaklaşım
+-Yılda 3-4 kez işlevsel kesim: dönen duvarı incelt, tabanı düzle
+-İç duvarda canlı doku öne kaymıştır; <b>derin yontmayın</b>
+-Taban ülserine karşı izleme
+#Islah
+Etkilenen hayvan boğa anası ya da donör seçilmemeli; boğa kataloğunda ayak-bacak değerine bakın. Ön iç tırnaktaki benzer şekil çoğunlukla aşınma ve yem yemliği baskısına bağlıdır.
+=topal
+@Tırnak çatlakları|Claw fissures
+>Dikey ve yatay çatlak farklı şey anlatır.
+#Ayırma
+|Çatlak|Anlamı|Kim
+|Dikey|Kuruluk, ağırlık, biyotin eksikliği|Daha çok ağır etçi, ön tırnak
+|Yatay|Aylar önce geçirilen hastalık ya da yem stresi|Sütçü; bütün tırnaklarda aynı hizada
+#Ne zaman sorun?
+Kenar oynuyor, kan ya da irin varsa.
+#Yaklaşım
+-Gevşek boynuzu al, kenarları yuvarlat
+-Derinse temizleyip sağlam tırnağa takoz
+-Yatay çatlak parmak ucuna inince uç koparsa ağrılıdır
+#İpucu
+Boynuz ayda yaklaşık 5 mm uzar: çatlağın tırnak üst sınırına uzaklığından hastalığın tarihi bulunur. Biyotin desteğinin etkisi aylar sonra görülür.
+=topal
+@Ökçe çürümesi|Heel horn erosion
+>Ökçede V biçimli oluklar ve siyah çukurlar. Tek başına az topallatır, ama yükü öne kaydırıp ülsere yol açar.
+#Neden
+Dışkı ve idrarda duran ayak, digital dermatitis, uzun ahır dönemi.
+#Yaklaşım
+-Gevşek parçaları al, çukurları düzelt; ökçe yüksekliğini koru
+-Kuru yürüyüş yolu, sık sıyırma
+-Düzenli ayak banyosu
+#Ayırma
+[[dd|Digital dermatitiste]] deri üzerinde kırmızı ağrılı yara vardır; ökçe çürümesi boynuzdadır.
+#Sürüde
+Kışın artar. Yaygınsa önce gübre yönetimini, sonra banyo sıklığını değiştirin.
+=topal
+@İnterdigital hiperplazi (limaks)|Interdigital hyperplasia
+>İki tırnak arasında sert et yumrusu. Küçükse yalnız görüntüdür; büyükse ezilir ve topallatır.
+#Neden
+Tırnakların açılması, süren deri tahrişi ve digital dermatitis, kalıtım, ağır hayvan.
+#Yaklaşım
+-Küçük: tırnak arası boşluğu genişleten kesim, deri hastalığının tedavisi
+-Büyük ve yaralı: bölgesel anesteziyle çıkarma, tırnakları birbirine yaklaştırıp bandaj, 3-5 günde kontrol
+-Yağ dokusunu fazla almayın
+#Islah
+Boğalarda ve ailelerde yığılma olur; damızlık seçiminde göz önünde tutun.
+#Önleme
+Ayak banyosu ve kuru zemin.
+=topal
+@Kalça çıkığı ve bağ kopmaları|Hip luxation and ligament rupture
+>Doğum sonrası kayıp düşen inekte ani, şiddetli, yük binmeyen topallık: önce kalça ve diz.
+#Ayırma
+|Sorun|Bulgu
+|Kalça çıkığı|Bacak kısa, diz dışa dönük; kalça üçgeni bozuk
+|Çapraz bağ kopması|Diz şiş, topuk hafif kalkık, yürürken tık sesi
+|Gastroknemius kopması|Topuk yere iner
+|Leğen kırığı|Makattan çıtırtı
+#Yaklaşım
+-Kalçada ilk 12-24 saatte derin sedasyonla yerine koyma; gecikende başarı az
+-Diz: yumuşak bölme, haftalarca dinlenme; ağır hayvanda beklenti zayıf
+-Kopan büyük kasta çekinceli
+#Önleme
+Doğum bölmesinde kaymaz zemin, kızgın hayvanı kaygan yerde tutmama, kalsiyum.
+=ustbacak
+@Spastik parezi|Spastic paresis
+>Arka bacağı dimdik, sarkaç gibi geriye atan genç hayvan. Kalıtsaldır.
+#Bulgu
+-Genellikle 3-7 aylıkken, tek ya da iki arka bacak
+-Topuk eklemi aşırı açık, kas sert, ağrı az
+-Yatarken normal; zamanla zayıflama
+#Ayırma
+Diz kapağı takılması (ani, kilitlenip bırakır), kırık, omurilik sorunu, eklem iltihabı.
+#Yaklaşım
+Siniri kısmen kesme ya da kiriş ameliyatı besiye kadar rahatlatır. <b>Ameliyat edilen hayvan damızlıkta kullanılmaz.</b>
+#Islah
+Ana ve babayı kaydedin; aynı boğadan birden çok olguda o boğayı bırakın.
+=iskelet
+@Raşitizm ve kemik yumuşaması|Rickets and osteomalacia
+>Büyüyende raşitizm, erişkinde osteomalazi: kemik var ama mineral eksik.
+#Neden
+Fosfor ya da D vitamini eksikliği, güneşsiz ahır, kalsiyum-fosfor dengesizliği, uzun süre fosforsuz mera.
+#Bulgu
+|Genç|Erişkin
+|Şiş eklem uçları, eğri bacak|Tutukluk, sırt kamburluğu
+|Kaburga boncukları|Kemik, tahta yalama (pika)
+|Kolay kırık|Kolay kırık, döl verimi düşük
+#Tanı
+Rasyon hesabı, serum fosforu ve alkali fosfataz, röntgen.
+#Yaklaşım
+Dengeyi düzeltme, D vitamini, yumuşak altlık. Eğrilik yerleşmişse geri dönmez. Kemik yalayan hayvanda [[sinir|botulizm]] riski artar.
+=kemik
+@Kanamayı durdurma|Hemostasis
+>Kan kaybı, sığırda canlı ağırlığın yaklaşık %2’sine kadar iyi tolere edilir; hız miktardan önemlidir.
+#Basamaklar
+|Yöntem|Nerede
+|Baskı, 5 dakika kesintisiz|Sızıntı, kılcal
+|Pens ve bağlama|Görülen damar
+|Burma|Küçük damar, boynuz
+|Yakma|Boynuz, deri
+|Turnike|Bacak, kuyruk; en çok 1 saat
+|Tampon ve dikiş|Derin boşluk, 24-48 saat
+#Toplardamar mı, atardamar mı?
+Koyu ve akan; parlak ve fışkıran.
+#Ne zaman endişe?
+Nabız 100’ün üzerinde, beyaz mukoza, yatma. 10 dakikada durmayan kanamada [[pihtilasma-bozukluklari|pıhtılaşma bozukluğunu]] düşünün.
+#Yanlış
+Körlemesine pens; yanında sinir vardır.
+=cerrahi
+@Apse, fistül ve tümör cerrahisi|Surgery of abscesses, fistulas and tumors
+>Fistül, içeride bir neden kaldığı sürece kapanmaz: yabancı cisim, ölü kemik ya da iplik arayın.
+#Apse
+Ultrason ya da iğneyle doğrula; en alt noktadan geniş aç; parmakla bölmeleri birleştir; yıka; ağzını açık tut.
+#Fistül
+-Sondayla yönünü bul, gerekirse kontrast film
+-Kanalı tümüyle çıkar, kaynağı al
+-Tükürük ve süt fistülünde zamanlama önemlidir
+#Tümör
+|Kitle|Yaklaşım
+|Siğil|Çoğu geriler; kökten çıkarma
+|Göz kapağı kanseri|Küçükken geniş kenarla
+|Yağ bezesi|Yalnız işlevi bozarsa
+#Kural
+Çıkarılan kitleden patolojiye örnek gönderin. Damar ve siniri görmeden derine girmeyin.
+=cerrahi
+@Ameliyat sonrası bakım|Postoperative care
+>Ameliyat son dikişle bitmez. İlk beş günün kontrol listesi sonucu belirler.
+#Günlük bakış
+|Gün|Bakılan
+|0-1|İştah, ağrı, kanama, dışkı
+|2-3|Ateş, yara şişliği, süt
+|4-7|Akıntı, dikiş gerginliği
+|10-14|Dikiş alma
+#Kurallar
+-Kuru, tek kişilik bölme; su ve kaba yem önünde
+-Ağrı kesici ameliyattan önce başlar, 2-3 gün sürer
+-Antibiyotik gerekçeyle; temiz ameliyatta uzatmanın yararı yoktur
+-Hafif şişlik olağan; sıcak, ağrılı, akıntılı yarada birkaç dikiş alıp boşaltın
+#Yaz
+İlaç, arınma bitiş tarihi, kontrol günü, sorumlu kişi bölme kapısında.
+=cerrahi
+@Genel anestezi|General anesthesia
+>Sığırda yatırmak bile risklidir: geri kaçan rumen içeriği, şişkinlik, kas ve sinir ezilmesi.
+#Önce sorun
+Yerel anestezi ve sedasyonla yapılabilir mi? Çoğu saha işinde cevap evettir.
+#Hazırlık
+Erişkinde 18-24 saat yem, 8-12 saat su kısıtlaması; buzağıda uzun açlık uygulanmaz.
+#Sırasında
+-Soluk borusu tüpü, kafı şişirilmiş
+-Baş ağızdan akıntı dışarı gidecek biçimde, boyun altına destek
+-Sol yan ya da göğüs üstü; kalça ve omuz altına kalın yumuşak zemin
+-Şişkinlikte sonda; oksijen
+#Sonra
+Tüpü yutkunma dönünce, göğsü üzerinde ve kafı az havalıyken çıkarın. İlaçlar: [[sedatif|ksilazin ve sedasyon]]; arınma prospektüsten.
+=cerrahi
+@Ameliyat sonrası ağrı kontrolü|Postoperative pain control
+>En iyi ağrı kontrolü kesiden önce başlar: yerel anestezi ile NSAİİ birlikte.
+#Üç ayak
+|Ayak|Ne yapar?|Süre
+|Yerel anestezi|Ağrıyı hiç başlatmaz|1-3 saat
+|NSAİİ|İltihap ağrısını azaltır|12 saat-3 gün
+|Sedatif, epidural|Kısa süreli ek etki|Saatler
+#Seçim
+-Sağmalda süt arınması kararı belirler: [[nsaid|fluniksin ve ketoprofen]], [[meloksikam|meloksikam]]
+-Kurumuş, ülserli, böbrek hastası hayvanda NSAİİ öncesi sıvı
+-İki NSAİİ ya da NSAİİ ile kortizon birlikte verilmez
+#Değerlendirme
+İlk gün üç kez [[agri-belirtileri-ve-agri-skoru|ağrı skoru]]. Süren ağrıda yarayı ve karnı yeniden muayene edin; ilacı artırmak ikinci iştir.
+=cerrahi
+@Bağırsak ve çekum ameliyatları|Intestinal and cecal surgery
+>Karar hızlı, kesi sağ açlık çukurundan, hayvan ayakta ise kısa sürede yapılır.
+#Ne zaman?
+Süren sancı, dışkının kesilmesi, ping ya da ultrasonda tıkanma, kötüleşen nabız.
+#Basamaklar
+-Önce sıvı, kalsiyum, antibiyotik, NSAİİ; paravertebral anestezi
+-Çekumu kesiden çıkar, tepesinden aç, boşalt, iki kat dikişle kapat
+-İnvaginasyonda zorla çekme; etkilenen bölümü çıkar ve uç uca birleştir
+-Kanamalı bağırsakta pıhtıyı elle ileri sıvazla
+#Canlı mı?
+Renk, parlaklık, kıpırtı, damar atışı; kuşkuluysa çıkar.
+#Sonra
+Dışkı 24 saatte gelmeli. Yapışıklık ve peritonit ilk hafta izlenir. Çekum genişlemesinde yineleme %10 dolayındadır.
+=cerrahi,bagtikan
+@Perine onarımı ve Caslick|Perineal repair and Caslick procedure
+>Hava emen vulvaya Caslick; makatla birleşen yırtığa planlı onarım.
+#Caslick
+-Vulva dudak kenarına yerel anestezi
+-Üst bölümde ince mukoza şeridi çıkarma, kenarları dikme
+-İdrar ve tohumlama için altta 3-4 cm açıklık
+-<b>Doğumdan önce açılmalıdır</b>; kulak küpesi kaydına yazın
+#Üçüncü derece yırtık
+-Taze yara dikilmez, 4-8 hafta beklenir
+-Ön hazırlık: yumuşak dışkı, epidural
+-Makat ve vajina arasına raf oluşturma; tek ya da iki seans
+#Sonra
+2-3 hafta tohumlama yok, makattan muayene yok. Sonraki doğum gözlemli. Kalıtsal yapı bozukluğunda damızlık değerini tartın.
+=cerrahi,vajinit
+@İdrar yolu ameliyatları|Urinary tract surgery
+>Besi erkeğinde idrar taşı cerrahi acildir: mesane ya da kanal yırtılmadan davranın.
+#Önce yer
+Tıkanma çoğu kez S kıvrımının alt ucundadır. Makattan dolu, gergin mesane; yırtılmışsa karında sıvı, ağrı birden azalır.
+#Seçenekler
+|Yöntem|Ne zaman?
+|Perineal üretrostomi|Kesime kadar kurtarma; yeni ağız makat altında
+|Mesaneye tüp|Damızlık değeri olan
+|Kesim|Erken, genel durum iyi, ilaç verilmemişse
+|Patent urakus, apse çıkarma|Buzağıda göbekten
+#Önce denge
+Potasyum yüksekliği kalbi durdurur: kalsiyum, dekstroz, sodyumlu sıvı.
+#Önleme
+Kalsiyum/fosfor 2:1, tuzla su tüketimini artırma, temiz ve ılık su, idrar asitleştirici.
+=idrarsis,cerrahi
+@Rektum prolapsusu|Rectal prolapse
+>Ikınmayı durdurmadan dikilen rektum yeniden çıkar.
+#Neden
+İshal, koksidiyoz, öksürük, kuyruk kesimi, vajina prolapsusu, zor doğum, östrojenli küf.
+#Derece
+|Görünüm|Yaklaşım
+|Yalnız mukoza, canlı|Epidural, şekerle ödem azaltma, geri itme, kese ağzı dikiş
+|Tam kat, canlı|Aynı, daha yakın izlem
+|Ölü, yırtık|Ölü bölümü çıkarma
+|İçinde bağırsak|Ameliyat, beklenti kötü
+#Dikiş
+Dışkı geçecek iki parmak açıklık; 2-4 günde alınır. Dışkıyı yumuşatın.
+#Nedeni bulun
+Grupta birden çok olgu varsa koksidiyoz ve yemi araştırın.
+=cerrahi
+@Yanık ve donma|Burns and frostbite
+>İlk gün görülen hasar gerçek hasardan küçüktür; 3-5 gün sonra yeniden değerlendirin.
+#Yanık
+-Ahır yangınında önce solunum: is, öksürük, köpük; 24-72 saatte kötüleşebilir
+-Yanan yeri serin suyla 15-20 dakika yıkayın, buz koymayın
+-Sıvı, ağrı kesici, gümüşlü merhem, sineğe karşı koruma
+-Meme, ayak ve gözü yanan, derisinin büyük bölümü yanan hayvanda ötenazi düşünülür
+#Donma
+-Buzağıda kulak, kuyruk, ayak; erişkinde meme başı, skrotum
+-38-40 °C suyla çözün, <b>ovmayın</b>, yeniden donmasın
+-Ölü doku sınırı haftalar sonra belli olur
+#Boğada
+Skrotum donmasından sonra sperma 2-3 ay bozuk olabilir.
+=cerrahi
+@Çene kırıkları ve diş sorunları|Mandibular fractures and dental problems
+>Yemi ağzında çevirip düşüren, salyalı inek: ağzına fenerle ve ağız açacağıyla bakın. <b>Kuduz olasılığında eldivensiz el sokmayın.</b>
+#Çene kırığı
+-Çoğu alt çenenin ön ucunda, yemlik ve kilitte
+-Oynama, kötü koku, açık yara
+-Ön uçta kesici dişlere telleme; yumuşak yem; 6-8 haftada kaynar
+#Diş
+|Sorun|Bulgu
+|Aşınma, eksiklik|Yaşlı, zayıf, uzun lifli dışkı
+|Kök apsesi|Çenede sert şişlik, fistül
+|Keskin kenar|Yanakta yara
+#Ayırma
+[[aktinomikoz-cene-sisligi|Aktinomikoz]]: kemikte sert, oynamayan kitle. [[aktinobasilloz-tahta-dil|Tahta dil]]: dil sert.
+=aktinomikoz,cerrahi
+@Yemek borusu cerrahisi|Esophageal surgery
+>Tıkanmada kesi son çaredir; çoğu cisim elle ya da sondayla kurtarılır.
+#Önce
+-Şişkinlik varsa sol açlık çukurundan trokarla gazı al
+-Sedasyon ve yumuşatıcı; boyundaki cismi elle yukarı sıvazla, yardımcı ağızdan alsın
+-Sondayla nazikçe; <b>zorla itmeyin</b>, delinir
+-Yumuşak cisim 24 saatte kendiliğinden geçebilir; bu sürede yemek ve su yok
+#Ameliyat
+-Boyun sol yanından, cismin hemen arkasından sağlam dokudan kesi
+-Mukozayı ve kası ayrı dikiş
+-Birkaç gün burun sondası ya da rumen fistülüyle besleme
+#Sonuç
+Yemek borusu kötü iyileşir; darlık ve fistül sık. Göğüs içindeki cisimde rumenotomiyle elle çekme denenir.
+=cerrahi,timpani
+@Soluk borusu açma (trakeotomi)|Tracheotomy
+>Boğulan hayvanda dakikalar içinde yapılır. Alet hazır değilse geç kalınır.
+#Ne zaman?
+Larenjit, boğaz ödemi, yabancı cisim: alırken hırıltı ve mavi mukoza.
+#Yer
+Boynun orta hattı, üst ve orta üçte birin birleştiği yer; halkalar elle sayılır.
+#Basamaklar
+-Yerel anestezi; acilse beklemeyin
+-Deriye dikey 6-8 cm kesi, iki kas bandını ayır
+-İki halka arası bağı enine kes, çevrenin yarısını geçme
+-Tüpü yerleştir ve bağla; yoksa temiz kesilmiş hortum parçası geçici iş görür
+#Bakım
+Günde iki kez temizlik. Neden geçince tüp çıkarılır, yara kendiliğinden kapanır. Havanın tüpten geçtiğini elle doğrulayın.
+=larenks,cerrahi
+@Perikard ve göğüs boşluğuna girişim|Pericardial and thoracic procedures
+>Ultrason olmadan göğse iğne sokmak kalbe ya da akciğere girmektir.
+#Perikarddan sıvı alma
+-Sol 5. kaburga arası, dirsek hizasının biraz üstü, kaburganın <b>ön kenarından</b>
+-Kötü kokulu irin: yabancı cisim perikarditi; kanlı sıvı: löykoz
+-Amaç çoğunlukla tanı ve geçici rahatlama
+#Göğüsten boşaltma
+6-7. kaburga arası, alt bölüm; tek yönlü kapaklı tüp.
+#Perikard ameliyatı
+5. kaburganın bir parçası çıkarılıp keseyi deriye dikme. Erken ve değerli hayvanda; başarı düşük.
+#Karar
+Boyun damarı dolgun, göğüs altı ödemli perikardit ineğinde beklenti kötüdür. Ayrıntı: [[rpt|yabancı cisim]], [[kalp|kalp hastalıkları]].
+=cerrahi
+@Kornea yaralanması ve yabancı cisim|Corneal injury and foreign body
+>Tek göz, birden başlayan yaşarma: önce yerel damla, sonra göz kapağının altına bakın.
+#Bulgu
+Kısık göz, yaş, mavi-beyaz leke. Kılçık çoğu kez iç köşede, üçüncü göz kapağının ardındadır.
+#Yapılacak
+-Yerel anestezik damla, parmakla kapakları çevir
+-Cismi bol serum ve pamuklu çubukla çıkar
+-Floresan boya: yeşil kalan yer yaradır
+-Antibiyotikli göz ilacı, gölge, ağrı kesici
+-<b>Yaralı gözde kortizonlu ilaç kullanmayın</b>
+#Ayırma
+[[goz|Pembe göz]]: merkezde beyaz leke, birden çok hayvan, sinek mevsimi. CGK: kenardan merkeze bulanıklık, ateş.
+#Acil
+Delinme, göz içinden sıvı, şiddetli ağrı.
+=gozhast
+@Katarakt ve doğuştan göz bozuklukları|Cataract and congenital eye defects
+>Kör doğan buzağıda ilk test BVD’dir.
+#Bozukluklar
+|Görünüm|Ne?
+|Göz bebeğinde beyazlık|Katarakt
+|Küçük göz|Mikroftalmi
+|Büyük, mavi göz|Doğuştan glokom
+|İçe ve aşağı dönük göz, öne fırlak|Kalıtsal şaşılık ve egzoftalmi
+|Göz üstünde kıllı deri|Dermoid
+#Nedenler
+Gebeliğin 75-150. günlerinde BVD, A vitamini eksikliği, mavidil, kalıtım.
+#Karar
+-Tek göz görüyorsa besiye kalabilir
+-Dermoid ameliyatla alınır
+-Kalıtsal olabilenler damızlık olmaz; boğa ve donör kaydına işlenir
+#Kontrol
+Engel parkuru ve göz bebeği ışık tepkisi görmeyi kabaca sınar.
+=gozhast
+@Rahim ultrasonu (doğum sonrası)|Postpartum uterine ultrasonography
+>Üç soru: içinde sıvı var mı, rengi ne, duvarı ve boynuzları küçülüyor mu?
+#Sıvı
+|Görünüm|Anlam
+|Yok ya da çizgi|Normal
+|Siyah, az, kızgınlıkta|Mukus
+|Gri, uçuşan tanecik|İrin, lohiya
+|Kar tanesi, sarı cisim var|Piyometra
+#Takvim
+-İlk 10 gün: kalın duvar ve sıvı beklenir, ultrason az şey katar
+-21-35. gün: sıvı ve serviks çapı; 7,5 cm üzeri gecikme düşündürür
+-Tohumlamadan önce: sıvı olmamalı
+#Ayırma
+Erken gebelikte sıvı siyah, sınırı keskin, içinde embriyo ve kalp atışı vardır. <b>Embriyo görülmeden prostaglandin kararı verilmez.</b>
+=usg
+@Karın ve göbek ultrasonu|Abdominal and umbilical ultrasonography
+>Erişkinde 3,5-5 MHz, buzağıda 5-7,5 MHz yeterlidir. Tıraş, alkol ve jel görüntünün yarısıdır.
+#Erişkinde
+|Yer|Bakılan
+|Göğüs kemiği arkası|Retikulum hareketi (dakikada yaklaşık 1), fibrin
+|Sol 10-12. kaburga|Sola kayan abomazum
+|Sağ 9-12. kaburga|Karaciğer, safra kesesi, omazum
+|Sağ açlık çukuru|Bağırsak çapı, serbest sıvı
+#Göbekte
+-Toplardamar: öne, karaciğere doğru
+-İki atardamar ve urakus: arkaya, mesaneye doğru
+-Kalın duvar, bulanık içerik enfeksiyon; karaciğere uzanıyorsa beklenti düşer
+#İpucu
+Gaz arkasını göstermez. Aynı noktaları aynı sırayla tarayın ve görüntü kaydedin.
+=usg
+@Röntgen: ayak, kırık ve eklem|Radiography of the limb
+>Sahada taşınabilir cihaz dizin ve topuğun altında iyi görüntü verir; erişkinin kalçası için uygun değildir.
+#Ne zaman?
+İyileşmeyen tırnak şişliği, derin yara, kırık kuşkusu, eklem iltihabı, tel aranması.
+#Çekim
+-En az iki yön; ayakta tırnaklar üst üste binmesin diye arasına film
+-Ayağı temizle, tırnağı yont, boşluğu doldur
+-Karşı bacakla karşılaştır
+#Okuma
+|Bulgu|Anlam
+|Çizgi, basamak|Kırık
+|Eklem aralığı genişlemesi|Erken iltihap
+|Kemikte erime|10-14 gün sonra görünen enfeksiyon
+|Gaz|Açık yara, klostridyum
+#Uyarı
+Erken enfeksiyonda film normal olabilir; iki hafta sonra yineleyin.
+=topal,cerrahi
+@Radyasyon güvenliği|Radiation safety
+>Üç kural: süreyi kısalt, uzaklaş, araya kurşun koy. Uzaklık iki katına çıkınca doz dörtte bire iner.
+#Çekimde
+-Kaseti elle değil sehpayla tut; ışın demetine el sokulmaz, kurşun eldiven birincil ışını durdurmaz
+-Kurşun önlük, tiroit koruyucu, eldiven, kişisel ölçer
+-Sedasyon: yineleme çekimi azaltır
+-Gereksiz kişi dışarı, en az 2-3 metre
+-<b>Gebe ve 18 yaş altı çekime katılmaz</b>
+#Alan
+Işını insana ya da yan bölmeye yöneltmeyin; alanı küçültün.
+#Resmî yön
+Cihaz lisansı ve radyasyondan korunma yetkilisi koşulları için Nükleer Düzenleme Kurumu’nun güncel kuralları geçerlidir.
+#Not
+Ultrason iyonlaştırıcı ışın yaymaz.
+=topal
+@Termal kamera|Infrared thermography
+>Yüzey ısısını gösterir; tanı koymaz, nereye bakılacağını söyler.
+#Nerede işe yarar?
+-Tırnak üstü bant: topallığı erken yakalama
+-Göz çevresi: ateş ve stres taraması
+-Meme: ağır mastitis
+-Elektrik panosu ve yataklar: yangın önleme
+#Yanıltan
+Güneş, rüzgâr, ıslak ve kirli deri, mesafe, yeni yatmış hayvan. Aynı hayvanın iki yanını karşılaştırmak tek değerden anlamlıdır.
+#Nasıl kullanılır?
+-Sabah, kapalı alan, sabit mesafe ve açı
+-İki ayak arası belirgin fark varsa ayağı kaldır
+-Kızgınlık ve gebelik tanısında güvenilir değildir
+#Yerini tutmaz
+Makattan termometre, muayene ve CMT.
+=topal
+@Endoskopi|Endoscopy
+>Sığırda en çok burun, gırtlak, yemek borusu ve meme başı kanalında işe yarar.
+#Kullanım
+|Bölge|Ne aranır?
+|Burun, gırtlak|Larenjit, kitle, kanama kaynağı
+|Yemek borusu|Cisim, yırtık, darlık
+|Soluk borusu|Yıkantı alma
+|Meme başı (teloskopi)|Kanalda darlık, kapak, parça
+|Rahim|Araştırma amaçlı; sitolojinin yerini almaz
+|Karın|Sola kayan abomazumu tutturma
+#Hazırlık
+Başı sabitle, hafif sedasyon; yutmayı bozan derin sedasyondan kaçın. Ucu çiğnenmeye karşı ağız açacağı.
+#Bakım
+Her hayvandan sonra enzimli yıkama, uygun dezenfektan, tam kurutma. Yetersiz temizlik hastalık taşır.
+=memeyap,larenks
+@Kan sayımı yorumu|Interpreting the complete blood count
+>Sığırda ağır iltihapta akyuvar önce <b>düşer</b>. “Lökosit normal” iltihabı dışlamaz.
+#Yaklaşık değerler (MSD)
+|Ölçüm|Erişkin sığır
+|Hematokrit|%24-46
+|Hemoglobin|8-15 g/dl
+|Alyuvar|5-10 milyon/µl
+Laboratuvarınızın kendi aralığı geçerlidir.
+#Örüntüler
+|Bulgu|Düşündürür
+|Nötrofil düşük, çomak çok|Koliform mastitis, metritis: kötü işaret
+|Nötrofil yüksek, fibrinojen yüksek|Süren irinli iltihap
+|Lenfosit çok yüksek, kalıcı|Löykoz virüsü
+|Hepsi düşük|BVD, eğrelti
+|Trombosit düşük|BVD tip 2, tüketim
+|Hematokrit yüksek|Su kaybı
+#Dikkat
+Nötrofil/lenfosit oranı stres ve kortizonla da yükselir. EDTA tüpünü hemen çevirin, aynı gün gönderin; yayma isteyin.
+=hemato
+@İdrar muayenesi|Urinalysis
+>Vulvanın altını hafifçe okşayınca çoğu inek işer. Ucuz ve en az istenen testtir.
+#Bakılan
+|Ölçüm|Normal|Sapma
+|Renk|Saman sarısı, berrak|Kırmızı: [[kirmizi-idrar-ayirici-tani|ayırıcı tanı]]
+|pH|7,5-8,5|Negatif DCAD’de 6-7; enfeksiyonda yükselir
+|Yoğunluk|1,020-1,045|Su kaybına rağmen düşükse böbrek
+|Keton|Yok|Ketozis
+|Protein|Yok, eser|Alkali idrar yalancı pozitif yapar
+|Kan|Yok|Çöktürüp ayırın
+#Mikroskop
+Lökosit ve bakteri: sistit, piyelonefrit. Kristal: taş riski, tek başına hastalık değil.
+#Örnek
+Orta idrar, temiz kap, 30 dakikada bakılır ya da buzdolabı. Kültür için kateter.
+=idrar
+@PCR ve ELISA sonuçlarını okuma|Reading PCR and ELISA results
+>PCR etkeni, antikor ELISA’sı karşılaşmayı gösterir. Soruyu karıştırırsanız cevap yanlış olur.
+#Hangisi ne der?
+|Test|Pozitif|Negatif
+|PCR|Etkenin genetik maddesi var; canlı olmayabilir|Örnekte yok ya da çok az
+|Antijen ELISA|Etken proteini var (BVD kalıcı taşıyıcı)|Yok
+|Antikor ELISA|Geçirmiş ya da aşılı|Karşılaşmamış ya da çok erken
+#PCR’de Ct
+Düşük Ct (örneğin 20) çok, yüksek Ct (35 üzeri) az etken demektir. Zayıf pozitif taşıyıcılık, kirlenme ya da yeni aşı olabilir.
+#Yanıltanlar
+-Altı aydan küçük buzağıda anne antikoru
+-Canlı aşıdan sonra PCR pozitifliği
+-Havuz örnek: pozitifse tek tek bakılır
+#Kural
+İki hafta arayla çift serumda belirgin artış yeni enfeksiyonu gösterir. Testin duyarlılığını laboratuvara sorun.
+=tani
+@Karın ve göğüs sıvısı|Peritoneal and pleural fluid
+>Rengine ve kokusuna bakmak bile karar verdirebilir.
+#Karın sıvısı alma
+Göbeğin sağında ve biraz önünde, orta hattan 3-5 cm; meme damarından uzak. Ultrasonla cep bulun. Sığırda sıvı az olduğu için boş gelmesi hastalığı dışlamaz.
+#Okuma
+|Görünüm|Anlam
+|Berrak sarı, az|Normal
+|Bulanık, pıhtılaşan, protein 3 g/dl üzeri|Peritonit
+|Yem parçası, kötü koku|Delinme
+|Kan, pıhtılaşmayan|İç kanama
+|Bol ve berrak|Kalp, karaciğer, albümin düşüklüğü
+|İdrar kokusu, kreatinin kandan yüksek|Mesane yırtığı
+#Tüp
+Mor kapak hücre, kırmızı biyokimya, steril kap kültür. Hücre sayısı gebelik ve yeni ameliyatta da yükselir.
+=periton
+@Eklem sıvısı ve beyin omurilik sıvısı|Synovial and cerebrospinal fluid
+>Steril hazırlık olmadan girilen temiz eklem, enfekte ekleme dönüşür.
+#Eklem sıvısı
+|Görünüm|Anlam
+|Sarı, berrak, ip gibi uzayan|Normal, zorlanma
+|Bulanık, sulu, pıhtılı|Enfeksiyon
+|Kanlı|Travma ya da iğne
+Hücre 20.000-25.000/µl ve nötrofil %80 üzeriyse septik artrit düşünülür. Kültür negatifliği dışlamaz; mikoplazma için ayrıca isteyin.
+#Beyin omurilik sıvısı
+-Bel-kuyruk sokumu aralığı, steril, hayvan sabit
+-Berrak, hücre 10’dan az: normal
+-Nötrofil çok: bakteriyel menenjit
+-Tek çekirdekli artmış: listeriyoz, viral
+#Kuduz kuşkusunda almayın
+Hayvanı ayırın ve resmî hekime bildirin.
+=sepsis
+@Deri kazıntısı ve sürüntü alma|Skin scrapings and swabs
+>Örneği lezyonun ortasından değil, <b>ilerleyen kenarından</b> alın.
+#Nasıl?
+|Kuşku|Örnek
+|Uyuz|Kenardan, hafif kan sızana dek kazıntı; kapaklı kap
+|Mantar|Kırık kıl ve kabuk, kâğıt zarf
+|Dermatofiloz|Islak kabuğun alt yüzü, lam
+|LSD, çiçek|Kabuk ya da düğümden biyopsi, taşıma sıvısı; <b>ihbar</b>
+|Pembe göz|Gözyaşı sürüntüsü, ilaçtan önce
+|Solunum|Derin burun-yutak sürüntüsü, uzun çubuk
+#Kurallar
+-Alkolle silmeden; mantarda hafif alkol olabilir
+-Bakteri için pamuk uçlu ve taşıma besiyerli, virüs için sentetik uçlu çubuk
+-Etiket: küpe, yer, tarih, verilen ilaç
+-Mantarı plastik kapta bekletmeyin, nemlenir
+=ornek

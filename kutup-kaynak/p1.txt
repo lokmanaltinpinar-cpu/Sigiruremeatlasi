@@ -1,0 +1,672 @@
+@Zehirlenme şüphesinde ilk adımlar ve örnek|First steps in suspected poisoning
+>Aynı anda birden çok hayvan, ateş yok, yeni yem ya da yeni yer: zehirlenmeyi düşünün.
+#İlk 30 dakika
+-Yemi, suyu, merayı kesin; sağlamları uzaklaştırın
+-Solunumu ve kasılmayı denetleyin; ayakta duramayanı göğsü üstüne alın
+-Etkeni bilmeden ağızdan yağ ya da süt vermeyin
+-Aktif kömür birçok organik zehirde yararlıdır; metallerde zayıftır
+#Örnek
+|Canlıdan|Ölüden
+|EDTA ve serum kan, idrar|Karaciğer, böbrek, beyin, göz sıvısı
+|Yem ve su, 1 kg ve 1 litre|Rumen içeriği, 500 g
+Soğukta, ayrı kaplarda; yemi kâğıtta.
+#Kayıt
+Son 72 saat: yem partisi, ilaç, ilaçlama, boya, akü, gübre. Fotoğraf çekin.
+#Kalıntı
+Et ve süt, zehrin niteliği anlaşılana kadar satılmaz. Şarbon dışlanmadan karkas açılmaz.
+=ornek,ure
+@Siyanür (prusik asit) zehirlenmesi|Cyanide poisoning
+>Kan kiraz kırmızısıdır ama hücre oksijeni kullanamaz. Dakikalar içinde ölüm.
+#Kaynak
+Genç, donmuş, solmuş ya da kuraklıktan sonra yeniden süren <b>sorgum ve sudan otu</b>; kiraz, kayısı yaprağı, acı badem küspesi.
+#Belirtiler
+Nefes darlığı, titreme, parlak kırmızı mukoza, kasılma; çoğu ölü bulunur.
+#Nitrattan farkı
+[[zehirlenme|Nitratta]] kan çikolata rengindedir. İkisi aynı bitkide birlikte olabilir.
+#Yaklaşım
+Sodyum tiyosülfat damar içi; nitritle birlikte kullanımı hekim kararıdır, nitrat ihtimali varsa nitrit verilmez.
+#Önleme
+-Bitki 50-60 cm’ye ulaşmadan otlatmayın
+-Dondan sonra en az 1-2 hafta bekleyin
+-Kuru ot ve silajda azalır; silajı açtıktan sonra havalandırın
+=siyanur
+@Tuz zehirlenmesi ve susuzluk|Salt toxicosis and water deprivation
+>Asıl zehir tuz değil, <b>susuz kalıp birden su içmektir</b>.
+#Nasıl olur?
+Donan suluk, bozuk şamandıra, yanlış karılan elektrolit ya da mama, susuz taşıma.
+#Belirtiler
+Körlük, daire çizme, başını dayama, kas seğirmesi, kasılma; buzağıda ishalle karışır.
+#Tanı
+Serum sodyumu 160 mmol/l üzeri; beyinde sodyum yüksekliği.
+#Yaklaşım
+-Suyu <b>az az, sık</b> verin: saatte canlı ağırlığın %0,5’i kadar
+-Hızlı düşürme beyin ödemi yapar; damar sıvısında sodyum hastanınkine yakın başlatılır
+-Kasılmada sedatif
+#Önleme
+Günde iki kez suluk kontrolü; elektroliti ölçekle hazırlama ve ardından serbest su.
+=toksgenel
+@Gosipol (pamuk çekirdeği)|Gossypol toxicosis
+>Gelişmiş rumen gosipolü bağlar; buzağının rumeni bağlayamaz. Kalbi vurur.
+#Kimde?
+Pamuk tohumu ya da küspesi yiyen buzağı ve genç hayvan; uzun süre çok yüksek miktar alan inek; boğa.
+#Belirtiler
+Haftalar sonra nefes darlığı, göğüs altı ödem, zayıflık, ani ölüm. Boğada sperma kuyruk kusuru ve hareket azalması.
+#Tanı
+Yem öyküsü, yemde serbest gosipol, nekropside büyük yumuşak kalp, karaciğerde tıkanıklık.
+#Yaklaşım
+Panzehiri yok; yemi çekin, hayvanı yormayın. Ölümler birkaç hafta sürebilir.
+#Önleme
+Rumeni gelişmemiş buzağıya ve damızlık boğaya vermeyin; inekte rasyon uzmanının sınırına uyun.
+=gosipol
+@Zehirli bitkiler|Poisonous plants
+>Aç hayvan seçmez. Çoğu olgu kuraklıkta, aşırı otlatmada ya da budama artığı verilince görülür.
+#Başlıcaları
+|Bitki|Ne yapar?
+|Zakkum|Kalp ritmi, ani ölüm; kurusu da zehirli
+|Porsuk|Ani ölüm
+|Meşe (palamut, taze yaprak)|Kabızlık sonra kanlı ishal, böbrek
+|Eğrelti otu|Kanama; süreğende kırmızı idrar
+|Kanarya otu|Aylar sonra karaciğer
+|Binbirdelik otu|Işığa duyarlılık
+|Baldıran|Felç, kusurlu yavru
+|Ormangülü|Salya, kusma, şişkinlik
+|Kara çayır, mantarlı|Titreme, sendeleme
+#Yapılacak
+-Bitkiden örnek ve fotoğraf; rumen içeriğinde yaprak arayın
+-Kaldırma, aktif kömür, erken olguda rumenotomi
+#Önleme
+Otlatmadan önce merayı yürüyün; çit ve peyzaj budamasını <b>asla</b> yem yapmayın.
+=toksgenel
+@Organofosfor ve karbamat zehirlenmesi|Organophosphate and carbamate poisoning
+>Her yerden su akar: salya, gözyaşı, ishal, idrar; göz bebeği toplu iğne başı.
+#Kaynak
+Tarla ilacı, ilaçlanmış tohum, yanlış oranda dış parazit ilacı, boş bidondan su.
+#Belirtiler
+Salya, dar göz bebeği, yavaş nabız, kas seğirmesi, köpüklü solunum; dakikalar-saatler içinde.
+#Yaklaşım
+-Deriden geldiyse sabunlu suyla yıkama; eldiven ve önlük
+-<b>Atropin</b>: salya ve solunum düzelene kadar, hekim dozuyla
+-Oksimler organofosforda erken yararlıdır
+-Aktif kömür; rumende kalan zehir belirtileri yineler
+-Ksilazin ve fenotiyazin vermeyin
+#Tanı
+Heparinli ya da EDTA’lı tam kanda kolinesteraz; yem ve rumen içeriği.
+#Et ve süt
+Kalıntı süresi belirsizdir; satılmaz.
+=orgfos
+@Fare zehiri|Rodenticide poisoning
+>Çoğu pıhtılaşmayı bozar. Belirti <b>2-5 gün sonra</b> çıkar; yenildiği gün hayvan sağlamdır.
+#Belirtiler
+Solukluk, burun kanaması, deri altı hematom, kanlı dışkı, eklem şişliği, ani ölüm.
+#Türler
+|Tür|Özellik
+|Pıhtı önleyici (bromadiolon, brodifakum)|K1 vitamini haftalarca
+|Kolekalsiferol|Kalsiyum yükselir, böbrek
+|Çinko fosfür|Saatler; sarımsak kokulu gaz, <b>insana tehlikeli</b>
+#Yaklaşım
+-Ambalajı bulun, etken maddeyi okuyun
+-K1 vitamini; ağır kanamada taze tam kan
+-Kas içi iğne ve sert tutma yok
+#Önleme
+Kilitli yem istasyonu, yer krokisi, yem deposundan uzak; ölü kemirgenleri toplama. Kalıntı nedeniyle et ve süt için resmî görüş alın.
+=toksgenel
+@İyonofor (monensin) zehirlenmesi|Ionophore toxicosis
+>Karışım hatasının hastalığıdır: kalp ve iskelet kasını öldürür.
+#Kim?
+At en duyarlı, sonra köpek; sığırda katkı fazlası, dipte biriken premiks, kanatlı ya da başka tür yemi.
+#Belirtiler
+İlk gün yem reddi ve ishal; sonra sendeleme, yatma, nefes darlığı, koyu idrar, ani ölüm. Kurtulanlarda kalp yetmezliği haftalar sonra.
+#Tanı
+CK ve AST yüksek, kalpte solgun çizgiler, yem analizi. MSD, monensinin sığırda ortalama öldürücü dozunu 21-36 mg/kg bildirir.
+#Yaklaşım
+Yemi çekin, hareket ettirmeyin, sıvı ve aktif kömür. Panzehiri yok. Tiamulin ve bazı makrolidler zehirliliği artırır.
+#Önleme
+Karıştırma sırası ve temizliği, premiks tartım kaydı, at ve köpeğin yemlikten uzak tutulması.
+=iyono
+@İlaç zehirlenmeleri ve yan etkiler|Drug toxicity
+>Zehirlenmelerin bir bölümü ecza dolabından çıkar: fazla doz, hızlı verme, yanlış yol.
+#Sık hatalar
+|İlaç|Hata|Sonuç
+|Kalsiyum|Hızlı damar içi, yineleme|Kalp durması
+|Ksilazin|Atın dozunu sığıra verme|Derin baskılanma: sığır yaklaşık 10 kat duyarlıdır
+|Lidokain|Küçük buzağıda fazla hacim|Kasılma
+|Selenyum|Yinelenen iğne|Nefes darlığı, ölüm
+|Levamizol|Fazla doz|Salya, titreme
+|Tilmikosin|Damar içi|Ani ölüm
+|Propilen glikol|Günlerce yüksek doz|Sersemlik, ishal
+#İlk iş
+Durdur, saati yaz, solunum ve kalbi dinle, prospektüsün “doz aşımı” bölümünü aç.
+#Önleme
+Buzağıda ağırlıkla çarpılmış hazır tablo; benzer şişeleri ayrı rafa koyma; damar içi kalsiyumda kalbi dinleme.
+=farma,vijilans
+@Gaz zehirlenmeleri (gübre çukuru, silo gazı)|Toxic gases
+>Çukura düşeni kurtarmaya giren de ölür. <b>Maskesiz, ipsiz, tek başına girilmez; 112 aranır.</b>
+#Gazlar
+|Gaz|Yer|Özellik
+|Hidrojen sülfür|Gübre karıştırma|Düşük yoğunlukta çürük yumurta; yüksekte koku duyulmaz, birkaç solukta bayıltır
+|Azot dioksit|Silaj yapımının ilk 2-3 haftası|Sarı-kahve, çamaşır suyu kokusu; akciğer ödemi saatler sonra
+|Karbondioksit|Silo, çukur dibi|Kokusuz, havadan ağır
+|Amonyak|Kapalı ahır|Göz yakar, pnömoni
+|Karbonmonoksit|Isıtıcı, motor|Kiraz kırmızısı mukoza, yavru atma
+#Gübre karıştırırken
+-Hayvan ve insanı boşalt, bütün kapıları aç
+-İlk 30 dakika en tehlikelisi
+-Rüzgârsız günde yapma
+#Silo
+Doldurduktan sonra 3 hafta girilmez; önce havalandırma.
+=toksgenel
+@Hücre hasarı ve ölümü (nekroz)|Cell injury and necrosis
+>Organa baktığınızda gördüğünüz renk ve kıvam, hücrenin nasıl öldüğünü anlatır.
+#Türler
+|Tür|Görünüm|Örnek
+|Koagülasyon|Sert, soluk, yapısı seçilir|Böbrek enfarktı, yanıkara kası
+|Kazeifikasyon|Peynir gibi, kuru|Tüberküloz
+|Sıvılaşma|Bulamaç, irin|Beyin, apse
+|Gangren|Siyah, kokulu|Meme, donma
+|Yağ nekrozu|Sert beyaz kitle|Karın yağı; makattan gebelikle karışır
+#Geri dönen hasar
+Bulanık şişme ve yağlanma: karaciğer sarı, kaygan, suda yüzer.
+#Apoptoz
+Düzenli hücre ölümü; iltihap yapmaz. Meme küçülmesi ve sarı cisim gerilemesi böyle olur.
+=nekro
+@İltihap ve iyileşme|Inflammation and healing
+>İltihap hastalık değil yanıttır; zararı, gereğinden uzun sürünce başlar.
+#Beş belirti
+Kızarıklık, ısı, şişlik, ağrı, işlev kaybı.
+#Salgıya göre
+|Salgı|Görünüm|Örnek
+|Seröz|Berrak|Kabarcık, hafif ödem
+|Kataral|Sümüksü|Burun akıntısı
+|Fibrinli|Sarı, ekmek-tereyağı|Mannheimia, perikardit
+|İrinli|Sığırda koyu, yeşil-sarı|Trueperella apsesi
+|Granülomlu|Sert düğüm|Tüberküloz, tahta dil
+#Yara iyileşmesi
+Kanama, temizleme (1-3 gün), onarım (3-14 gün), olgunlaşma (aylar). Enfeksiyon, yabancı cisim, hareket, kortizon ve protein-çinko eksikliği geciktirir.
+#Sığırın özelliği
+Çok ve hızlı fibrin yapar; enfeksiyonu hapseder ama antibiyotiğin girmesini de güçleştirir.
+=nekro
+@Dolaşım bozuklukları: ödem, kanama, tromboz|Circulatory disorders
+>Dört soru: sıvı mı sızdı, kan mı çıktı, damar mı tıkandı, yoksa kan göllendi mi?
+#Ödem
+|Neden|Örnek
+|Basınç artışı|Kalp yetmezliği, perikardit
+|Protein düşüklüğü|Paratüberküloz, kelebek, amiloidoz
+|Damar geçirgenliği|Alerji, iltihap
+|Lenf tıkanması|Löykoz, doğum çevresi meme
+#Kanama
+Nokta (peteşi): septisemi; yaygın leke (ekimoz): toksemi; kitle (hematom): travma.
+#Tromboz ve pıhtı atması
+Arka ana toplardamardan akciğere; kalp kapağından böbreğe.
+#Kan göllenmesi
+Ölüm sonrası altta kalan organda koyulaşma normaldir; hastalıkla karıştırmayın.
+=nekro
+@Tümörler|Neoplasia
+>Sütçü sığırda önemli olanlar bir elin parmaklarını geçmez.
+#Başlıcaları
+|Tümör|Yer|Not
+|Lenfoma|Lenf, kalp, rahim, abomazum, omurga|[[loykoz|Löykoz virüsü]]; 4 yaş üzeri
+|Göz kanseri|Göz kapağı, üçüncü kapak|Işık, pigmentsiz deri
+|Papillom|Deri, meme, penis|Virüs, çoğu geriler
+|Mesane tümörü|Kırmızı idrar|Eğrelti otu
+|Granüloza hücreli|Yumurtalık|[[yumurtalik-tumorleri|Ayrı sayfa]]
+|Karaciğer, böbrek üstü|Kesimde rastlantı|
+#İyi mi, kötü mü?
+Sınırlı, yavaş, oynar: iyi huylu. Çevreye yapışan, ülserli, lenf yumrusu büyüten: kötü.
+#Kural
+Tanı gözle değil, %10 formalinde gönderilen dokuyla konur. Karkas kararı resmî hekimindir.
+=nekro
+@Sinir ve kas lezyonları|Nervous and muscular lesions
+>Kaslarda renk haritası çıkarın, beyni bütün alın; ayrıntı laboratuvarındır.
+#Kas
+|Görünüm|Düşündürür
+|Soluk, balık eti, çizgili|Beyaz kas hastalığı
+|Siyah, kuru, gazlı|Yanıkara
+|Koyu, şiş, kanamalı|Yatan inekte ezilme
+|Yeşilimsi odak|Sarkosist kaynaklı iltihap
+#Beyin
+|Görünüm|Düşündürür
+|Yumuşak, sarı, morötesinde parlayan kabuk|Polioensefalomalazi
+|Bulanık zarlar, fibrin|Menenjit
+|Beyincik küçük|BVD, doğuştan
+|Kanamalı odaklar|Histophilus
+|Görünür lezyon yok|Listeriyoz, kuduz, BSE, metabolik
+#Örnek
+Yarısı soğukta, yarısı formalinde. Kuduz kuşkusunda baş resmî hekime teslim edilir; kafatasını sahada açmayın.
+=nekro
+@Üreme organı ve yavru zarı lezyonları|Reproductive tract and placental lesions
+>Yavru atmada en değerli örnek plasentadır, en sık unutulan da odur.
+#Plasenta
+|Görünüm|Düşündürür
+|Kalın, kösele gibi, aralar tutulmuş|Mantar, Brusella
+|Kotiledonda sarı-kahve ölü doku|Brusella, Bacillus
+|Kum gibi beyaz noktalar|Neospora, Q humması (kesin değil)
+|Olağan|Viral nedenler, genetik
+#Yavru
+Deride halka lezyon mantar; sarı-saman sıvı ve karaciğerde noktalar IBR; büyük lenf ve dalak bakteriyel.
+#Rahim
+Duvarda apse, yırtık izi, kalın tüp, sıvı.
+#Yumurtalık
+Kist, tümör, yapışıklık; bir kesitle sarı cismi görün.
+#Güvenlik
+Eldiven, maske, gözlük; gebeler uzak. Örnek: [[atik-ornek|yavru atmada örnek]].
+=abort,nekro
+@Deri ve ayak lezyonları|Skin and foot lesions
+>Dağılım tanının yarısıdır: nerede başlıyor, pigment ayırıyor mu, kaşınıyor mu?
+#Deri
+|Dağılım|Düşündürür
+|Yalnız beyaz deri|Işığa duyarlılık
+|Yuvarlak gri kabuk, baş-boyun|Mantar
+|Kuyruk sokumu, kaşıntı|Chorioptes, bit
+|Yaygın sert düğüm|LSD
+|Kalın fil derisi|Besnoitiyoz, sarkoptes
+#Ağız ve tırnak
+Birlikte kabarcık ve yara: şap. Hemen bildirin.
+#Ayak
+|Yer|Ad
+|Taban-ökçe birleşimi|Taban ülseri
+|Ayak arkası deri|Digital dermatitis
+|İki tırnak arası şiş, kokulu|Ayak çürüğü
+|Dış kenar çizgisi|Beyaz çizgi
+#Kesit
+Ölü ayak uzunlamasına kesilince uç kemik ve kiriş tutulumu görülür; tırnak kesim eğitimi için değerlidir.
+=topal,memederi
+@Ölüm zamanı ve nedeni|Time and cause of death
+>Tek belirtiden saat söylenmez. Sıcaklık, katılık ve bozulma birlikte okunur ve <b>aralık</b> olarak yazılır.
+#Değişiklikler
+|Belirti|Kabaca
+|Ölü katılığı başlar|2-6 saat
+|Katılık tam|12-24 saat
+|Katılık çözülür|24-48 saat
+|Karında yeşil renk, şişme|Yazın saatler, kışın günler
+Rumen mayalanması nedeniyle sığır hızlı şişer; yaz güneşinde 4-6 saatte ileri bozulma olur.
+#Ölümden önce mi, sonra mı?
+-Canlıyken yara: kanama ve şişlik
+-Ölüden sonra: kansız, kuru kenar
+-Timpaniden ölümde boyunda kanlı, göğüste soluk yemek borusu çizgisi
+#Yazım
+Ölüm nedeni, ona yol açan hastalık ve katkıda bulunanlar ayrı satırlarda.
+=saha
+@Rapor yazma ve delil|Report writing and evidence
+>Rapor, yerinde olmayan birinin olayı görebilmesi için yazılır.
+#Bölümler
+-Kim istedi, ne soruldu, tarih ve yer
+-Hayvanın kimliği: küpe, ırk, yaş, eşkâl, fotoğraf
+-Öykü: <b>kimin söylediği</b> belirtilerek
+-Bulgular: ölçü ve yerle, yorum katmadan
+-Testler ve sonuçlar
+-Değerlendirme ve kanaat: olasılık derecesiyle
+#Delil
+-Genel, orta, yakın fotoğraf; ölçek ve küpe aynı karede
+-Örnek çift alınır, mühürlenir, teslim tutanağı imzalanır
+-Özgün dosya değiştirilmez
+#Dil
+“Uyumludur, dışlanamaz, saptanmadı” yerinde; “kesinlikle” ancak kanıt varsa. Görmediğinizi yazmayın. Hukuki sonuç çıkarmak bilirkişinin değil merciindir.
+=saha
+@Sigorta ve tazminatta veteriner raporu|Veterinary reports for insurance and compensation
+>Bedel, hayvan öldükten sonra değil, kayıt eksik olduğu için kaybedilir.
+#Ölümden önce
+Poliçe istisnaları, ihbar süresi, küpe ve aşı kayıtları, tedavi defteri düzeni.
+#Olayda
+-Sigortaya ve gerekiyorsa il/ilçe müdürlüğüne süresinde bildirim
+-Eksper gelmeden karkası kaldırmama (bulaşıcı hastalıkta resmî talimat önceliklidir)
+-Fotoğraf, nekropsi, örnek
+#Raporda
+Kimlik, hastalığın başlangıcı, tedaviler ve saatleri, ölüm ya da zorunlu kesim gerekçesi, tahmini değer dayanağı.
+#Resmî tazminat
+Tüberküloz, bruselloz, şap gibi hastalıklarda koşul ve oranlar yönetmelikle belirlenir ve değişir: güncel metne bakın.
+#Çıkar çatışması
+Kendi tedavi ettiğiniz ya da çalıştığınız yerin hayvanında bunu raporda açıkça belirtin.
+=saha,ihbar
+@Doğal bağışıklık ve iltihap hücreleri|Innate immunity
+>İlk saatlerin savunması: deri, mukus, nötrofil. Hafızası yoktur ama hızlıdır.
+#Hücreler
+|Hücre|İş
+|Nötrofil|İlk gelen; meme ve rahmin bekçisi
+|Makrofaj|Yer, temizler, haber verir
+|Doğal öldürücü|Virüslü hücre
+|Eozinofil|Parazit, alerji
+|Dendritik|Kazanılmış bağışıklığı başlatır
+#Sığırın özelliği
+Kemik iliği deposu küçüktür: ağır iltihapta kan nötrofili birden düşer, genç (çomak) hücre çıkar.
+#Zayıflatanlar
+Doğum çevresi, düşük kalsiyum, yüksek keton ve yağ asidi, selenyum-E eksikliği, kortizon, sıcak.
+#Sahada
+Bu yüzden en çok hastalık doğumdan sonraki ilk üç haftadadır; aşı bu açığı kapatmaz, geçiş dönemi yönetimi kapatır.
+=rahimbag
+@Memenin savunması|Mammary defense
+>Mastitis etkeninin önündeki ilk duvar 1 cm’lik meme başı kanalıdır.
+#Katmanlar
+|Katman|Ne bozar?
+|Kanal ve keratin|Aşırı sağım, yüksek vakum, yanlış tüp
+|Büzücü kas|Sağımdan sonra 30-60 dakika açık kalır
+|Hücreler|Geç gelen nötrofil
+|Laktoferrin|Kuru dönemde yüksek, sağmalda düşük
+|Antikor|Sınırlı; aşının etkisi kısmen
+#Sağımdan sonra
+Yem vererek inekleri 30-60 dakika ayakta tutmak kanalın kapanmasını bekletir.
+#Kuru dönem
+Keratin tıkacı bazı ineklerde haftalarca oluşmaz: [[kuruya|meme başı tıkacı]] bu yüzden kullanılır.
+#Hız
+E. coli’de sonucu, nötrofilin ilk saatlerde gelip gelmemesi belirler.
+=mast
+@Rahmin savunması|Uterine defense
+>Doğumdan sonra rahim hemen her inekte bakteriyle dolar. Hastalanan, temizleyemeyendir.
+#Savunma
+-Kasılma ve akıntı: mekanik temizlik
+-Nötrofil göçü: doğumdan önce başlar
+-Servikste mukus
+-Östrojen savunmayı artırır, progesteron azaltır
+#Takvim
+|Gün|Bakteri bulunan inek
+|İlk 2 hafta|%80-100
+|4. hafta|Yaklaşık yarısından azı
+|6-8. hafta|%10-20
+#Bozanlar
+Güç doğum, sonun atılamaması, ikiz, hipokalsemi, ketozis, kirli el.
+#Uygulamada
+-Erken sarı cisimle birlikte iltihap: [[piyometra|piyometra]] riski
+-Embriyo transferi 7. günde, savunmanın düşük olduğu progesteron döneminde yapılır: kateter hijyeni tohumlamadan daha önemlidir
+=uterus,rahimbag
+@Aşırı duyarlılık ve alerji|Hypersensitivity
+>Bağışıklık yanlış hedefe ya da yanlış ölçüde çalışır. Dört tip, dört farklı saat.
+#Tipler
+|Tip|Süre|Sığırda örnek
+|1, IgE|Dakika|Aşı, ilaç, süt alerjisi
+|2, hücreye karşı|Saat-gün|Kan nakli, buzağıda kanamalı pansitopeni
+|3, bağışıklık kompleksi|Saat-gün|Küflü ot akciğeri
+|4, hücresel|24-72 saat|[[tuberkuloz|Tüberkülin testi]]
+#Küflü ot akciğeri
+Kışın tozlu otla beslenen erişkinde öksürük ve solunum güçlüğü; yemi ıslatma ve havalandırma.
+#Kan naklinde
+İlk nakil genellikle güvenlidir; yedi-on günden sonra yinelenende tepki olasılığı artar. İlk 15 dakika yavaş verin.
+#Acilde
+[[acil-ilaclar-ve-adrenalin|Adrenalin]].
+=anafilaksi
+@Serolojik testler ve yorumu|Serology
+>Antikor “tanıştık” der, “hastayım” demez.
+#Yöntemler
+|Test|Kullanım
+|Rose Bengal|Brusella tarama; pozitif doğrulanır
+|Kompleman birleşmesi|Resmî doğrulama
+|ELISA|Kan, süt, tank sütü; çok hastalık
+|Virüs nötralizasyon|IBR, BVD titresi
+|MAT|Leptospira serovarları
+#Dört tuzak
+-Aşı antikoru: işaretli (DIVA) aşı ve uygun ELISA gerekir
+-6 aya kadar anne antikoru
+-İlk 1-3 hafta negatiflik penceresi
+-Doğum çevresinde antikor süte kayar; kan düşük çıkar
+#Çift serum
+2-4 hafta arayla iki örnek aynı gün çalışılır; dört kat artış yeni enfeksiyon.
+#Tank sütü
+Sürü durumunu ucuza izler; tek hayvanı göstermez.
+=tani
+@Virüs yapısı ve çoğalması|Virus structure and replication
+>Zarflı mı, zarfsız mı? Sahada en çok işe yarayan tek bilgi budur.
+#Ayırma
+|Özellik|Zarflı|Zarfsız
+|Sabun, deterjan|Ölür|Dayanır
+|Ortamda|Gün-hafta|Hafta-ay
+|Örnek|BVD, IBR, BRSV, korona, LSD|Şap, rotavirüs, papillom
+LSD virüsü zarflıdır ama kabuk içinde aylarca yaşar: kural değil, eğilimdir.
+#Çoğalma
+Tutunma, girme, kopyalanma, birleşme, çıkış. Antibiyotiğin hedefi olan yapı virüste yoktur.
+#DNA ve RNA
+RNA virüsleri hızlı değişir: şapta serotip, BVD’de tür çeşitliliği. DNA virüsleri daha kararlı, bir bölümü gizlenir.
+=viral
+@Virüs tanısı: PCR, ELISA, nötralizasyon|Virus diagnosis
+>Doğru test, doğru günde, doğru örnekle. İlk üç gün PCR, üç hafta sonra serum.
+#Zamana göre
+|Gün|Test
+|0-7|PCR, antijen
+|7-21|IgM, bazı ELISA’lar
+|21 sonrası|IgG, nötralizasyon
+#Örneğe göre
+|Hastalık|Örnek
+|BVD|Kulak biyopsisi, kan
+|IBR, BRSV, korona|Derin burun sürüntüsü
+|LSD|Kabuk, düğüm
+|Şap|Kabarcık sıvısı ve örtüsü; <b>resmî hekim</b>
+|Mavidil, EHD, CGK|EDTA’lı kan
+#Kaç hayvan?
+Yeni ateşlenen, tedavi görmemiş 4-6 hayvan. Ölmek üzere olan eski hastada virüs bulunmayabilir.
+#Yorum
+[[pcr-ve-elisa-sonuclarini-okuma|PCR ve ELISA okuma]].
+=tani,ornek
+@Virüslerin dayanıklılığı ve dezenfektan seçimi|Virus survival and disinfectants
+>Kirin üstüne dökülen dezenfektan işe yaramaz. Önce fırça ve deterjan.
+#Seçim
+|Madde|Zarflı|Zarfsız|Not
+|Klor|Evet|Evet|Kirde çabuk biter
+|Perasetik asit, peroksit|Evet|Evet|Soğukta da iyi
+|Glutaraldehit|Evet|Evet|Solunuma zararlı, yavaş
+|Kuaterner amonyum|Evet|Zayıf|Sabunla bozulur
+|Alkol %70|Evet|Kısmen|El, küçük alet
+|Sitrik asit, sodyum karbonat|-|Şapta etkili|Resmî öneriye uyun
+#Kurallar
+Etiket oranı, temas süresi (çoğunda 10-30 dakika), sıcaklık, tarih.
+#Kriptosporidyum uyarısı
+Yaygın dezenfektanlar öldürmez: sıcak su, peroksit türleri, kurutma. Ayrıntı: [[dezenfeksiyon|temizlik ve dezenfeksiyon]].
+=viral
+@Herpesvirüsler|Herpesviruses
+>Bir kez giren çıkmaz: sinirde ya da lenfositte gizlenir, stresle uyanır.
+#Sığırda
+|Virüs|Hastalık
+|BHV-1|[[ibr|IBR]], vulvovajinitis, yavru atma
+|BHV-2|Meme başı yaralı mammillit, yalancı LSD
+|BHV-4|Metritis ve yavru atmayla ilişkilendirilir
+|BHV-5|Buzağıda beyin iltihabı
+|OvHV-2|[[gangrenli-nezle-cgk|CGK]]; kaynağı koyun
+#Anlamı
+-Antikor pozitif hayvan ömür boyu taşıyıcıdır
+-Taşıma, doğum ve kortizon virüsü yeniden saçtırır
+-Aşı hastalığı ve saçılımı azaltır, gizli virüsü silmez
+#Sperma ve embriyo
+BHV-1 spermayla geçer; zona sağlam embriyoda IETS yıkaması (tripsinli) riski giderir.
+=viral
+@Pestivirüsler|Pestiviruses
+>BVD-1, BVD-2 ve HoBi benzeri virüs. Sürüde tutan şey, hasta hayvan değil <b>kalıcı enfekte buzağıdır</b>.
+#Gebelikte zaman
+|Gebelik günü|Sonuç
+|0-40|Embriyo kaybı, tekrarlama
+|40-125|Kalıcı enfekte doğum
+|100-150|Beyincik, göz kusuru
+|150 sonrası|Çoğu sağlıklı, antikorlu
+#Kalıcı enfekte
+Ömür boyu bol virüs saçar; antijen pozitif, antikor negatif. Mukozal hastalıktan ölür.
+#Geçici enfekte
+2-3 hafta; bağışıklığı baskılar, başka hastalıkları artırır. Ayırım için 3-4 hafta sonra yeniden antijen.
+#Embriyo programında
+Alıcı, donör, boğa ve serum katkılı ortam BVD’siz olmalıdır. Denetim: [[bvd|BVD]].
+=bvdk
+@Paramiksovirüs ve pnömovirüsler|Paramyxoviruses and pneumoviruses
+>Solunum kompleksinin iki kapı açıcısı ve silinmiş bir felaket.
+#Üyeler
+|Virüs|Hastalık
+|BRSV|[[brsv|Genç hayvanda ağır bronşiyolit, amfizem]]
+|PI-3|[[parainfluenza-3|Hafif solunum]]
+|Sığır vebası|[[sigir-vebasi-tarihce|2011’de silindi]]
+#Özellikleri
+Zarflı RNA virüsü; ortamda dayanıksız, damlacık ve yakın temasla bulaşır. Bu nedenle havalandırma ve yaş grubu ayırma, dezenfektandan daha önemlidir.
+#Bağışıklık
+Anne antikoru iğne aşısını bastırır; burun içi aşı ilk haftalarda yerel koruma için seçilir. Yeniden enfeksiyon olağandır, hafif seyreder.
+#Tanı
+İlk 3-5 günde derin burun sürüntüsü.
+=brd
+@Picornavirüsler|Picornaviruses
+>Küçük, zarfsız, dayanıklı. Ailede ekonominin en korktuğu virüs: şap.
+#Şap virüsü
+-Yedi serotip; birine bağışıklık öbürüne korumaz. Türkiye’de O, A ve Asya-1 öne çıkmıştır; dolaşan tip yıla göre değişir
+-pH 6’nın altında ve 9’un üstünde hızla ölür: olgunlaşan ette azalır, kemik iliği ve sütte kalabilir
+-Yutakta aylarca taşınabilir
+#Diğerleri
+|Virüs|Önemi
+|Sığır rinovirüsleri|Hafif solunum
+|Enterovirüsler|Çoğu belirtisiz
+#Uygulama
+Aşı, sahadaki suşla uyumluysa korur; aşıdan sonra hastalık görülürse parti, soğuk zincir ve suş birlikte sorgulanır. [[sap|Şap sayfası]].
+=sapk
+@Poksvirüsler (LSD, sığır çiçeği, psödokaupoks)|Poxviruses
+>Deride basamak basamak ilerler: kızarıklık, kabarcık, kabuk, iz.
+#Ayırma
+|Hastalık|Görünüm|İnsan
+|[[lsd|LSD]]|Tüm deride 1-5 cm sert düğüm, ateş; ihbarı zorunlu|Geçmez
+|Psödokaupoks|Meme başında at nalı biçimli kabuk|Sağımcı düğümü
+|Sığır çiçeği|Meme başında kabarcık; asıl konağı kemirgen|Geçer
+|Papüler stomatit|Genç hayvanda ağız ve burunda yuvarlak kabarıklık|Geçer
+#Sağımhanede
+Lezyonlu inek en son sağılır, eldiven, tek kullanımlık havlu, daldırma.
+#Ayırıcı tanı
+Şap ve BHV-2. Ağızda yara varsa önce şapı dışlayın.
+#Dayanıklılık
+Kabukta aylarca yaşar; kabukları toplayıp imha edin.
+=viral,memederi
+@Orbivirüs ve böcekle taşınan virüsler|Orbiviruses and arboviruses
+>Takvime bakın: sokucu sineklerin bol olduğu yaz sonu ve sonbahar.
+#Tablo
+|Hastalık|Taşıyıcı|Öne çıkan
+|[[mavidil|Mavidil]]|Culicoides|Ağız yarası, topallık, yavru kusuru
+|[[epizootik-hemorajik-hastalik-ehd|EHD]]|Culicoides|Benzer, daha ateşli
+|[[schmallenberg|Schmallenberg]]|Culicoides|Kusurlu yavru
+|[[ucgun|Üç gün hastalığı]]|Culicoides, sivrisinek|Ani topallık, yatma, 3 günde düzelme
+|LSD|Karasinek, sokucu sinek, kene|Düğüm
+#Ortak korunma
+Aşı (varsa) mevsimden 1-2 ay önce; alacakaranlıkta içeride tutma; durgun su ve gübre yönetimi; kovucu.
+#Kısırlık
+Ateşli hastalıktan sonra boğada sperma 2-3 ay, inekte döngü birkaç hafta bozulabilir: tohumlama ve transfer takvimini kaydırın.
+=ihbar,viral
+@Prionlar|Prions
+>Ne bakteri ne virüs: yanlış katlanmış bir protein. Genetik maddesi yok, bağışıklık yanıtı yok, aşısı yok.
+#Nasıl çoğalır?
+Değen sağlam proteini kendi biçimine çevirir; yıllar içinde beyin sünger gibi olur.
+#Dayanıklılık
+Kaynatma, alkol, formalin ve olağan dezenfektan etkisizdir. Derişik sodyum hidroksit ya da klor ve yüksek basınçlı buhar gerekir.
+#Hastalıklar
+|Tür|Hastalık
+|Sığır|[[bse|BSE]]
+|Koyun, keçi|Skrapi
+|Geyik|Süreğen zayıflama hastalığı
+|İnsan|Varyant Creutzfeldt-Jakob
+#Korunma
+Geviş getirene hayvansal protein yasağı; beyin, omurilik gibi riskli dokuların ayrılması; yaşlı ve sinir belirtili hayvanda resmî test.
+=bse
+@Bakteri yapısı ve Gram boyama|Bacterial structure and Gram stain
+>Mor mu, pembe mi? Bu tek soru kültürden bir gün önce ilacı yönlendirir.
+#Ayırma
+|Gram pozitif (mor)|Gram negatif (pembe)
+|Stafilokok, streptokok|E. coli, Klebsiella
+|Trueperella, Listeria|Pasteurella, Mannheimia
+|Clostridium, Bacillus|Salmonella, Brucella
+#Neden önemli?
+Gram negatifin dış zarında endotoksin vardır: ateş, şok. Penisilin çoğunlukla Gram pozitife etkilidir. Mikoplazmanın duvarı yoktur: boyanmaz, beta-laktam etkisizdir.
+#Boyama
+Kristal viyole 1 dakika, iyot 1 dakika, alkol birkaç saniye, safranin 30-60 saniye; arada yıkama. Alkolü uzatmak moru pembe gösterir.
+#Spor
+Clostridium ve Bacillus sporu toprakta yıllarca yaşar; kaynatma bile yetmez.
+=mikro
+@Hastalık yapma yolları ve toksinler|Pathogenesis and toxins
+>Bakterinin silahı bilinirse, neden bazen antibiyotiğin yetmediği anlaşılır.
+#Silahlar
+|Silah|Örnek|Sahadaki anlamı
+|Tutunma tüyleri|ETEC K99|İlk 4 günde ishal
+|Endotoksin|E. coli|Bakteri ölse de şok sürer
+|Ekzotoksin|Yanıkara, enterotoksemi|Aşı toksine karşı
+|Lökotoksin|Mannheimia, Fusobacterium|Savunma hücresini öldürür
+|Biyofilm|S. aureus|İlaç ulaşamaz
+|Hücre içinde yaşama|Brucella, Salmonella|Uzun süre, taşıyıcılık
+|Üreaz|Corynebacterium renale|Piyelonefrit
+#Sonuç
+Toksinle öldüren hastalıkta tedaviden çok <b>aşı</b>, tutunarak yapanda ağız sütü, biyofilmde ise erken tedavi ya da çıkarma işe yarar.
+=mikro
+@Antibiyotik direnci nasıl oluşur?|How resistance develops
+>Antibiyotik direnci yaratmaz; zaten dirençli olanı seçer ve çoğaltır.
+#Yollar
+-İlacı parçalama: beta-laktamaz
+-Hedefi değiştirme: makrolid
+-Dışarı pompalama: tetrasiklin
+-Girişi kapatma
+#Yayılma
+Direnç genleri plazmidle türden türe geçer. Atık sütle beslenen buzağının bağırsağı önemli bir çoğalma yeridir.
+#Seçilimi artıranlar
+Düşük doz, gereksiz uzun süre, gruba toplu tedavi, kritik ilaçların ilk sırada kullanılması.
+#Yavaşlatanlar
+-Kültüre dayalı mastitis tedavisi, seçici kuruya çıkarma
+-Aşı, ağız sütü, hijyen
+-İlk ve ikinci seçenek listesini yazılı hale getirme
+-[[antibiyogram|Sürü direnç özeti]]
+=mikro,farma
+@Mycobacterium türleri|Mycobacteria
+>Mumlu duvar: yavaş ürer, ilaca ve ortama dayanır, hücre içinde saklanır.
+#Sığırda
+|Tür|Hastalık
+|M. bovis, M. caprae|[[tuberkuloz|Tüberküloz]]; insana geçer
+|M. avium paratuberculosis|[[paratb|Paratüberküloz]]
+|M. avium, çevresel|Tüberkülin testinde çapraz tepki
+#Tanı
+Aside dirençli (Ziehl-Neelsen) boyama; kültür 6-16 hafta; PCR. Paratüberkülozda erken dönemde testler negatiftir.
+#Neden karşılaştırmalı test?
+Boynun iki yerine bovine ve avian tüberkülin yapılır; fark, gerçek enfeksiyonu çevresel temastan ayırır.
+#Ortamda
+M. paratuberculosis gübre ve suda bir yıldan uzun yaşayabilir: genç hayvanı erişkin gübresinden uzak tutun.
+=mikobak
+@Brucella, Leptospira ve Campylobacter|Reproductive bacteria
+>Üçü de yavru attırır ya da gebeliği kaybettirir; ikisi insanı hasta eder.
+#Karşılaştırma
+|Konu|Brucella|Leptospira|Campylobacter fetus
+|Kaynak|Atık, zar, süt|İdrar, su|Boğa kılıfı
+|Yavru atma|5-9. ay|Son üç ay|Erken kayıp, 4-7. ay seyrek
+|Öne çıkan|Yavru atma dalgası|Sarılık ya da sessiz kısırlık|Tekrarlayan kızgınlık
+|İnsan|Evet|Evet|Seyrek
+|Tanı|Rose Bengal, kültür|MAT, idrar PCR|Kılıf yıkantısı
+#Korunma
+[[brusella|Brusellada]] resmî aşı ve test; [[lepto|leptospirada]] kemirgen ve su; kampilobakterde yalnız testli spermayla tohumlama.
+#Güvenlik
+Her yavru atık brusella kabul edilerek elle tutulmaz.
+=abort
+@Trueperella, Fusobacterium ve Bacteroides|Pyogenic anaerobe partners
+>Kötü koku anaerobun imzasıdır. Bu üçlü birbirine yol açar.
+#Nerede?
+|Yer|Hastalık
+|Rahim|Metritis, endometritis
+|Ayak|Ayak çürüğü
+|Gırtlak|Buzağı difterisi
+|Karaciğer|Apse
+|Meme|Yaz mastitisi
+|Eklem, göbek|Buzağıda apse
+#Nasıl ortak çalışırlar?
+E. coli ilk gün yerleşir, oksijeni tüketir; Trueperella toksini dokuyu deler; anaeroblar ölü dokuda çoğalır.
+#Tedavi
+Penisilin genellikle etkilidir; sorun ilacın kapsüllü apseye girememesidir. Boşaltma ve ölü dokuyu alma önce gelir.
+#Örnek
+Apse duvarından, havasız taşıma ortamında; yüzeyden alınan sürüntü yanıltır.
+=uterus,mikro
+@Aspergillus ve mantar kaynaklı yavru atma|Aspergillus and mycotic abortion
+>Kışın, gebeliğin 6-8. ayında, tek tek inekte, kösele gibi plasentayla yavru atma.
+#Kaynak
+Küflü ot, kızışmış silaj, ıslak altlık. Spor akciğer ya da bağırsaktan kana, oradan plasentaya gider.
+#Bulgu
+-Kalın, sert, deri gibi zar; kotiledon şişmiş, kenarı kalkık
+-Yavruların bir bölümünde deride gri, yuvarlak kabuklar
+-İnek genellikle sağlıklı; sonun atılamaması sık
+#Tanı
+Kotiledonda mantar iplikleri; yalnız kültür yetmez, çünkü her yerde bulunur.
+#Diğer
+Aspergillus seyrek mastitis, pnömoni yapar; kanamalı bağırsak sendromuyla ilişkisi tartışmalıdır.
+#Önleme
+Küflü yemi, elenmiş olsa bile, gebeye vermeyin; silaj yüzünü günlük ilerletin.
+=abort
+@Candida ve Prototheca|Candida and Prototheca
+>Antibiyotikle düzelmeyen, hatta kötüleşen mastitiste akla gelen ikili.
+#Karşılaştırma
+|Konu|Candida ve mayalar|Prototheca
+|Nedir?|Maya|Renksiz yosun
+|Kaynak|Kirli meme içi uygulama, şişe|Islak altlık, su, dışkı
+|Seyir|Ateş, şiş; çoğu 2-6 haftada düzelir|Süreğen, sulu salgı, düzelmez
+|Karar|Antibiyotiği kes, sık sağım|Ayır, çıkar
+#Tanı
+Süt kültürü uzun tutulmalı; lamda tomurcuklanan hücre ya da iç bölmeli küre.
+#Buzağıda
+Uzun antibiyotikten sonra ağız ve ön midede Candida pamukçuğu: antibiyotiği sonlandırın.
+#Önleme
+Tek dozluk tüp, meme başı ucunu alkolle silme, kısmi sokma; sürüde Prototheca çıkarsa su ve altlık örneği.
+=mast

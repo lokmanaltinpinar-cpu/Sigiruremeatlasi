@@ -1,0 +1,626 @@
+@Parainfluenza-3|Bovine parainfluenza virus 3
+>Tek başına hafif seyreder; asıl zararı akciğerin temizleme sistemini bozup bakteriye yol açmasıdır.
+#Belirtiler
+Hafif ateş, burun ve göz akıntısı, öksürük. Bir hafta içinde geçer; bakteri eklenirse [[pnomoni|pnömoniye]] döner.
+#Kimde?
+Anne antikoru azalan 2-6 aylık buzağı, yeni gruplanan ve taşınan genç hayvan.
+#Tanı
+İlk günlerde derin burun sürüntüsünden PCR; iki hafta arayla çift serum.
+#Yaklaşım
+Virüse özel tedavi yoktur; destek ve bakteriyel enfeksiyon izlemi. Burun içi ve çoklu solunum aşılarında BRSV ile birlikte bulunur.
+=brd
+@Bovine koronavirüs|Bovine coronavirus
+>Aynı virüs üç tablo yapar: buzağı ishali, erişkinde kış dizanterisi, solunum hastalığı.
+#Tablolar
+|Yaş|Tablo
+|1-3 hafta|İnce ve kalın bağırsağı birlikte tutan, uzun süren ishal
+|Erişkin|[[kis-dizanterisi|Kış dizanterisi]]
+|Besi, taşınan|Solunum kompleksine katkı
+#Özellikleri
+Zarflıdır: sabun ve çoğu dezenfektana duyarlı; soğuk ve nemde uzun yaşar. Sağlıklı inekler az miktarda saçar.
+#Tanı
+Dışkı ve burun sürüntüsünde PCR, hızlı antijen testi.
+#Korunma
+Gebe ineğe aşı ve iyi ağız sütü, doğum bölmesinin temizliği, yaş gruplarını karıştırmama.
+=buzishal,bagirsak
+@Epizootik hemorajik hastalık (EHD)|Epizootic hemorrhagic disease
+>Culicoides sokucu sineğiyle bulaşan, mavidile çok benzeyen orbivirüs hastalığı. <b>İhbarı zorunludur.</b>
+#Belirtiler
+Ateş, iştahsızlık, salya, burun ucunda kabuk ve çatlak, ağız yarası, topallık, yutma güçlüğü, süt düşmesi. Çoğu iki haftada iyileşir, bazıları ölür.
+#Ne zaman?
+Yaz sonu ve sonbahar.
+#Ayırma
+[[sap|Şap]] (çok hızlı yayılma, ayakta kabarcık), [[mavidil|mavidil]], BVD, CGK. Klinikle ayrılmaz; EDTA’lı kanda PCR gerekir.
+#Yaklaşım
+Tedavisi destektir. Sinek denetimi, akşam ve sabah içeride tutma. Hayvan hareketi resmî kurala bağlıdır.
+=ihbar
+@Schmallenberg|Schmallenberg virus
+>Erişkinde birkaç günlük ateş ve süt düşmesi; asıl iz aylar sonra doğan kusurlu buzağıdır.
+#Bulaşma
+Culicoides. Hayvandan hayvana temasla önemli değildir; gebelikte yavruya geçer.
+#Belirtiler
+|Kim|Ne?
+|İnek|Kısa ateş, ishal, süt düşmesi
+|Yavru|Bükük kilitli eklemler, eğri omurga, boş beyin boşluğu, güç doğum
+Sığırda riskli dönem gebeliğin yaklaşık 60-180. günleri.
+#Tanı
+Ateşli inekte kandan, kusurlu yavruda beyin ve plasentadan PCR; emmemiş buzağıda antikor.
+#Yaklaşım
+Kusurlu yavruda zorla çekme yerine [[fetotomi|fetotomi]] ya da sezaryen. Aynı bulguyu BVD, mavidil ve Akabane de yapar; örnek gönderin.
+=genel
+@Gangrenli nezle (CGK)|Malignant catarrhal fever
+>Koyunla birlikte tutulan tek bir sığırda yüksek ateş, kapanan göz, çürüyen burun: çoğu ölümcül.
+#Etken
+Koyunda belirtisiz bulunan herpesvirüs (OvHV-2). <b>Sığır sığıra bulaştırmaz.</b>
+#Belirtiler
+-40-42 °C süren ateş, büyümüş lenf yumruları
+-Kenardan merkeze ilerleyen mavi-beyaz kornea
+-Burunda kabuk, ağızda yara, salya
+-Sinir belirtileri, ishal, deri lezyonu
+#Ayırma
+Pembe gözde bulanıklık merkezden başlar ve ateş azdır; BVD, şap ve IBR’yi dışlayın.
+#Tanı
+EDTA’lı kanda PCR, damar duvarında tipik iltihap.
+#Yaklaşım
+Etkili tedavisi yoktur. Kuzulama döneminde koyunla sığırı ayırın; aynı yemlik ve havayı paylaştırmayın.
+=cgk
+@Sığır vebası (tarihçe)|Rinderpest
+>Yeryüzünden silinen ilk hayvan hastalığıdır: 2011’de resmen ilan edildi.
+#Neden önemliydi?
+Yüksek ateş, ağız yaraları, şiddetli ishal ve sürünün çoğunu öldüren bir salgındı. Veteriner okullarının kurulmasında büyük payı oldu. Türkiye’de Adil Mustafa Şehzadebaşı ile Maurice Nicolle, 1902’de etkenin süzgeçten geçtiğini gösterdi.
+#Nasıl bitirildi?
+-Ömür boyu bağışıklık veren tek aşı
+-Taşıyıcılığın olmaması, tek serotip
+-Aşıyı bırakıp izlemeye geçme
+#Bugün
+Listede ihbarı zorunlu hastalık olarak durur. Sığırda ağız yarası ve ishal birlikteyse [[sap|şap]], BVD ve CGK akla gelir; kuşkuda resmî bildirim yapılır.
+=ihbar
+@Vezikülar stomatitis|Vesicular stomatitis
+>Sığırda şaptan gözle ayrılamayan kabarcıklı hastalık. Amerika kıtasında görülür; Türkiye’de <b>kabarcık görülürse şap kabul edilip bildirilir</b>.
+#Belirtiler
+Dil, dudak, meme başı ve tırnak üstünde kabarcık ve yara; salya, süt düşmesi. 2-3 haftada iyileşir.
+#Şaptan farkı
+Atta da görülür (at şapa yakalanmaz); yayılması daha yavaştır; sinekle taşınır. Kesin ayrım laboratuvarla.
+#Yapılacak
+-Hayvan, insan, süt ve araç hareketini durdurun
+-Resmî hekim örnek alana kadar lezyona dokunmayın
+-İnsanda grip benzeri hastalık yapabilir; eldiven ve gözlük
+=ihbar
+@Bulaşıcı sığır plöropnömonisi (CBPP)|Contagious bovine pleuropneumonia
+>Mycoplasma mycoides’in yaptığı, tek akciğeri mermer gibi sertleştiren salgın. Türkiye’de bildirimi zorunludur.
+#Belirtiler
+Ateş, ağrılı kısa solunum, dirsekler açık, boyun uzatma; süreğende zayıflama ve hafif öksürük. Buzağıda eklem iltihabı.
+#Lezyon
+Tek taraflı, mermer desenli akciğer, litrelerce sarı plevral sıvı, kapsüllü ölü doku (sekestr): taşıyıcı hayvan.
+#Bulaşma
+Yakın temas, damlacık. Sessiz taşıyıcılar salgını yeniden başlatır.
+#Yapılacak
+Kuşkuda hareketi durdurup bildirin. Saha tedavisi taşıyıcılık bırakabilir. Başlıca risk, resmî kaydı olmayan hayvan girişidir.
+=ihbar
+@Pastörelloz (kanamalı septisemi)|Hemorrhagic septicemia
+>Pasteurella multocida’nın belirli serotipleriyle saatler içinde öldüren kan zehirlenmesi. Pnömonide görülen pastörellozla karıştırmayın.
+#Belirtiler
+Çok yüksek ateş, salya, <b>boğaz ve gerdanda sıcak ödem</b>, nefes darlığı, 6-48 saatte ölüm.
+#Ne zaman?
+Yağışlı sıcak dönem, yorgunluk, yetersiz beslenme; manda daha duyarlıdır.
+#Ayırma
+Şarbon, yanıkara, yılan sokması, larenjit. <b>Ani ölümde şarbon dışlanmadan karkas açılmaz.</b>
+#Yaklaşım
+Ateş başlar başlamaz damar içi antibiyotik; belirti yerleşince şans azalır. Salgında temaslıların ateşini günde iki kez ölçün. Riskli bölgede mevsim öncesi aşı.
+=ihbar
+@Aktinomikoz (çene şişliği)|Actinomycosis, lumpy jaw
+>Çene kemiğinde yavaş büyüyen, taş gibi sert, oynamayan şişlik.
+#Etken
+Actinomyces bovis. Sert yemin ya da diş çıkmasının açtığı yaradan girer; kemiği eritir ve kabartır.
+#Bulgu
+-Azı dişleri hizasında ağrısız şişlik
+-Fistülden bal kıvamında, sarı tanecikli irin
+-Diş gevşemesi, yem düşürme, zayıflama
+#Ayırma
+Tahta dil (yumuşak doku), diş kökü apsesi, kırık, tümör. Röntgen ve irinde tanecik.
+#Yaklaşım
+Amaç ilerlemeyi durdurmaktır; <b>kemik eski haline dönmez</b>. İyot tedavisi ve uzun antibiyotik hekim kararıdır; iyot gebede dikkat ister. Kılçıklı, dikenli yemi kaldırın.
+=aktinomikoz
+@Aktinobasilloz (tahta dil)|Actinobacillosis, wooden tongue
+>Dil sert, şiş ve dışarıda; inek yemek ister ama alamaz. Erken tedavide hızla düzelir.
+#Etken
+Actinobacillus lignieresii; ağzın olağan sakinidir, yaradan girer.
+#Bulgu
+Salya, dilde sert düğüm ve yara, çene altı lenf yumrusunda şişlik ve apse.
+#Ayırma
+Şap ve BVD’de çok sayıda yara ve birden çok hayvan; kuduzda yutma felci; yabancı cisim.
+#Yaklaşım
+-İyot tuzu uygulaması ve antibiyotik; 48 saatte yumuşama beklenir
+-İyot zehirlenmesi: gözyaşı, kepek, öksürük; görülünce kesin
+-Yumuşak yem, apseyi açma
+#Çok hayvanda görülürse
+Yemi inceleyin: dikenli ot, kaba sap.
+=aktinobasil
+@Klamidya enfeksiyonları|Chlamydial infections
+>Sığırda çoğu kez sessizdir; yavru atma, düşük döl verimi, göz ve eklem iltihabında akla gelir.
+#Türler
+|Etken|Tablo
+|C. abortus|Son üç ayda yavru atma
+|C. pecorum|Buzağıda beyin ve eklem iltihabı, düşük verim
+#Tanı
+Yavru zarı ve akıntıdan PCR. Sağlıklı ineklerde de bulunabilir; tek pozitif sonuç neden demek değildir.
+#Yaklaşım
+Tetrasiklinler etkilidir; arınma süresini uygulayın. Yavru atan ineği ayırın, zarı imha edin.
+#İnsan
+C. abortus gebelerde ağır hastalık ve düşük yapabilir: <b>gebe kadın yavru atığına ve doğuma yaklaşmamalıdır</b>.
+=abort
+@Malign ödem|Malignant edema, gas gangrene
+>Yaradan 1-3 gün sonra hızla yayılan, çıtırdayan, kötü kokulu şişlik.
+#Zemin
+Kirli iğne, doğum yaralanması, kastrasyon, delici yara. Etken: Clostridium septicum, perfringens, novyi.
+#Yanıkaradan farkı
+|Malign ödem|[[yanikara|Yanıkara]]
+|Yara vardır|Yara yoktur
+|Her yaş|6-24 ay, iyi beslenmiş
+|Deri altı ödem öndedir|Büyük kasta kuru, siyah
+#Yaklaşım
+-Yüksek doz penisilin hemen; bölgeyi genişçe açıp hava aldırma
+-NSAİİ, sıvı; beklenti çekinceli
+#Önleme
+Kas içi prostaglandin ve vitamin iğnelerinde temiz deri, her hayvana yeni iğne. Klostridyum karma aşısı.
+=klost
+@Basiller hemoglobinüri ve nekrotik hepatit|Bacillary hemoglobinuria and infectious necrotic hepatitis
+>Karaciğer kelebeğinin açtığı oksijensiz odakta uyanan klostridyum. Islak merada yaz-sonbahar ani ölümleri.
+#Ayırma
+|Özellik|Basiller hemoglobinüri|Nekrotik hepatit
+|Etken|C. haemolyticum|C. novyi B
+|İdrar|Koyu kırmızı|Normal
+|Seyir|1-3 gün, ateş, solukluk|Saatler, ani ölüm
+|Karaciğer|Tek büyük ölü bölge|Küçük sarı odaklar
+#Ayırıcı tanı
+Şarbon, [[babezyoz|babezyoz]], leptospiroz. Kan yayması ve karaciğer örneği.
+#Yaklaşım
+Erken yüksek doz penisilin ve kan nakli.
+#Korunma
+Klostridyum aşısını kelebek mevsiminden önce; riskli yerde altı ayda bir. [[kelebek|Kelebek]] denetimi.
+=bashemo,klost
+@Tripanozomiyoz|Trypanosomiasis
+>Süren ateş nöbetleri, kansızlık ve zayıflama yapan kan kamçılısı. Türkiye’de sığırda önemli klinik tablo beklenmez; ithal hayvanda akla gelir.
+#Türler
+-T. theileri: dünyada yaygın, genellikle zararsız rastlantı bulgusu
+-T. evansi: at sineğiyle taşınır; deve ve at
+-Çeçe sineğiyle taşınanlar: Afrika
+#Bulgu
+Dalgalı ateş, büyümüş lenf yumrusu, soluk mukoza, yavru atma.
+#Tanı
+Taze kanda hareketli parazit, yayma, PCR. Kan sabah ve ateşliyken alınır.
+#Ayırma
+[[theileriyoz|Theileriyoz]], [[babezyoz|babezyoz]], anaplazmoz. Löykoz incelemesinde T. theileri görülmesi tedavi gerektirmez.
+=tripan
+@Sarkosistozis|Sarcocystosis
+>Kesimhanede sık, klinikte seyrek: sığırların büyük bölümünde kasta kist vardır ve hasta değildir.
+#Döngü
+Kedi, köpek ya da insan dışkısındaki kist yemle alınır; sığırın kasında kist oluşur; etçil çiğ et yiyince döngü tamamlanır.
+#Hastalık yaparsa
+Yoğun bulaşmada ateş, kansızlık, kuyruk ucu tüyünün dökülmesi, yavru atma, kas ağrısı.
+#Et muayenesi
+Yaygın gri-yeşil odaklı kas iltihabında karkasın ilgili bölümü ya da tümü imha edilir.
+#Korunma
+-Köpek ve kediye çiğ et ve atık verilmez
+-Yem deposunu kediden ve insandan koruma
+-Etin iyi pişirilmesi ya da dondurulması
+=sarko
+@Toksoplazmoz|Toxoplasmosis
+>Koyunda yavru attırır; <b>sığır dirençlidir</b>. Sığırda yavru atmada önce [[neospora|neosporozu]] düşünün.
+#Sığırda
+Antikor sık görülür, hastalık seyrektir. Kist sayısı azdır, ama çiğ etle insana geçebilir.
+#Kaynak
+Yavru kedinin dışkısıyla kirlenen yem ve su.
+#Tanı
+Antikor yalnız karşılaşmayı gösterir. Yavru atmada beyin ve plasentadan PCR gerekir.
+#Yaklaşım
+-Yemlikte ve ot deposunda kedi dışkısını önleme, kedileri kısırlaştırma
+-Çiğ et ve atıkla beslememe
+#İnsan
+Gebeler kedi kumuna, doğum artıklarına ve çiğ ete dokunmamalı.
+=sarko,abort
+@Besnoitiyoz|Besnoitiosis
+>Fil derisi gibi kalın, kıvrımlı, tüysüz deri ve kısır boğa. Avrupa’da yayılmaktadır.
+#Seyir
+|Evre|Bulgu
+|Akut, 1-2 hafta|Ateş, ödem, ışıktan kaçma, şiş testis
+|Süreğen|Kalın deri, göz akında kum tanesi gibi kistler, zayıflama
+#Bulaşma
+Sokucu sinek ve aynı iğnenin kullanılması; doğal aşım.
+#Tanı
+Göz akı ve vulva mukozasında beyaz noktalar, deri biyopsisi, ELISA.
+#Ayırma
+Uyuz, mantar, ışığa duyarlılık, LSD.
+#Yaklaşım
+Ruhsatlı etkili tedavi ve aşı yaygın değildir. Yeni hayvanı karantinada test edin, belirtili olanı çıkarın, <b>her hayvana ayrı iğne</b> kullanın. Boğada kalıcı kısırlık yapar.
+=parazgenel
+@Küçük karaciğer kelebeği (Dicrocoelium)|Dicrocoelium dendriticum
+>Kurak merada bile görülür: ara konakları kara salyangozu ve karıncadır.
+#Büyük kelebekten farkı
+|Özellik|Dicrocoelium|[[kelebek|Fasciola]]
+|Boy|Yaklaşık 1 cm, ince|3 cm, yaprak
+|Mera|Kuru, taşlı|Islak
+|Zarar|Safra yolunda, yavaş|Dokuda, ağır
+#Bulgu
+Çoğu belirtisiz. Yoğunda zayıflama, süt ve et kaybı, karaciğerin kesimde imhası.
+#Tanı
+Dışkıda küçük, koyu, kapaklı yumurta; sedimantasyon.
+#Yaklaşım
+Etkili ilaç ve dozlar Fasciola’dan farklıdır; yüksek doz benzimidazol gerekir. Ruhsatlı ürünün prospektüsünde bu parazitin yazdığını doğrulayın. Serin saatte karıncalar ot ucundadır; otlatmayı geciktirin.
+=parazgenel
+@Rumen kelebeği (Paramphistomum)|Paramphistomosis
+>Rumende pembe, tanecik gibi erişkinler çoğunlukla zararsızdır; genç hayvanda ince bağırsaktaki yavrular öldürebilir.
+#Mera
+Su basan çayır, sulak alan; ara konak tatlı su salyangozu.
+#Bulgu
+Yaz sonu-sonbaharda genç sığırda kokulu, sulu ishal, çene altı ödem, halsizlik.
+#Tanı
+Akut hastalıkta dışkıda yumurta görülmeyebilir; sulu dışkıda genç parazitler ve nekropside on iki parmak bağırsağı. Yumurtası saydam, Fasciola’nınki sarıdır.
+#Yaklaşım
+Her kelebek ilacı etkili değildir; oksiklozanid ve klosantel gibi seçeneklerin ruhsatına ve süt uyarısına bakın. Sulak bölgeyi çitle kapatın, temiz suluk kullanın.
+=rumenpar
+@Şeritler (Moniezia)|Tapeworms
+>Dışkıda pirinç tanesi ya da erişte gibi halkalar sahibini korkutur, ama zararı çoğunlukla azdır.
+#Döngü
+Merada yaşayan küçük akarla alınır. İlk otlatma mevsimindeki buzağıda görülür; birkaç ayda bağışıklık gelişir.
+#Bulgu
+Ağır bulaşmada karın büyümesi, hafif ishal, yavaş büyüme.
+#Tanı
+Gözle halka, dışkıda köşeli yumurta.
+#Yaklaşım
+-Benzimidazol grubunun uygun dozu ya da prazikuantel; ruhsat ve arınmaya bakın
+-Gelişme geriliğini şeride bağlamadan önce mide-bağırsak kurdu, koksidiyoz ve beslenmeyi araştırın
+=rumenpar
+@Kist hidatik|Cystic echinococcosis
+>Köpeğin bağırsağındaki birkaç milimetrelik şerit, sığırın ve insanın karaciğerinde su dolu kistler yapar.
+#Döngü
+Köpek çiğ sakatattaki kisti yer, yumurtayı dışkıyla saçar; sığır ve insan yumurtayı alır. <b>İnsan sığırdan değil köpekten bulaşır.</b>
+#Sığırda
+Çoğunlukla belirtisiz; karaciğer ve akciğerde sert duvarlı, sıvılı kistler. Kesimde saptanır, organ imha edilir.
+#Denetim
+-Sakatat köpeğe verilmez; yakılır ya da usulüne uygun gömülür
+-Köpeklere düzenli prazikuantel ve dışkının toplanması
+-Başıboş köpeklerin mezbaha ve ölü hayvana ulaşmaması
+-El yıkama, yem deposuna köpek sokmama
+#Kayıt
+Aynı işletmeden gelen kistli karkaslar geri bildirilmelidir.
+=sestod,parazgenel
+@Sistiserkoz (Cysticercus bovis)|Bovine cysticercosis
+>İnsan bağırsağındaki Taenia saginata’nın sığır kasındaki yavrusudur. Kaynak insandır.
+#Nasıl bulaşır?
+Tuvaletsiz işçi, açıkta dışkı, arıtılmamış su ve foseptikle sulanan yem bitkisi.
+#Sığırda
+Belirti vermez. Kesimde çiğneme kası, kalp ve dilde 5-9 mm saydam kese aranır.
+#Kesimhane kararı
+Yaygınsa karkas imha; birkaç kist varsa dondurma kuralları uygulanır. Yürürlükteki yönetmelik geçerlidir.
+#Korunma
+-Sahada tuvalet ve el yıkama
+-Çalışanların yıllık dışkı muayenesi
+-Atık suyun yem bitkisine verilmemesi
+-Etin iyi pişirilmesi
+=etmuayene
+@Göz kurdu (Thelazia)|Thelaziasis
+>Gözde kıpırdayan 1-2 cm beyaz iplik. Yüz sinekleri taşır.
+#Bulgu
+Yaz ve sonbaharda yaşarma, ışıktan kaçma, kızarıklık, bazen korneada yara. Çoğu hayvanda sessizdir.
+#Ayırma
+[[goz|Pembe göz]]: ortada yara, hızlı yayılır. İkisi birlikte bulunabilir; kurt pembe gözü kolaylaştırır.
+#Yapılacak
+-Yerel anestezik damla sonrası bol serumla yıkama, pensle alma
+-Levamizol ve makrosiklik laktonlar etkilidir; ürünün endikasyonuna ve süt uyarısına bakın
+#Korunma
+Yüz sineğine karşı küpe ya da dökme ilaç, gübre yönetimi, gölge.
+=parazgenel
+@Sinek mücadelesi|Fly control
+>Erişkin sinek sorunun onda biridir; gerisi gübrede, ıslak yemde ve altlıktadır. İlaç en son basamaktır.
+#Basamaklar
+|Basamak|İş
+|1. Üreme yeri|Haftada en az iki kez gübre ve ıslak altlık; buzağı bölmesi
+|2. Larva|Büyüme düzenleyici, yırtıcı arı
+|3. Erişkin|Yapışkan şerit, tuzak, yem-zehir; süt odasından uzak
+|4. Hayvan|Dökme ilaç, küpe, kaşınma torbası
+#Türler
+|Sinek|Yer|Zarar
+|Ahır karasineği|Her yer|Kirletme
+|Sokucu sinek|Bacak|Ayak vurma, süt kaybı
+|Boynuz sineği|Sırt|Kan kaybı
+|Yüz sineği|Göz|Pembe göz
+#Kural
+Aynı etken madde grubunu iki mevsim üst üste kullanmayın. Sütçüde arınması uygun ürün seçin. Sıcaklık 10 °C’yi geçince başlayın; temmuzda başlamak geçtir.
+=parazet
+@Yara kurtlanması (miyaz)|Myiasis
+>Yazın her açık yara saatler içinde yumurtlanır. Kötü koku ve kıpırdanma: kurtlanma.
+#Kimde?
+Göbek, boynuz ve kastrasyon yarası, doğum sonrası vulva, küpe deliği, ishalli buzağının arkası.
+#Yapılacak
+-Tüyü kes, yarayı yıka, kurtları <b>tek tek ve tümüyle</b> çıkar
+-Ölü dokuyu al, kovucu sprey ya da merhem
+-Derin ve yaygınsa sistemik makrosiklik lakton; arınmaya bakın
+-Ağrı kesici, gerekirse antibiyotik
+-Her gün kontrol
+#Önleme
+Elektif işlemleri serin aylara planlama, her yaraya kovucu, göbek bakımı.
+#Dikkat
+Alışılmadık derin, canlı doku yiyen kurtları alkole koyup laboratuvara gönderin.
+=parazet
+@Parazit yaşam döngüleri|Parasite life cycles
+>İlacı ne zaman vereceğinizi döngü söyler. Tek rakam ezberlenecekse: dışkıda yumurta görülmeden önceki süre.
+#Karşılaştırma
+|Parazit|Nereden alınır?|Alındıktan sonra
+|Ostertagia|Meradaki larva|Yaklaşık 3 hafta; kışın mide duvarında uyur
+|Akciğer kurdu|Meradaki larva|3-4 hafta
+|Fasciola|Salyangoz sonrası ot|10-12 hafta
+|Koksidi|Kirli yem, altlık|2-3 hafta
+|Kriptosporidyum|Kirli altlık|2-7 gün
+|Babesia|Kene|1-3 hafta kuluçka
+|Hipoderma|Yaz sineği|Aylar; sırtta ilkbahar
+#Kullanımı
+-Yeni gelen hayvana tedavi zamanını seçme
+-Mera değiştirmeyi bulaş gücü artmadan yapma
+-Negatif dışkıyı “çok erken bakıldı” diye yorumlama
+=parazgenel
+@Parazit ilacı direnci|Anthelmintic resistance
+>Aynı ilacı her yıl bütün sürüye vermek, dirençli kurtları seçip çoğaltmaktır.
+#Nasıl anlaşılır?
+Yumurta azalma testi: 10-15 hayvanda tedavi günü ve sonra (levamizol 7, benzimidazol 10-14, makrosiklik lakton 14-17. gün) sayım. Azalma %95’in altındaysa kuşku.
+#Önce dışlayın
+Düşük doz, yanlış tartı, bozuk tabanca, yağmurda dökme ilaç, hemen yeniden bulaşma.
+#Direnci yavaşlatma
+-En ağır hayvana göre doz
+-Herkesi değil ihtiyacı olanı tedavi; erişkinin çoğu tedavi istemez
+-Yeni gelene karantinada tedavi ve kontrol
+-Mera yönetimi, grup değiştirme
+Sığırda en sık Cooperia’da bildirilir.
+=rumenpar
+@Mera yönetimiyle parazit kontrolü|Grazing management for parasite control
+>Larva otun alt 5 santiminde bekler. Derin otlatan, kurt toplar.
+#İlkeler
+-İlk kez otlayan buzağıya en temiz mera: önceki yıl genç sığır otlamamış ya da biçilmiş alan
+-Ot boyu 8-10 cm’ye inince çıkar
+-Erişkin inekle ya da atla dönüşümlü otlatma
+-Temmuz ortasında biçilmiş alana geçiş
+-Sulak köşeyi kapatma, suluk çevresini kuru tutma
+#Ne kadar beklemeli?
+Ilıman havada larva aylar yaşar; birkaç haftalık dinlendirme yetmez. Sıcak ve kuru havada azalır.
+#Ne zaman örnek?
+Otlatmanın 6-8. haftası ve sonbaharda grup dışkı sayımı.
+#Ahırda beslenen sürüde
+Mera kurtları önemini yitirir; koksidi, bit ve uyuz öne çıkar.
+=rumenpar
+@İlacın vücuttaki yolu (emilim, dağılım, atılım)|Pharmacokinetics
+>Doğru ilaç yanlış yere giderse işe yaramaz. Dört soru: girdi mi, ulaştı mı, ne kadar kaldı, nereden çıktı?
+#Dört durak
+|Durak|Sahadaki anlamı
+|Emilim|Kas içi, deri altından hızlı; soğuk, şoklu hayvanda yavaş
+|Dağılım|Makrolid ve florfenikol akciğerde yoğun; beta-laktam hücreye zayıf girer
+|Değişim|Karaciğer; buzağıda ilk haftalarda zayıf
+|Atılım|Böbrek, safra, süt
+#Ağızdan
+Gelişmiş rumende birçok ilaç parçalanır ya da emilmez; buzağıda durum farklıdır.
+#Yarı ömür ve arınma
+Plazmadan kaybolan ilaç böbrekte ve iğne yerinde haftalarca kalabilir. Bu yüzden arınma yarı ömürden hesaplanmaz; [[arinma|prospektüsten okunur]].
+=farma
+@MIC ve doz ilişkisi|MIC and dosing
+>MIC laboratuvarın söylediği duvar yüksekliğidir; doz ise merdivenin boyu. Biri olmadan öbürü anlamsızdır.
+#İki tür öldürme
+|Tür|İlaçlar|Ne yapmalı?
+|Süreye bağlı|Penisilin, sefalosporin|Aralığı kaçırmama
+|Yoğunluğa bağlı|Aminoglikozid, florokinolon|Dozu kısmama
+|Toplam maruziyete bağlı|Tetrasiklin, makrolid|Toplam dozu tamamlama
+#Yanlışlar
+-“Daha düşük MIC’li ilaç daha iyidir”: farklı ilaçların MIC’i karşılaştırılmaz
+-Yarım doz: iyileştirmez, direnç seçer
+-Erken kesme ya da gereksiz uzatma
+#Okuma
+Eşik değer (S, I, R) belirli doz, yol ve hastalık içindir. [[antibiyogram|Antibiyogram okuma]].
+=farma
+@Doz ve hacim hesabı|Dose and volume calculation
+>Hatanın çoğu hesapta değil, <b>ağırlık tahmininde ve yanlış şişede</b> yapılır.
+#Formül
+Hacim (ml) = ağırlık (kg) × doz (mg/kg) ÷ yoğunluk (mg/ml)
+#Örnek
+600 kg inek, 0,5 mg/kg, şişe 20 mg/ml: 600 × 0,5 ÷ 20 = 15 ml. Aynı ilacın 5 mg/ml’lik şişesinde 60 ml olurdu.
+#Çeviriler
+-%10 çözelti = 100 mg/ml; %2 = 20 mg/ml
+-1 g = 1000 mg; 1 mg = 1000 µg
+#Ağırlık
+Tartı, yoksa göğüs çevresi şeridi. Gözle tahmin %20 ve üzeri yanılır.
+#Son kontrol
+-Yola göre bölge başına en çok hacim
+-Etken madde tuz mu baz mı yazıyor?
+-Hesabı ikinci kişiye okutun, arınma bitişini yazın
+=farma
+@Yan etkiler ve bildirimi|Adverse effects and pharmacovigilance
+>Beklenmeyen her tepki bildirilir; ilaçtan olduğundan emin olmanız gerekmez.
+#Sık görülenler
+|İlaç|Yan etki
+|Uzun etkili oksitetrasiklin|Hızlı damar içinde yere düşme, iğne yerinde şişlik
+|NSAİİ|Ülser, böbrek hasarı
+|Aminoglikozid|Böbrek, kalıntı
+|Kalsiyum|Kalp ritim bozukluğu
+|Tilmikosin|<b>İnsanda öldürücü olabilir</b>, damar içi verilmez
+|Aşı|Alerji, geçici süt düşmesi
+#Bildirimde
+Hayvan, ürün ve parti numarası, doz, yol, saat, belirti, sonuç, birlikte verilenler.
+#Etkisizlik de bildirilir
+Beklenen sonucu vermeyen ürün, kısa kalan arınma ve insanda görülen etki de farmakovijilans kapsamındadır. Şişeyi atmayın.
+=vijilans
+@Sefkinom|Cefquinome
+>Dördüncü kuşak sefalosporin. İnsan hekimliği için kritik önemdedir: <b>antibiyogram ve başka seçeneğin olmaması</b> gerekçe olmalıdır.
+#Doz ve arınma (Vetilaç)
+|Başlık|Bilgi
+|Okunan ürün|Cobactan %2,5 (25 mg/ml)
+|Doz|1 mg/kg/gün
+|Pratik|50 kg için 2 ml
+|Et|5 gün
+|Süt|1 gün (2 sağım)
+Cephanom %5 gibi yoğun ürünlerde mililitre yarıya iner; şişeye bakın.
+#Nerede?
+Solunum, akut koliform mastitiste sistemik destek, parmak arası nekrobasilloz; buzağıda septisemi.
+#Dikkat
+Penisilin ve sefalosporin alerjisi. Meme içi ürünlerin dozu ve arınması ayrıdır: [[meme-ici|meme içi ilaçlar]].
+=vcobactan,vcephanom
+@Tildipirosin|Tildipirosin
+>Akciğerde uzun kalan makrolid; tek iğne. Sütü satılan inekte kullanılmaz.
+#Doz ve arınma (Vetilaç)
+|Başlık|Bilgi
+|Okunan ürün|Zuprevo
+|Doz|4 mg/kg, tek doz
+|Pratik|45 kg için 1 ml
+|Yol|Deri altı
+|Et|47 gün
+|Süt|Sütü tüketime giden hayvanda kullanılmaz
+#Neye etkili?
+Mannheimia haemolytica, Pasteurella multocida, Histophilus somni.
+#Dikkat
+-İğne yerinde 21 güne kadar şişlik olabilir
+-Başka makrolid ya da linkozamidle birlikte verilmez
+-Kendinize batırırsanız hemen hekime başvurun
+#Kardeşleri
+[[tulatromisin|Tulatromisin]], [[makrolid|gamitromisin ve tilmikosin]].
+=vzuprevo,vrzuprevo
+@Linkomisin ve spektinomisin|Lincomycin and spectinomycin
+>Mikoplazma ve Gram pozitifler için linkomisin, Gram negatifler için spektinomisin. Hazır birleşim olarak satılır.
+#Doz ve arınma (Vetilaç)
+|Başlık|Bilgi
+|Okunan ürün|Vespeklin (50 + 100 mg/ml)
+|Doz|10 kg için 1 ml
+|Yol|Derin kas içi; bir yere en çok 20 ml
+|Süre|12-24 saat arayla 2-4 gün
+|Et|30 gün
+|Süt|3 gün (6 sağım)
+|Onay|18.01.2013
+#Nerede?
+Solunum, ayak çürüğü, eklem iltihabı.
+#Dikkat
+-Makrolid ya da florfenikolle birlikte verilmez: aynı yere bağlanırlar
+-<b>Rumeni gelişmiş sığıra ağızdan linkomisin verilmez</b>; ağır bağırsak iltihabı ve süt kesilmesi yapar
+-Spektinomisin direnci yaygındır
+=vvespeklin
+@Danofloksasin|Danofloxacin
+>Sığır için geliştirilmiş florokinolon. [[kinolon|Enrofloksasin ve marbofloksasinle]] aynı kural: son seçenek, antibiyogramla.
+#Doz ve arınma (Vetilaç)
+|Başlık|Bilgi
+|Okunan ürün|Advocin 180 (180 mg/ml)
+|Doz|6 mg/kg; gerekirse 48 saat sonra ikinci
+|Pratik|30 kg için 1 ml
+|Yol|Deri altı ya da damar içi; bir yere en çok 15 ml
+|Et|8 gün
+|Süt|4 gün (8 sağım)
+%2,5’lik eski ürünün dozu, süresi ve arınması farklıdır.
+#Nerede?
+Solunum, buzağıda E. coli ishali, akut E. coli mastitisi.
+#Dikkat
+Büyüyen hayvanda kıkırdağa zarar verebilir; eklem hastasında kaçının.
+=vadvocin
+@Kolistin|Colistin
+>İnsanda çok dirençli enfeksiyonların son ilaçlarındandır. Sığırda rutin yeri kalmamıştır.
+#Neden kısıtlı?
+Plazmidle taşınan mcr direnci hayvandan insana geçebilir. Uluslararası listelerde en yüksek öncelikli gruptadır.
+#Özellik
+Yalnız Gram negatiflere; ağızdan verilince kana geçmez, damar içi verilirse böbreğe zarar verir.
+#Buzağı ishalinde
+İshallerin çoğu virüs ve protozoondur, kolistin etkisizdir. Önce [[ishal|sıvı]], dışkı testi ve ağız sütü; sistemik hastalık varsa antibiyograma göre başka ilaç.
+#Doz
+Bu sayfaya doz yazılmadı, çünkü sığır için bir kolistin prospektüsü okunmadı. Güncel ruhsat durumunu ve prospektüsü doğrulayın.
+=vijilans
+@Karprofen ve tolfenamik asit|Carprofen and tolfenamic acid
+>İki uzun etkili ağrı kesici. Süt arınmaları ve kullanım yerleri farklıdır.
+#Doz ve arınma (Vetilaç)
+|Başlık|Rimadyl XL (karprofen)|Tolfine (tolfenamik asit)
+|Doz|1,4 mg/kg, tek|Mastitis 4 mg/kg tek; solunum 2 mg/kg, 48 saat arayla 2
+|Pratik|35 kg için 1 ml|10 kg için 1 ml; solunumda 20 kg için 1 ml
+|Yol|Deri altı, damar içi|Damar içi
+|Et|21 gün|12 gün
+|Süt|0 gün|1 gün (2 sağım)
+#Çelişki
+Vetilaç’taki Rimadyl XL metninde süt 0 gün yazar, ama <b>gebe ve sağmalda kullanılmaması</b> da yazar. Kutudaki güncel prospektüse bakmadan sağmala vermeyin.
+#Dikkat
+Başka NSAİİ ya da kortizonla birlikte verilmez; kurumuş hayvanda böbrek riski.
+=vrimadyl,vtolfine
+@FSH ve eCG|FSH and eCG
+>FSH kısa etkilidir, bölünerek verilir; eCG (PMSG) uzun etkilidir, tek iğnedir. Embriyo kalitesi için bugün tercih FSH’dir.
+#Karşılaştırma
+|Konu|FSH|eCG
+|Uygulama|3-5 gün, günde iki, azalan|Tek iğne
+|Kalıcı folikül|Az|Çok: ovule olmayan folikül, yüksek östrojen
+|Yinelemede yanıt|Korunur|Antikorla düşebilir
+#eCG (Folligon, Vet Rehberi)
+|Amaç|Doz
+|Süperovulasyon|1500-3000 IU, döngünün 8-13. günü
+|Anöstrus, progesteron sonrası|500-1000 IU
+|Arınma|Et ve süt 0 gün
+|Onay|15.01.2013
+#FSH dozu
+Birimler ürüne göre değişir (mg, IU, AÜ) ve birbirine çevrilmez. Kendi ürününüzün prospektüsü ve donörün önceki yanıtı esas alınır; düvede ve az folikülde doz düşürülür.
+#Saklama
+Çözülen FSH soğukta, ürünün verdiği sürede. Parti numarasını yıkama kaydına yazın.
+=vfolligon,et
+@Acil ilaçlar ve adrenalin|Emergency drugs
+>Anafilakside ilk ilaç kortizon değil <b>adrenalindir</b>. Çantada değil, elinizin altında olmalı.
+#Acil çanta
+|Durum|İlaç
+|Anafilaksi|Adrenalin; sonra kortizon, antihistaminik
+|Kalsiyumda ritim bozukluğu|Vermeyi durdur; magnezyum, atropin hekim kararı
+|Organofosfor|Atropin
+|Nitrat|Metilen mavisi
+|Ksilazin fazlası|Karşıt ilaç (ülke ruhsatına bakın)
+|Kasılma|Diazepam ya da ksilazin
+|Hipoglisemik buzağı|Dekstroz
+#Adrenalin
+-Ampul çoğunlukla 1 mg/ml (1:1000). Yaygın kaynak dozu 0,01 mg/kg kas içi: 500 kg’da yaklaşık 5 ml
+-Damar içi ancak 10 kat seyreltilip çok yavaş
+-Gerekirse 10-15 dakikada yineleme
+Elinizdeki ürünün prospektüsünü doğrulayın.
+#Düzen
+Ayda bir son kullanma tarihi; doz tablosu kapağın içinde.
+=anafilaksi
+@Monensin|Monensin
+>Rumen bakterilerini değiştirip propiyonatı artıran iyonofor: ketozisi azaltır, koksidiye etkilidir.
+#Ruhsat durumu
+-AB’de yem katkısı olarak büyütme amaçlı kullanım yasaktır
+-Ketozis bolusu Kexxtone’un AB ruhsatı, geviş getirmeyle çıkan bolusun köpekleri zehirlemesi nedeniyle 15 Mayıs 2024 kararıyla <b>askıya alındı</b>
+-Türkiye’deki güncel durumu Bakanlık ürün listesinden doğrulayın
+#Tehlike
+|Tür|Duyarlılık
+|At|Çok yüksek; az miktar öldürür
+|Köpek|Yüksek
+|Sığır|Yanlış karışımda zehirlenir
+Yem hazırlama ve artık yemi atlardan uzak tutun. [[iyonofor-monensin-zehirlenmesi|Zehirlenme]].
+#Yerine
+Kuru dönem kondisyonu, [[gecis|geçiş dönemi]], propilen glikol.
+=ekexx,iyono
+@İlaç etkileşimleri ve geçimsizlikler|Drug interactions and incompatibilities
+>İki soru: aynı enjektörde bozulur mu, aynı hayvanda birbirini bozar mı?
+#Aynı enjektörde karıştırmayın
+-Kalsiyum ile bikarbonat, fosfat, tetrasiklin, bazı sefalosporinler
+-Oksitetrasiklin ile çoğu ilaç
+-Aminoglikozid ile penisilin
+-Aşı ile herhangi bir şey
+#Aynı hayvanda
+|Birlikte|Sonuç
+|NSAİİ + kortizon ya da ikinci NSAİİ|Ülser, böbrek hasarı
+|Aminoglikozid + furosemid, NSAİİ|Böbrek ve kulak hasarı
+|Makrolid + linkomisin, florfenikol|Birbirini engeller
+|Penisilin + tetrasiklin|Penisilin zayıflayabilir
+|Halotan, ketamin + ksilazin|Derin baskılanma
+#Kural
+Bulanan, renk değiştiren karışım atılır. Birden çok ilaçta <b>en uzun arınma</b> uygulanır.
+=farma
+@Gebelikte ilaç kullanımı|Drug use in pregnancy
+>Tarama sırası: yavru attırır mı, kusur yapar mı, doğumu geciktirir mi, buzağının sütüne geçer mi?
+#Dikkat gereken gruplar
+|İlaç|Neden
+|Prostaglandin|Sarı cismi bitirir, yavru attırır
+|Kortizon|Son üç ayda doğumu başlatır
+|Ksilazin|Son dönemde rahmi kasar
+|Oksitosin|Rahim kasılması
+|Bazı benzimidazoller (albendazol)|Gebeliğin ilk haftalarında kusur
+|Tetrasiklin|Yavrunun diş ve kemiği
+|Canlı IBR-BVD aşısı|Ürüne göre yavru kaybı
+|NSAİİ|Ürüne göre; doğumu uzatabilir
+#Kural
+-Her iğneden önce tohumlama ve transfer tarihine bakın
+-“Çalışılmamıştır” ile “güvenlidir” aynı değildir
+-Alıcı hayvanda embriyonun yaşı, tohumlama gününe göre hesaplanır
+=farma

@@ -1,0 +1,534 @@
+@Kızgınlık döngüsü|Estrous cycle
+>Ortalama 21 gün (18-24). Gün sayısını değil, o gün yumurtalıkta ne olduğunu bilmek karar verdirir.
+#Günler
+|Gün|Yumurtalık|Ne yapılabilir?
+|0|Büyük folikül|Tohumlama
+|1|Ovulasyon (kızgınlık başlangıcından 24-32 saat sonra)|
+|2-4|Genç sarı cisim|Prostaglandin etkisiz
+|5-7|Gelişen sarı cisim; 1. dalga baskın|GnRH’ye en iyi yanıt; 7. gün transfer ve yıkama
+|8-16|Olgun sarı cisim, 2. dalga|Prostaglandin etkili; FSH başlangıcı
+|17-20|Gerileme|Kızgınlığa hazırlık
+#Dalga sayısı
+İki dalgalı döngü yaklaşık 20, üç dalgalı 22-23 gün sürer.
+#Kısa döngü
+Doğum sonrası ilk döngü 8-12 gün olabilir. 24 günden uzunsa kaçırılmış kızgınlık ya da embriyo kaybı düşünün.
+=ivm2,visgar
+@Folikül dalgaları|Follicular waves
+>Bir dalgada birkaç yüz aday toplanır, biri seçilir, diğerleri ölür. Süperovulasyon ölecek olanları kurtarma işidir.
+#Basamaklar
+|Basamak|Çap|Hormon
+|Toplanma|3-5 mm|FSH tepe
+|Seçilme|8,5 mm|FSH düşer, LH alıcısı
+|Baskınlık|10 mm üzeri|Östrojen, inhibin
+|Gerileme ya da ovulasyon|15-20 mm|Progesterona bağlı
+#Anlamı
+-FSH ancak seçilmeden <b>önce</b> verilirse çok folikül büyür
+-Progesteron yüksekken baskın folikül ovule olmaz, geriler
+-Fazla beklemiş (persiste) folikülün yumurtası yaşlıdır: döllenir ama embriyo ölür
+#Ultrasonda
+Günlük ölçümde baskın folikül günde 1-2 mm büyür. Yöntemler: [[folikul-dalgasini-baslatma-yontemleri|dalgayı başlatma]].
+=visgar
+@Korpus luteum|Corpus luteum
+>Gebeliğin sigortası. Alıcı seçiminde en çok bakılan, en çok yanlış yorumlanan yapıdır.
+#Gelişim
+|Gün|Görünüm
+|1-4|Yumuşak, kanlı, sınırı belirsiz
+|5-7|15-20 mm; taç belirgin
+|8-16|20-30 mm, gri, homojen
+|17 sonrası|Küçülür, parlaklaşır
+#Boşluklu sarı cisim
+Ortasında sıvı olması yaygın ve normaldir. Duvar dokusu yeterliyse alıcı elenmez.
+#Kist ile farkı
+Luteal kistte duvar 3 mm üzeri, boşluk büyük (25 mm üzeri), ovulasyon tacı yoktur.
+#Alıcıda
+-Taraf kaydı şart: embriyo o boynuza
+-Çap ile gebelik arasındaki ilişki zayıftır; kan akımı (Doppler) canlılığı daha iyi gösterir
+-7. günde sarı cisim yoksa transfer yapılmaz
+=et,usg
+@Düvede ergenlik ve ilk tohumlama yaşı|Puberty and first breeding
+>Takvim değil terazi ve metre: erişkin ağırlığın %55-60’ı ve yeterli yükseklik.
+#Basamaklar
+|Basamak|Erişkin ağırlığa oranı|Siyah Alaca yaklaşık
+|Ergenlik|%40-45|280-300 kg, 9-11 ay
+|Tohumlama|%55-60|370-400 kg, 13-14 ay
+|Doğum sonrası|%82-85|560-580 kg, 22-24 ay
+#Büyüme
+Günlük 750-900 g. Ergenlikten önce çok yağlandırma memeye yağ biriktirir.
+#Neden 3. kızgınlık?
+İlk kızgınlıkta gebelik düşüktür; birkaç döngüden sonra artar.
+#Donör düve
+Ergenlikten sonra en az iki düzenli döngü. Çok genç donörde embriyo kalitesi ve sayısı değişkendir.
+#İzleme
+Her ay boy-ağırlık örneği; geride kalanları nedenine göre ayırın. [[duve|Düve büyütme]].
+=duve
+@Doğum sonrası yumurtalık faaliyetinin başlaması|Resumption of ovarian cyclicity
+>Sağlıklı inek 3-4. haftada ovule olur. 60. günde hâlâ başlamayan inek sürünün %20 dolayındadır.
+#Takvim
+|Gün|Olay
+|5-10|İlk folikül dalgası
+|15-30|İlk ovulasyon; çoğu sessiz
+|Sonra|Kısa döngü, ardından normal
+#Geciktirenler
+Kondisyon kaybı 0,5 puandan fazla, ketozis, metritis, topallık, sıcak, emzirme.
+#Ölçme
+-50-60. günde 7-10 gün arayla iki ultrason ya da progesteron
+-İkisinde de sarı cisim yoksa [[anostrus|anöstrus]]
+#Sürüde
+%25’in üzerindeyse geçiş dönemini düzeltin; tek tek hormon iğnesi belirtiyi örter.
+#Ne yapılır?
+Progesteronlu ya da Double-Ovsynch tipi program ilk tohumlamada döngüyü başlatır: [[ovsynch-ve-double-ovsynch|Ovsynch]].
+=rahimbag
+@Erken embriyo ölümü|Early embryonic loss
+>Döllenen yumurtaların önemli bölümü 30. günü göremez. Kaybın çoğu, inek kızgınlığa dönmeden önce, sessizce olur.
+#Zaman
+|Dönem|Yaklaşık kayıp|Görünüm
+|0-7. gün|Yüksek verimlide %30 ve üzeri|Normal zamanda kızgınlık
+|8-27. gün|%25-30|Gecikmiş ya da normal döngü
+|28-60. gün|%10-12|Gebe denmiş, sonra boş
+|60. günden sonra|%2-4|[[yavru-atma|Yavru atma]]
+#Nedenler
+Yumurta kalitesi, sıcak (ilk 3 gün), rahim iltihabı, düşük progesteron, kromozom bozukluğu, BVD ve neospora, IVF embriyosu.
+#Ne yapılır?
+-28-32. günde gebe bulunanı 60. günde yeniden muayene
+-Kaybı boğaya, aya, muayene edene, hastalık geçmişine göre ayırın
+-Yazın embriyo transferi, ilk günlerin sıcak hasarını atlatır
+=ivm2,embriyo
+@İkiz gebelik|Twin pregnancy
+>İki buzağı, iki sorun: güç doğum, sonun atılamaması, freemartin, kısalan gebelik.
+#Neden?
+Çoğu çift ovulasyon: yüksek verimde progesteron düşük kalır, iki folikül seçilir. Tek yumurta ikizi seyrektir.
+#Saptama
+-Transfer ya da tohumlamadan sonra iki sarı cisim: yaklaşık yarısı ikizdir
+-28-35. günde iki boynuzu da baştan sona tarayın; iki kalp atışı
+#Ne beklenir?
+|Konu|İkizde
+|Gebelik kaybı|Yaklaşık 3 kat; aynı boynuzda daha çok
+|Süre|5-8 gün kısa
+|Sonun atılamaması|Çok sık
+|Dişi-erkek ikiz|Dişinin %90’ından çoğu kısır
+#Yönetim
+İşaretle, erken kuruya çıkar, yakın gruba 10 gün erken al, doğumu izle. Tek boynuzda ikizde sonlandırma kararı ilk 40 günde ve hekimle değerlendirilir.
+#Embriyo transferinde
+İkiz amaçlı çift embriyo sütçüde önerilmez.
+=embriyo
+@Freemartin|Freemartinism
+>Erkek ikiziyle doğan dişi buzağının %90’ından fazlası kısırdır. Test etmeden düve olarak büyütmeyin.
+#Nasıl olur?
+Yaklaşık 30-40. günde zarların damarları birleşir; erkeğin hormonu ve hücreleri dişinin üreme kanalının gelişmesini bozar.
+#Tanı
+|Yöntem|Ne zaman?|Bulgu
+|Vajina sondası|1 haftadan 1 aya|Normal 12-15 cm; freemartin 5-8 cm
+|PCR|Her yaş|Kanda Y kromozomu
+|Makattan, ultrason|10-12 ay|Rahim ve yumurtalık gelişmemiş
+#Tek doğan freemartin
+Erkek eş erken ölmüş olabilir: kızgınlık göstermeyen tek doğan düvede de düşünün.
+#Karar
+Kısır olanı besiye ayırın; kayda “erkekle ikiz” yazın. Erkek eşin döl verimi de düşük olabilir; damızlıkta kullanmadan önce muayene edin.
+=embriyo
+@Aktivite ölçerler ve otomatik izleme|Activity monitors
+>Cihaz kızgınlığı görür, ama neden 30 ineğin alarm vermediğini siz bulursunuz.
+#Ölçülenler
+Adım, boyun hareketi, geviş, yatma, sıcaklık.
+#Başarı
+Kızgın ineklerin çoğunu (yaklaşık %80-90) yakalar; anöstrus, topallık ve çok zayıf kızgınlıkta kaçırır.
+#Ne zaman tohumlanır?
+Alarmın <b>başlangıcından</b> yaklaşık 8-16 saat sonra; cinsiyeti belirlenmiş spermada aralığın geç yarısı. Ovulasyon aktivite başlangıcından ortalama 28-30 saat sonradır.
+#Kurulum
+-Eşik değeri ilk ay kendi verinizle ayarlayın
+-İlk tohumlamada alarm vermeyen ineğe 70-75. günde sabit zamanlı program
+-Yanlış alarm oranı: progesteron ya da sarı cisimle örnek kontrol
+#Alıcı ve donörde
+Alarm saati 0. günü kesinleştirir: eşzamanlılık hatasının en sık nedeni yanlış kaydedilen kızgınlıktır.
+=tohum
+@Azot tankı bakımı ve payet saklama|Liquid nitrogen tank management
+>Spermayı tank değil, tankın ağzındaki saniyeler bozar.
+#Kurallar
+-Düzeyi haftada bir ahşap ya da plastik çubukla ölç ve yaz; 10-15 cm’nin altına inmesin
+-Kanisteri boğazın <b>en az 5-7 cm altında</b> tut; 8 saniyeyi geçerse geri daldır
+-Payeti cımbızla al
+-Yer haritası: aramadan bul
+#Sıcaklık gerçeği
+Boğazın üst bölümünde -75 °C’den sıcak olabilir; payet -80 °C’nin üstüne çıkınca hasar başlar ve yeniden daldırma <b>geri getirmez</b>.
+#Arıza işareti
+Ağızda buz ve terleme, azotun hızla azalması: vakum gitmiştir; payetleri hemen yedek tanka.
+#Taşıma ve güvenlik
+Dik, bağlı, havalı araç; eldiven ve yüz siperi. Kapalı odada azot bayıltır.
+#Sayım
+Yılda iki kez; eski boğaları ve etiketsizleri ayır.
+=tohum
+@Ovsynch ve Double-Ovsynch|Ovsynch and Double-Ovsynch
+>Ovsynch kızgınlığı değil ovulasyonu denetler. Kaçan bir iğne, programı sıfırlar.
+#Ovsynch-56
+|Gün|İş
+|0|GnRH
+|7|Prostaglandin
+|8|İkinci prostaglandin (önerilir)
+|9, 56 saat sonra|GnRH
+|10, 16 saat sonra|Tohumlama
+#Double-Ovsynch
+Ön Ovsynch (GnRH, 7 gün sonra PG, 3 gün sonra GnRH), 7 gün sonra asıl Ovsynch. İlk tohumlama için; anöstrusu da başlatır.
+#Neden ikinci prostaglandin?
+Genç sarı cisim tek dozda tam gerilemeyebilir.
+#Uyum
+Her basamak %95 yapılsa dört iğnede toplam uyum %81’e iner. Liste, renkli işaret, iki kişilik kontrol.
+#Sonuç düşükse
+Uyum, GnRH’ye ovulasyon oranı, PG günü progesteron, sperma saati sırasıyla denetlenir. Şema için [[senkron|senkronizasyon protokolleri]]; ilaç ve doz prospektüsten.
+=dcrc,dcrcpsu
+@Progesteronlu protokoller (PRID, CIDR)|Progesterone-based protocols
+>Takılı araç dışarıdan sarı cisim demektir: döngüsü olmayan ineği başlatır, erken kızgınlığı engeller.
+#Kimde?
+Anöstrus, kistli, düve programı, alıcı eşleme, birden çok hayvanı aynı güne toplama.
+#Yaygın şema
+|Gün|İş
+|0|Araç + GnRH
+|7|Aracı çıkar + prostaglandin
+|9|GnRH
+|10|Tohumlama ya da alıcıda 0. gün olarak kayıt
+#Uygulama
+-Vulvayı temizle, uygulayıcıyı dezenfekte et, eldiven
+-Hafif bulanık akıntı olağan; kötü kokuda çıkar
+-Düşme oranı %3-5’i geçerse yerleştirmeyi denetle
+-Kullanılmış aracı yeniden kullanma: hastalık taşır ve ilaç düzeyi belirsizdir
+#Güvenlik
+Gebe kadınlar çıplak elle dokunmasın.
+#Arınma
+Araç takılıyken ve sonrasında süt-et süreleri için [[hormon-ilac|hormon ilaçları]] ve prospektüs.
+=dcrc
+@Düve protokolleri|Synchronization of heifers
+>Düve, ineğin küçüğü değildir: dalgası hızlı, GnRH yanıtı düşük, kızgınlığı belirgindir.
+#Seçenekler
+|Yöntem|Ne zaman?
+|Prostaglandin + kızgınlık takibi|Takip iyiyse en ucuz ve en iyi
+|5 günlük progesteronlu program|Sabit zaman istenirse
+|Ovsynch|Düvede zayıf sonuç verir; <b>önerilmez</b>
+#5 günlük program
+|Gün|İş
+|0|Araç (GnRH isteğe bağlı)
+|5|Çıkar + prostaglandin
+|6|İkinci prostaglandin
+|8|GnRH + tohumlama (çıkarmadan yaklaşık 72 saat sonra)
+#Başlamadan
+-Ağırlık ve boy uygun, üreme kanalı normal
+-Kızgınlık gösterenleri programdan önce tohumla
+#Cinsiyeti belirlenmiş sperma
+Kızgınlık görülmüş düvede, başlangıçtan 16-24 saat sonra en iyi sonuç.
+=dcrcpsu5,tohum
+@Yeniden senkronizasyon (Resynch)|Resynchronization
+>Boş ineğin bekleme süresi, programın en pahalı bölümüdür.
+#Seçenekler
+|Yöntem|GnRH ne zaman?|Yeni tohumlama
+|Klasik|Boş bulununca (32. gün)|42. gün
+|Erken başlangıç|25. gün, muayene 32’de|35. gün
+|Sarı cisme göre|32’de sarı cisim varsa PG ile kısa program; yoksa progesteronlu Ovsynch|35-42. gün
+#Önce kızgınlık
+18-24. günlerde kızgınlık görülenler hemen tohumlanır; program kalanlar içindir.
+#Dikkat
+-GnRH erken gebeliğe zarar vermez; <b>prostaglandin verir</b>: gebelik muayenesi kesinleşmeden PG yok
+-Şüpheli muayene bir hafta sonra yinelenir
+#Ölçü
+Tohumlamalar arası gün: hedef 30-35 altı. İkinci ve üçüncü tohumlamanın gebelik oranını ilkinden ayrı izleyin.
+=dcrc
+@Uterusun toparlanması|Uterine involution
+>10 kiloluk torba 40 günde 1 kiloya iner. Küçülmeyen rahim, gecikmiş gebelik demektir.
+#Takvim
+|Gün|Durum
+|1-3|Kasılma; elle ayrı ayrı sınır alınmaz
+|8-10|Akıntı (lohiya) kırmızı-kahve, kokusuz
+|14|Leğen ağzında, elle çevrelenir
+|25-30|Serviks 5-7 cm; akıntı biter
+|40-45|Tam toparlanma
+#Geciktirenler
+Güç doğum, sonun atılamaması, metritis, hipokalsemi, ikiz.
+#Anormal
+Sulu, kırmızı-kahve, çok kötü kokulu akıntı ve ateş: [[metritis|metritis]].
+#Uygulama
+-4-12. günlerde ateş, koku ve iştah bakışı
+-Sağlıklı inekte rutin yıkama ya da prostaglandin gerekmez
+-Donör adayında rahim simetrisi ve temizliği 45. günden sonra değerlendirilir
+=uterus
+@Sperma kusurları|Sperm abnormalities
+>100-200 sperm sayın; tek tek adlarından çok, toplam normal oranı ve kusurun kaynağı önemlidir.
+#Kaynağa göre
+|Kusur|Kaynak|Yorum
+|Armut, dar baş, çukurlu baş|Testis|Isı, hastalık, kalıtım; embriyoyu etkiler
+|Proksimal damlacık|Olgunlaşma|Genç boğa, testis sorunu
+|Distal damlacık|Olgunlaşma|Daha önemsiz
+|Kıvrık orta parça|Testis-epididim|Hareket yok
+|Kıvrık kuyruk|Epididim, soğuk|Önce lam ve ısıyı denetle
+|Kopuk baş|Uzun dinlenme|Birkaç alımdan sonra yinele
+#Telafi edilir mi?
+-Hareket kusuru: dozu artırmak yardım eder
+-Baş ve DNA kusuru: <b>doz artırmak yardım etmez</b>, döllenir ama embriyo ölür
+#Sınır
+En az %70 normal; baş kusuru %15-20’nin altında.
+#Yineleme
+Hastalıktan sonra 60-70 gün bekleyin.
+=bogamuayene,spermdondur
+@Süperovulasyon protokolleri ve FSH dozları|Superovulation protocols
+>Amaç en çok folikül değil, <b>en çok aktarılabilir embriyo</b>. Fazla FSH fazla folikül, az embriyo getirebilir.
+#Örnek akış
+|Gün|Sabah|Akşam
+|0|Progesteronlu araç; dalgayı başlat|
+|4*|FSH 1|FSH 2
+|5|FSH 3|FSH 4
+|6|FSH 5 + PG|FSH 6 + PG
+|7|FSH 7, aracı çıkar|FSH 8
+|8|Kızgınlık başlar; isteğe bağlı GnRH|Tohumlama
+|9|Tohumlama|
+|15|Yıkama|
+*Folikül boşaltmada 1-2, GnRH’de yaklaşık 2. gün başlanır.
+#Doz
+Günden güne azalan, günde iki kez, 12 saat arayla kas içi. Toplam miktar ürünün birimine, ırka, yaşa ve folikül sayısına göre değişir: <b>ürünün prospektüsü ve donörün önceki yanıtı</b> esas alınır. Düvede ve duyarlı donörde azaltılır.
+#Ayarlama
+|Önceki sonuç|Sonraki
+|Az folikül, az yapı|Dalga gününü denetle, sonra dozu artır
+|25 üzeri folikül, çok döllenmemiş|Dozu %20-25 azalt
+|Geç kızgınlık|PG zamanı, araç çıkarma
+#Uyum
+İğne saati 1-2 saat kaysa da yanıt değişir; imzalı çizelge kullanın.
+=et,visgar
+@Donörün tohumlanması|Insemination of the superovulated donor
+>Çok yumurta uzun bir zaman dilimine yayılarak ovule olur; tek tohumlama hepsine yetişmez.
+#Yaygın uygulama
+|Konu|Uygulama
+|Zaman|Kızgınlık başlangıcından 12 ve 24 saat sonra
+|Konvansiyonel sperma|Her seferinde 1-2 payet
+|Cinsiyeti belirlenmiş|Daha çok payet ve daha geç; 18 ve 30. saat gibi
+|Yer|Rahim gövdesi; büyük yumurtalıklarda boynuz dibine nazik bırakma
+#Dikkat
+-Yumurtalıklar büyük ve ağrılıdır: <b>yumurtalığı elle sıkmayın</b>
+-Hareketi ve gebelik oranı kanıtlanmış boğa
+-Aynı donörde farklı gün farklı boğa kullanılırsa ebeveyn testi gerekir
+#Döllenme düşükse
+Sperma, saat, kızgınlık kaydı, sıcak stresi; sonra GnRH ile ovulasyonu toplama.
+#Kayıt
+Boğa kodu, parti, payet sayısı, saat, yapan. EK-10 için sperma türünü aynı gün yazın.
+=et,visgar
+@Uterus yıkama tekniği|Uterine flushing technique
+>İyi yıkama, içeri giren her damlanın hesabını verir.
+#Hazırlık
+-7. gün; her yumurtalıkta sarı cisim sayısı
+-Alçak epidural, kuyruğu bağla, vulvayı yıka-kurula
+-Yıkama sıvısı 30-37 °C; süzgeç ve hortumda hava yok
+#Basamaklar
+|Basamak|Püf noktası
+|Kateteri geçir|Sert mille, serviksi zorlamadan
+|Yerleştir|Boynuzun dibinden birkaç santim ileri; derine itmek embriyo kaybettirir
+|Balonu şişir|Boynuzu doldurana kadar, genellikle 10-20 ml; fazla şişirme yırtar
+|Doldur-boşalt|20-60 ml, boynuz ucunu hafifçe tut; 5-10 kez
+|Öbür boynuz|Aynı işlem
+#Hedef
+Verilenin en az %90’ı geri alınmalı. Berrak değil kanlıysa balonu indir, yerini denetle.
+#Bitince
+Prostaglandin; gerekiyorsa antibiyotik kararı; verilen-alınan, boynuz başına yapı sayısı kaydı.
+#Zorluk
+Serviks geçilmiyorsa genişletici; 10 dakikada olmuyorsa bırakın: zedelenen serviks sonraki programı da bitirir.
+=et,visgar
+@Embriyo arama ve yıkama (IETS)|Searching and washing embryos
+>Gözden kaçan embriyo, en pahalı embriyodur. Aynı kabı iki kişi arasın.
+#Arama
+-Süzgeci (yaklaşık 50-75 µm) ılık sıvıyla birkaç kez çalkala
+-Çizgili kap, 10-15 büyütme, sistemli tarama
+-Bulunanı hemen tutma sıvısına al; 40-60 büyütmede değerlendir, çevirerek bak
+-Sarı cisim sayısının %60-70’inden az yapı varsa kabı ve hortumu yeniden ara
+#IETS yıkama ilkeleri
+|Kural|Değer
+|Yıkama sayısı|10 kez
+|Seyreltme|Her basamakta en az 100 kat
+|Her basamakta pipet|Yeni, steril
+|Grup|En çok 10 embriyo, aynı donör
+|Zona|Sağlam, üzerinde yapışık parça yok
+|BHV-1 gibi zona yapışanlar|Tripsin basamağı
+#Hız
+Tutma sıvısında oda ısısında birkaç saat; transfer aynı gün. Uzayacaksa serin saklama ya da dondurma.
+#Kayıt
+Evre ve kod, iki kişi ayrı değerlendirirse fark yazılır: aynı embriyoya ikinci bakışta bile not değişebilir.
+=et,visgar
+@Embriyo evreleri (1-9)|Embryo developmental stages
+>Evre yaşı, kod sağlığı gösterir. İkisi ayrı yazılır: “4-1” evre 4, kod 1 demektir.
+#IETS evreleri
+|Evre|Ad|Beklenen gün
+|1|Döllenmemiş ya da tek hücre|-
+|2|2-12 hücre|2-4
+|3|Erken morula|5-6
+|4|Sıkışmış morula|6-7
+|5|Erken blastosist|7
+|6|Blastosist|7-7,5
+|7|Genişlemiş blastosist|7,5-8
+|8|Zonadan çıkan|8-9
+|9|Çıkmış, genişlemiş|9 ve üzeri
+#Uygulama
+-7. günde en çok 4-6 beklenir
+-3 ya da altı: gelişmesi geri; transfer şansı düşük, 2 ise durmuştur
+-Dondurma için en uygunu 4-6 (7’de buz hasarı artar)
+-Alıcıda: evresi ileri embriyoyu, kızgınlığı daha erken olan alıcıya verin
+#Zona
+8 ve 9’da hijyen yıkaması geçerli sayılmaz.
+#Çizimler
+Uygulamanın Bölümler kısmında her evrenin şekli var.
+=et,visgar
+@Embriyo kalite sınıfları (1-4)|Embryo quality grades
+>Karar tek soruya dayanır: hücrelerin yüzde kaçı canlı ve tek kitle halinde?
+#Kodlar
+|Kod|Ölçüt|Kullanım
+|1, iyi|Canlı kitle en az %85; simetrik|Dondur ya da taze
+|2, orta|En az %50|Taze; dondurma seçici
+|3, zayıf|En az %25|Yalnız taze, iyi alıcıya
+|4, ölü-dejenere|%25’in altı|Atılır
+#Gebelik (örnek)
+Düvede bir çalışmada 30. gün gebeliği kod 1’de %44, kod 2’de %33’tü.
+#Sık hatalar
+-Büzülmüş blastosisti dejenere sanmak: 15-30 dakika sonra bakın
+-Döllenmemiş yumurtayı morula sanmak
+-Tek yönden bakmak; çevirin
+-Kötü aydınlatma
+#Ekip uyumu
+Ayda bir 20 embriyo fotoğrafını herkes ayrı değerlendirsin; uyuşma %80’in altındaysa birlikte çalışın.
+=et,mapkod
+@Döllenmemiş ve dejenere yumurta|Unfertilized ova and degenerate embryos
+>İkisi de atılır, ama ayrı sayılır: biri tohumlamayı, öbürü yumurta ve rahmi sorgulatır.
+#Ayırma
+|Özellik|Döllenmemiş|Dejenere
+|Hücre|Tek, düz kenar, granüllü|Birkaç, farklı boy, koyu
+|Bölünme çizgisi|Yok ya da düzensiz parçalanma|Var, durmuş
+|Zona|Çoğu sağlam|Sağlam ya da çatlak
+#Yorum
+|Tablo|Düşün
+|Çok döllenmemiş|Saat, sperma, yaşlı yumurta, aşırı FSH
+|Çok dejenere|Sıcak, metritis geçmişi, erken progesteron sorunu
+|İkisi de az, yapı az|Geri alım düşük
+#Hesap
+Döllenme oranı = (embriyo + dejenere) ÷ toplam yapı. Dejenereyi “döllenmemiş” yazarsanız tohumlayanı haksız yere suçlarsınız.
+#Karışan yapılar
+Hücre kümesi, mukus, hava kabarcığı, boş zona.
+=et,visgar
+@Alıcı seçimi ve eşleme|Recipient selection and matching
+>Embriyo programının yarısı alıcıdır: aynı embriyo iyi alıcıda tutunur, kötü alıcıda kaybolur.
+#Seçim
+-Düve: tohumlama ağırlığında, düzenli döngülü
+-İnek: doğumdan en az 45-60 gün geçmiş, temiz rahim, kondisyonu düşmeyen
+-Doğum kanalı, embriyonun ırkına ve boğasına uygun
+-BVD, brusella, IBR, tüberküloz durumu bilinen
+-İki başarısız transferden sonra listeden çıkar
+#Transfer günü eleme
+|Bulgu|Karar
+|Belirgin sarı cisim|Uygun
+|Sarı cisim yok, kist, rahimde sıvı|Elenir
+|Ateş, topallık, yeni aşı|Ertelenir
+#Eşzamanlılık
+Alıcının kızgınlığı ile embriyonun yaşı ±1 gün. 7 günlük embriyo, 6-8. gündeki alıcıya; donmuşta 7 ± 0,5 daha güvenli.
+#Kaç alıcı?
+Beklenen embriyo × 1,3-1,5: eşlenen alıcıların bir bölümü transfer gününde elenir.
+#Sonra
+3-4 hafta grup, yem ve yer değiştirmeyin.
+=et,alicicl
+@Transfer tekniği|Embryo transfer technique
+>Hızlı, temiz, kansız. Uzayan ve kanayan transferde gebelik düşer.
+#Basamaklar
+-Sarı cismin tarafını belirle ve <b>sağrıya işaretle</b>
+-Alçak epidural, vulvayı kuru temizle
+-Pistoleyi ve kılıfı 30-35 °C’ye getir; payeti yükle, çift kılıf
+-Serviksten geçince dış kılıfı geri çek
+-Sarı cisim tarafındaki boynuza kıvrımı düzelterek ilerle
+-Boynuzun orta bölümüne, <b>rahat gidilen yere</b> yavaşça bırak; 3-5 saniyede
+-Pistoleyi döndürerek çek, ucunda kan var mı bak
+#Zorluk puanı
+|Puan|Durum
+|1|Kolay, 1-2 dakika
+|2|Birkaç deneme
+|3|Zor, 5 dakikadan uzun ya da kan
+Bu puanı gebelikle birlikte izleyin.
+#Yapılmaz
+İç duvara dayama, itmeye devam, yanlış tarafa koyma, soğuk pistole.
+#Aynı anda
+Bir kişi alıcıyı, bir kişi embriyoyu hazırlar; donmuşta çözdürmeden transfere 10 dakika.
+=et,visgar
+@Gebelik oranını etkileyen etkenler|Factors affecting ET pregnancy rates
+>Sonucu bir etken değil, zincirin en zayıf halkası belirler. Önce en çok kaybettireni bulun.
+#Halkalar
+|Etken|Yön
+|Embriyo kodu|1 iyi, 2 belirgin düşük
+|Taze / donmuş|Donmuşta genellikle 5-15 puan düşük
+|IVF / in vivo|IVF’de düşük, kaybı fazla
+|Düve / inek|Düve daha iyi
+|Eşzamanlılık|±1 gün iyi, 2 gün düşük
+|Transfer zorluğu|Kan ve süre düşürür
+|Yapan kişi|Kişiler arası fark belirgin olabilir
+|Sıcaklık|Embriyo ilk haftayı atlattığı için tohumlamadan daha dayanıklı
+#Beklenen aralık
+İyi programda taze, kod 1 embriyoda 30-35. gün gebeliği %50-60, donmuşta %40-50 bildirilir. Kendi hedefinizi kendi verinizle koyun.
+#Nasıl araştırılır?
+Yalnız bir etkeni değişen grupları karşılaştırın; en az 50-100 transfer biriktirin. [[et-sonuclarini-kaydetme-ve-degerlendirme|Kayıt ve değerlendirme]].
+=et,visgar,etdt
+@ET ile bulaşma riski ve embriyo sağlığı|Disease transmission by embryo transfer
+>Doğru yıkanmış, zonası sağlam in vivo embriyo, hayvan taşımaktan çok daha güvenlidir. Kural bozulursa bu güvence de biter.
+#Kaynaklar
+|Kaynak|Önlem
+|Donör ve boğa|Test, sağlıklı sürü
+|Sıvı ve serum|Güvenilir, pestivirüssüz ürün
+|Azot tankı|Kapalı payet, temiz azot, düzenli tank temizliği
+|Alet ve eldiven|Donör başına yeni
+|Alıcı|BVD ve diğer testler
+#Yıkamanın güvencesi
+Löykoz, şap, brusella, mavidil gibi birçok etken için zonası sağlam, yıkanmış in vivo embriyoda risk ihmal edilebilir sayılır. BHV-1’de tripsin gerekir.
+#Güvencenin geçmediği
+-IVF embriyosu: zona daha yapışkan
+-Biyopsili, zonadan çıkmış, çatlak embriyo
+#Alıcı hasta olursa
+Buzağının sağlık durumunu alıcı ve ağız sütü belirler: paratüberküloz ve BVD’li alıcı, temiz embriyoyu boşa çıkarır.
+=et,visgar
+@OPU tekniği ve donör hazırlığı|OPU technique
+>Ultrason eşliğinde vajinadan iğneyle folikül boşaltma. Gebe, doğum sonrası ve yıkamaya yanıtsız donörde de yapılabilir.
+#Hazırlık
+-Alçak epidural; gerekirse hafif sedasyon
+-Dışkıyı boşalt, perineyi ve vajinayı temizle, steril prob kılıfı
+-Kaç folikül, kaç mm: önce sayım
+#Ayar (yaygın)
+|Ayar|Değer
+|Prob|5-7,5 MHz konveks
+|İğne|17-20 G, keskin; her donörde yeni
+|Vakum|Dakikada 12-18 ml akış; fazlası hücreyi soyar
+|Sıvı|37 °C, heparinli
+|Folikül|2-8 mm
+#Sıklık
+Haftada bir ya da iki; iki haftada bir uzun süre sürdürülebilir. FSH ile hazırlık oosit kalitesini artırabilir.
+#Kalite
+Kümülüs hücresi kat kat ve sitoplazması düzgün oosit tercih edilir.
+#İzlem
+Ateş, kanama, yumurtalıkta sertlik; birkaç ayda bir ara. Gebelikte ilk 3 ay, deneyimli elle.
+=opukay,visgar
+@Oosit olgunlaştırma, dölleme ve kültür|IVM, IVF and IVC
+>Toplanan 100 oositten 25-40 blastosist çıkar. Kaybın en büyüğü bölünmeden blastosiste geçişte olur.
+#Akış
+|Basamak|Süre|Beklenen
+|Olgunlaştırma (IVM)|22-24 saat|%85-90 olgun
+|Dölleme (IVF)|18-20 saat|
+|Bölünme|2. gün|%70-85
+|Blastosist|7-8. gün|%25-40
+#Ortam
+38,5 °C; olgunlaştırma ve döllemede %5 CO₂, kültürde ayrıca %5 oksijen; doymuş nem.
+#Kaliteyi belirleyen
+Oositin kaynağı (donör, sıcak, sağlık) blastosist oranını; kültür ortamı ise embriyonun kalitesini ve donmaya dayanıklılığını belirler.
+#Boğa
+Aynı boğa tohumlamada iyi, IVF’de kötü olabilir: önce deneme.
+#Denetim
+Her partide kontrol oositi, sıcaklık ve pH kaydı, sarf lot numarası. Oran birden düşerse önce yeni açılan lota bakın.
+=opukay,embriyogel
+@İri buzağı sendromu|Large offspring syndrome
+>IVF ve klon gebeliklerinde doğum ağırlığı, gebelik süresi ve kayıplar artabilir. Modern ortamlarda azalmış ama bitmemiştir.
+#Bulgu
+-Yavru iri, dil ve karın büyük, göbek kalın
+-Zayıf emme, kan şekeri düşüklüğü, solunum güçlüğü
+-Gebelikte hidrops, az ve büyük plasentom
+-Uzamış gebelik
+#Neden
+Kültürdeki serum ve hücre, gen açma-kapama işaretlerini (epigenetik) değiştirir.
+#Yönetim
+|Dönem|İş
+|Alıcı seçimi|Geniş leğenli inek; küçük düveden kaçın
+|Gebelik|Karın büyümesi izlemi; kayıtta “IVF” işareti
+|Doğum|Gözlemli; sezaryen eşiği düşük
+|Buzağı|İlk 24 saat şeker, ısı, ağız sütü
+#Kayıt
+Doğum ağırlığını yöntemle birlikte yazın: in vivo ve IVF farkını kendi verinizden görün.
+=embriyogel,opukay

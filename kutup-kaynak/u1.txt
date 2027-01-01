@@ -1,0 +1,744 @@
+@Sessiz kızgınlık|Silent estrus
+>İnek ovule olur ama belirti göstermez ya da gösterdiği belirti görülmez. Sahada “sessiz” denenlerin önemli bölümü aslında <b>gözden kaçan kızgınlıktır</b>.
+#Ne zaman beklenir?
+-Doğumdan sonraki ilk ovulasyon; önceden progesteron etkisi olmadığı için belirti çoğunlukla zayıftır
+-Topallık, kaygan zemin, kalabalık: inek atlamaz
+-Yüksek verim, sıcak stresi, negatif enerji dengesi
+#Ayırma
+|Bulgu|Düşündürür
+|Sarı cisim var, kayıtta kızgınlık yok|Gözden kaçmış ya da sessiz kızgınlık
+|Sarı cisim yok, folikül küçük|[[anostrus|Gerçek anöstrus]]
+|Kalıcı büyük folikül|[[kist|Kist]]
+#Yaklaşım
+-Gözlem saatini artırın, aktivite ölçer kayıtlarına bakın
+-Olgun sarı cisim varsa prostaglandin sonrası yakın takip ya da sabit zamanlı tohumlama
+-Sürü düzeyinde zemin, topallık ve grup yoğunluğunu düzeltin
+@Gecikmiş ovulasyon ve anovulasyon|Delayed ovulation and anovulation
+>Kızgınlık görülür, tohumlama yapılır, ama ovulasyon beklenen saatte olmaz ya da hiç olmaz.
+#Nasıl anlaşılır?
+-Beklenen süre: kızgınlık başlangıcından yaklaşık 24-32 saat sonra ovulasyon
+-Tohumlamadan 24 saat sonra aynı folikül duruyorsa gecikme
+-7-10 gün sonra sarı cisim yoksa ovulasyon olmamıştır
+#Zemin hazırlayanlar
+-Zayıf LH dalgası: enerji açığı, sıcak, stres
+-Küçük folikülle başlayan kızgınlık
+-Doğum sonrası uterus hastalığı
+#Yaklaşım
+-Ultrasonla 24 saat arayla iki muayene
+-Folikül duruyorsa tohumlamayı yineleyin; GnRH kararını hekim verir
+-Her tekrarlayan inekte rutin GnRH yerine önce tanıyı koyun
+@Luteal yetersizlik|Luteal insufficiency
+>Sarı cisim oluşur ama progesteronu düşük kalır ya da geç yükselir. Embriyonun uzaması yavaşlar.
+#Kanıt durumu
+Sahada sık söylenir, ama tek ölçümle kanıtlanamaz: progesteron gün içinde oynar. Ekranda küçük görünen ya da içi boşluklu sarı cisim tek başına yetersizlik demek değildir.
+#Progesteronu düşüren durumlar
+-Küçük folikülün ovulasyonu
+-Yüksek yem tüketimi: karaciğer progesteronu hızla yıkar
+-Doğum sonrası ilk kısa döngü
+#Ne yapılabilir?
+-Tohumlama öncesi dalgayı düzelten senkronizasyon
+-Tohumlama sonrası progesteron ya da GnRH ve hCG desteği: sonuç sürüye göre değişir, herkese uygulanmaz
+-Alıcıda sarı cisim kalitesini transfer günü değerlendirin
+@Yumurtalık iltihabı ve yapışıklıklar|Oophoritis and ovarian adhesions
+>Yumurtalığın çevreye yapışması yumurtanın kanala geçişini engeller. Çoğu kez rahim iltihabının, sezaryenin ya da kaba elle muayenenin sonucudur.
+#Nedenler
+-Ağır metritis ve peritonitis
+-Sezaryen ve karın ameliyatı
+-Sarı cismi elle sıkma: kanama ve yapışıklık yapar, <b>uygulanmamalıdır</b>
+-Sık ve kaba OPU
+#Bulgu
+Yumurtalık serbest hareket etmez, sınırı belirsizdir; kanalda sıvı birikebilir.
+#Karar
+Tek taraflıysa diğer yumurtalıktan gebelik mümkündür. Çift taraflı yaygın yapışıklıkta beklenti kötüdür; çıkarma ya da değerliyse OPU düşünülür.
+@Yumurtalık tümörleri|Ovarian tumors
+>Nadirdir. En sık granüloza hücreli tümör görülür: tek yumurtalık büyür, diğeri küçülür.
+#Bulgu
+-Tek taraflı, çok odacıklı ya da dolu, çoğu kez 10 cm’yi aşan kitle
+-Sürekli kızgınlık, erkekleşme ya da anöstrus
+-Kist tedavisine yanıtsızlık
+#Ayırıcı tanı
+Folikül kisti, apse, büyük kanlı folikül. Birkaç hafta arayla ultrason büyümeyi gösterir.
+#Karar
+Değerli hayvanda etkilenen yumurtalık ameliyatla alınır; diğer yumurtalığın çalışması aylar sürebilir. [[loykoz|Löykoz]] kitlesi rahimde ve çevresinde de olabilir.
+@Subklinik endometritis ve sitoloji|Subclinical endometritis and cytology
+>Akıntı yoktur, inek sağlıklı görünür, ama rahim sıvısında iltihap hücresi yüksektir ve gebelik düşer.
+#Tanı
+Sitoloji fırçası pistoleye takılır, rahim gövdesinde döndürülür, lama sürülür, boyanır; 200-300 hücrede nötrofil oranı sayılır.
+|Doğumdan sonra|Sık kullanılan eşik
+|21-33. gün|%18 üzeri
+|34-47. gün|%10 üzeri
+|Yaklaşık 5-8. hafta|%5-6 üzeri
+Eşikler çalışmaya göre değişir; sürüde tek bir eşik ve tek bir gün seçip sabit tutun.
+#Kimde bakılır?
+-Tekrarlayan inekte, gebelik oranı düşük grupta
+-Alıcı ve donör seçiminde şüpheli ineklerde
+#Yaklaşım
+Tek tek tedavinin yararı tutarsızdır. Asıl iş geçiş dönemi, doğum hijyeni ve ketozis denetimidir. Açık iltihapta [[metritis|metritis ve endometritis]] sayfasına bakın.
+=uterus
+@Serviks iltihabı ve serviks bozuklukları|Cervicitis and cervical disorders
+>Akıntı her zaman rahimden gelmez; serviks iltihabı tek başına da bulunabilir ve gebeliği düşürür.
+#Nedenler
+-Güç doğum, kaba çekme, fetotomi
+-Tohumlama ve yıkama kateterinin zorlanması
+-Vajinada idrar ya da hava birikmesi
+#Bulgu
+Vajina aynasında serviks halkası kızarık, şiş, dışa dönük; üzerinde irin. Elle muayenede kalın ve ağrılı.
+#Bozukluklar
+-Çift serviks ağzı: çoğunda gebelik olur, doğumda yavru iki kanala girebilir
+-Eğri ya da yapışık kanal: pistole ve kateter geçmez
+-Yırtık ve nedbe: donör olarak uygun değildir
+#Yaklaşım
+Altta yatan nedeni düzeltin, kızgınlıkta yeniden bakın. Geçilemeyen servikste zorlamayın.
+=serviks
+@Vajinitis ve vulvovajinitis|Vaginitis and vulvovaginitis
+>Hafif olgu kendiliğinden geçer. Kabarcıklı, bulaşıcı ya da doku ölümlü olanı ayırmak önemlidir.
+#Ayırma
+|Görünüm|Düşündürür
+|Kabarcık, sonra sığ yara|BHV-1 (bulaşıcı püstüler vulvovajinitis)
+|Küçük kırmızı pütürler, yapışkan akıntı|Ureaplasma; her pütür hastalık değildir
+|Güç doğumdan sonra kötü kokulu, ölü doku|Nekrotik vajinitis
+|Spiral ya da CIDR sonrası bulanık akıntı|Yabancı cisim tepkisi, çoğu geçer
+#Yaklaşım
+-Nekrotik olguda ağrı kesici, sistemik antibiyotik ve temizlik; yıkarken basınç uygulamayın
+-BHV-1 şüphesinde doğal aşımı durdurun, sürüntü alın
+-Ele, aletlere ve kılıfa dikkat: kılıflı pistole kullanın
+=vajinit
+@İdrar ve hava birikmesi (ürovajina, pnömovajina)|Urovagina and pneumovagina
+>Vulva ve vajinanın eğimi bozulunca idrar ya da hava içeri dolar; sperma ölür, serviks iltihaplanır.
+#Kimde?
+Yaşlı, çok doğurmuş, zayıf, vulvası içe çökük ya da yırtılmış inek.
+#Bulgu
+-Vajina aynasında tabanda sıcak, sarı sıvı
+-Yürürken ya da yatarken hava sesi
+-Tekrarlayan tohumlama, sürekli hafif akıntı
+#Yaklaşım
+-Hafif olguda tohumlamadan önce boşaltıp kurulama
+-Hava için vulvanın üst bölümünü daraltma (Caslick)
+-İdrar için kanalı uzatma ameliyatları; kalıtsal yapı bozukluğunda sürüden çıkarma
+-Donör ve alıcı seçmeyin
+@Yumurta kanalı hastalıkları|Diseases of the uterine tubes
+>Elle çoğu zaman fark edilmez. “Her şeyi normal ama gebe kalmıyor” diyen ineklerin bir bölümünde neden budur.
+#Türleri
+-Salpenjit: rahim iltihabının yukarı çıkması
+-Hidrosalpenks: tıkalı kanalda sıvı, kıvrımlı kalın tüp
+-Piyosalpenks: irinle dolması
+-Yapışıklık: yumurtalık ile kanal ağzı arasında
+#Tanı
+Ultrasonda yumurtalığın yanında kıvrımlı, sıvı dolu yapı. Açıklık testleri boya ya da sıvıyla yapılır, sahada yaygın değildir.
+#Karar
+Tek taraflıda açık taraftaki ovulasyonda tohumlayın. Çift taraflı tıkanıklıkta doğal gebelik olmaz; yumurtalık sağlamsa OPU-IVF, rahim sağlamsa alıcı olarak kullanım tartışılabilir.
+@Rahim yapışıklıkları ve apsesi|Uterine adhesions and abscess
+>Rahim duvarının zedelenmesinden sonra gelişir. Öyküde çoğunlukla güç doğum, sezaryen ya da zorlanmış kateter vardır.
+#Bulgu
+-Rahim çekilemez, çevresine yapışmış
+-Duvarda sınırlı, ağrılı, sert ya da dalgalı kitle
+-Ultrasonda kalın kapsüllü, içi bulanık odak
+-Kanda fibrinojen ve globulin yüksek
+#Karıştırılanlar
+Gebelik, mumya, [[piyometra|piyometra]], löykoz kitlesi, yağ nekrozu.
+#Karar
+Küçük apse uzun süreli antibiyotikle küçülebilir. <b>Elle patlatmayın</b>, karın zarı iltihabı yapar. Kateter yarasından sonra boynuz değiştirmek yerine işlemi durdurun.
+@Yavru suyu artışı (hidrops)|Hydrallantois and hydramnios
+>Gebeliğin son üçte birinde karın günler ya da haftalar içinde iki yanlı büyür.
+#İki tür
+|Özellik|Hidroallantois|Hidroamniyos
+|Sıklık|Çok daha sık|Seyrek
+|Hız|5-20 günde|Haftalar, aylar
+|Karın biçimi|Yuvarlak, gergin|Armut
+|Sorun|Plasenta|Yavru kusuru
+|Elle|Plasentom ve yavru seçilmez|Seçilebilir
+#Zemin
+İkiz, IVF ve klon gebelikleri, plasentom azlığı.
+#Yaklaşım
+-Erken: gebeliğin sonlandırılması, damar içi sıvı, kalsiyum
+-Sıvıyı birden boşaltmak şoka yol açar; yavaş boşaltın
+-Yatan inekte beklenti kötüdür
+-Ardından sonun atılamaması ve metritis beklenir
+@Vajina prolapsusu|Vaginal prolapse
+>Genellikle gebeliğin son üç ayında, yatınca vajina dışarı çıkar. [[prolapsus|Uterus prolapsusundan]] farkı doğumdan önce olmasıdır.
+#Dereceler
+|Derece|Görünüm
+|1|Yalnız yatarken çıkar
+|2|Ayakta da dışarıda
+|3|Serviks de görünür
+|4|Doku ölmüş ya da yapışık
+#Zemin
+Kalıtım, aşırı yağlılık, ikiz, kaba yem şişkinliği, östrojenli küflü yem, eğimli durak.
+#Yaklaşım
+-Alçak epidural, yıkama, kaydırıcıyla nazikçe geri itme
+-Vulva çevresine tutucu dikiş (Bühner)
+-<b>Doğum başlarken dikiş alınmalıdır</b>; tarihi yazıp her vardiyaya bildirin
+-Yineler ve kalıtsal yönü vardır: damızlıkta, donörde tutmayın
+=vajprolaps
+@Uzamış gebelik|Prolonged gestation
+>Yaklaşık 290 günü geçen gebelikte önce kaydı, sonra yavruyu kontrol edin.
+#Nedenler
+-Yanlış tohumlama ya da transfer kaydı
+-Irk ve boğa etkisi; bazı ırklarda normal süre uzundur
+-Yavruda hipofiz ve böbrek üstü bezi bozukluğu: doğum sinyali başlamaz
+-Gebelikte BVD, mavidil, Schmallenberg enfeksiyonu
+-Mumya yavru
+-IVF ve klon yavrularında uzama ve irileşme
+#Yaklaşım
+-Yavrunun canlılığını ve büyüklüğünü makattan ve ultrasonla değerlendirin
+-Embriyo gebeliğinde süre tohumlama gününe göre hesaplanır: transfer günü eksi 7
+-Başlatma ya da sezaryen kararı; iri yavruda sezaryeni geciktirmeyin
+=uzamis
+@Gebeliğin sonlandırılması|Termination of pregnancy
+>İstenmeyen gebelik, hidrops, mumya ya da ineğin hayatının söz konusu olduğu durumlar için hekim kararıdır.
+#Döneme göre ilke
+|Dönem|Gebeliği ne sürdürür?|İlke
+|İlk 5 gün|Sarı cisim henüz duyarsız|Prostaglandin etkisizdir
+|Yaklaşık 7-150. gün|Sarı cisim|Prostaglandin genellikle yeter
+|150-250. gün|Plasenta da progesteron yapar|Kortizonla birlikte gerekir, başarı değişken
+|250. günden sonra|Sarı cisim ve yavru|Doğumu başlatma
+#Dikkat
+-Önce gebelik gününü doğrulayın
+-İleri dönemde sonun atılamaması ve metritis sıktır
+-İkinci üç ayda ölü yavru kalabilir, izleyin
+-<b>Gebe kadınlar ve astımlılar prostaglandine dokunmamalıdır</b>; eldiven kullanın
+-Doz ve arınma için [[hormon-ilac|hormon ilaçları]] ve prospektüs
+@Doğuştan üreme organı bozuklukları|Congenital defects of the female tract
+>Düvede ilk tohumlamadan önce yapılan muayenenin en önemli gerekçesidir.
+#Başlıcaları
+|Bozukluk|Bulgu
+|Freemartin|Erkek ikizi, kısa vajina, gelişmemiş rahim
+|Beyaz düve hastalığı|Kızlık zarı kalıntısı ya da kanalın bir bölümü yok; rahimde salgı birikir
+|Tek boynuz|Bir boynuz yok; o taraftaki ovulasyonda gebelik olmaz
+|Çift serviks|Çoğunda gebelik olur
+|Yumurtalık gelişmemesi|Küçük, düz, folikülsüz
+#Ne zaman bakılır?
+Tohumlama yaşına gelip kızgınlık göstermeyen düve; erkekle ikiz doğan her dişi; donör ve alıcı adayları.
+#Karar
+Kısırlık yapan ve kalıtsal olabilenler damızlıkta tutulmaz. Kalın kızlık zarı tek kusursa açılabilir.
+@Derin boynuz içi tohumlama|Deep uterine horn insemination
+>Spermayı, ovulasyon olacak taraftaki boynuzun ucuna yakın bırakma yöntemidir. Amaç az sayıda spermle çalışmaktır.
+#Kanıt
+Normal dozlu konvansiyonel spermada rahim gövdesine göre tutarlı bir üstünlük gösterilmemiştir. Yarar görülebilecek yer düşük dozlu ve cinsiyeti belirlenmiş spermadır; orada da sonuçlar değişkendir.
+#Koşulları
+-Ultrason ya da elle büyük folikülün tarafı bilinmeli
+-Esnek uzun kateter ve eğitimli el
+-Rahim duvarı zedelenirse yarar tersine döner
+#Sahada
+Standart yer rahim gövdesidir. Yöntemi değiştirmeden önce [[pistole|pistole tekniğini]] ve bırakma yerini denetleyin; gövdeye doğru bırakmak çoğu sürüde daha çok kazandırır.
+=tohum
+@Tohumlama hataları ve tohumlayıcı değerlendirme|Insemination errors and technician evaluation
+>Aynı boğa, aynı ay, farklı el: gebelik oranları ayrışıyorsa sorun tekniktedir.
+#Sık hatalar
+|Basamak|Hata
+|Tanımlama|Yanlış inek, kızgın olmayan inek
+|Tank|Payeti tank ağzının üstüne çıkarmak, aramayı uzatmak
+|Çözdürme|Su ısısını ölçmemek, birden çok payeti birlikte çözdürmek
+|Pistole|Soğuk pistole, gevşek kılıf
+|Bırakma|Servikste ya da bir boynuzda bırakmak, hızlı itmek
+|Hijyen|Vulvayı silmemek, kılıfa dokunmak
+#Nasıl ölçülür?
+-Kişi başına gebelik oranını en az 100-200 tohumlama üzerinden karşılaştırın
+-Boğa, doğumdan geçen gün, kaçıncı tohumlama ve mevsimi dengeleyin
+-Az sayıda fark rastlantı olabilir; kişiyi suçlamadan önce tekniği izleyin
+#Eğitim
+-Altı ayda bir mezbaha organında boyayla bırakma denemesi
+-Peş peşe çok inek tohumlayan kişide yorgunluk etkisine bakın
+=tohum
+@Donör seçimi ve hazırlığı|Donor selection and preparation
+>İyi donör, genetiği değerli olduğu kadar düzenli döngü gösteren, rahmi temiz ve enerji açığı olmayan hayvandır.
+#Seçim
+-Genetik değer, akrabalık, kalıtsal hastalık durumu
+-Doğumdan en az 60-70 gün geçmiş; düvede tohumlama ağırlığına ulaşmış
+-En az iki düzenli kızgınlık
+-Önceki yıkama sonuçları: en güvenilir gösterge budur
+-BVD, IBR, brusella, tüberküloz ve mevzuatın istediği testler
+#Muayene
+-Serviksten kateter geçiyor mu?
+-Rahimde sıvı, yapışıklık var mı?
+-Yumurtalık: sarı cisim ve folikül sayısı
+#Hazırlık
+|Zaman|İş
+|6-8 hafta önce|Kondisyon 3 civarı, mineral desteği, ayak bakımı
+|3-4 hafta önce|Aşılar tamam, yem değişikliği yok
+|Programda|Taşıma, grup değiştirme, kesimli tırnak bakımı yok
+#Uygun değil
+Ateşli, topal, mastitisli, hızla zayıflayan, sıcak stresindeki hayvan.
+=et,visgar
+@AMH ve folikül sayısı|AMH and antral follicle count
+>Her ikisi de yumurtalıktaki folikül rezervini gösterir ve kaç yapı toplanacağını öngörür. <b>Kaliteyi ve gebeliği öngörmez.</b>
+#Karşılaştırma
+|Ölçüm|Üstünlüğü|Sınırı
+|AMH (kan)|Döngünün her gününde, tek örnek|Laboratuvar ve kit farkı
+|Folikül sayımı (ultrason)|Hemen sonuç|Deneyim ve cihaz ister
+#Nasıl kullanılır?
+-Donör adaylarını kendi içinde sıralamak için
+-Düşük olanı listeden çıkarmadan önce bir kez yıkama denemek için
+-OPU programında verimi öngörmek için
+#Dikkat
+Hayvan içinde oldukça kararlıdır, ama ırklar arasında karşılaştırmayın. Evrensel bir kesim değeri yoktur; kendi donörlerinizin sonuçlarıyla eşik oluşturun.
+=et
+@Folikül dalgasını başlatma yöntemleri|Follicular wave synchronization
+>FSH’nin yeni bir dalganın ilk gününde başlaması gerekir. Dominant folikül varken başlanırsa yanıt düşer.
+#Yöntemler
+|Yöntem|Mantık|FSH başlangıcı
+|Doğal döngü|İkinci dalga|Kızgınlıktan 8-12 gün sonra
+|Dominant folikülü iğneyle boşaltma|Baskıyı kaldırır|1-2 gün sonra
+|GnRH|Folikülü ovule ettirir|Yaklaşık 1,5-2,5 gün sonra
+|Östradiol ve progesteron|Folikülü geriletir|Yaklaşık 4 gün sonra
+Östradiol gıda değeri olan hayvanda birçok ülkede yasaktır; Türkiye’de ruhsat ve mevzuat durumunu doğrulamadan kullanmayın.
+#Hangisi?
+Ultrason ve OPU deneyimi varsa folikül boşaltma en kesin sonucu verir. GnRH yönteminin zayıf yanı, folikül her hayvanda ovule olmaz.
+=et,visgar
+@Yanıtsız ve sorunlu donör|The problem donor
+>Vericilerin önemli bir bölümünden aktarılabilir embriyo çıkmaz. Her başarısız yıkamada sorunun hangi basamakta olduğunu yazın.
+#Hangi basamak?
+|Bulgu|Olası neden|Bakılacak
+|Az sarı cisim|Yanıt düşük|Dalga günü, FSH saklama ve uygulama, folikül rezervi
+|Çok folikül, az sarı cisim|Ovule olmamış|LH ve GnRH zamanı, stres
+|Çok sarı cisim, az yapı|Geri alım düşük|Kateter yeri, sıvı kaybı, yıkama günü
+|Çok döllenmemiş|Döllenme sorunu|Sperma, doz, saat, tohumlama yeri
+|Çok dejenere|Oosit ya da erken rahim|Sıcak stresi, uterus, enerji, hormon aşırılığı
+#Kural
+-İki ardışık yıkamada sonuç yoksa 2-3 ay ara ve tam muayene
+-Aynı anda yalnızca bir şeyi değiştirin, yoksa neyin işe yaradığı bilinmez
+-Süren başarısızlıkta OPU-IVF ya da donörü gebe bırakma
+=et,visgar
+@Yıkama sonrası donör bakımı ve tekrar aralığı|Donor aftercare and repeat interval
+>Yıkama işlemi prostaglandinle biter: içeride kalan embriyonun çoğul gebelik yapması önlenir ve yumurtalıklar normale döner.
+#Aynı gün
+-Verilen ve alınan sıvıyı karşılaştırın
+-Kanama, ateş, iştah için 2-3 gün izlem
+-Prostaglandin; büyük yanıtta tek doz yetmeyebilir, sarı cisimleri kontrol edin
+#Sonraki haftalar
+|Zaman|Beklenen
+|5-10 gün|Kızgınlık, bazen gecikir
+|2-3 hafta|Yumurtalıklar küçülür
+|Yaklaşık 40-60 gün|Yeniden program için yaygın aralık
+#Gebe bırakılacaksa
+Yıkamadan sonraki ikinci kızgınlık genellikle tercih edilir. Ultrasonda kalmış büyük folikül ve kist arayın.
+#Ne zaman dinlendirilir?
+Kondisyon düşüyorsa, yanıt her turda azalıyorsa, serviks ya da rahim zedelendiyse.
+=et
+@Ortamlar, sıvılar ve laboratuvar düzeni|Media and laboratory setup
+>Embriyo, zona sayesinde dayanıklı görünür; sıcaklık, ozmotik basınç ve kirlilik hatasını affetmez.
+#Sıvılar
+|Sıvı|Görev|Dikkat
+|Yıkama (flushing)|Rahmi doldurup boşaltma|Vücut ısısına yakın, son kullanma tarihi
+|Tutma (holding)|Bekletme|pH korumalı; buharlaşma ozmotik basıncı yükseltir
+|Dondurma|Kriyoprotektan|Süreye uymak
+|Çözdürme ya da seyreltme|Gliserolü çıkarma|Basamak sırası
+#Düzen
+-Temiz bölge ve hayvan bölgesi ayrı; mikroskop rüzgârsız, 20-25 °C
+-Parlak ışıktan, kimyasal kokudan, lateks pudrasından uzak
+-Her donör için ayrı kap, etiket önce yazılır
+-Açılan şişeye tarih; kalan sıvı ertesi güne taşınmaz
+#Günlük kayıt
+Isıtıcı tabla sıcaklığı, sıvı parti numarası, azot düzeyi. Kötü bir gün olduğunda nedeni ancak bu kayıt gösterir.
+=etdondur,visgar
+@Etilen glikol ile dondurma (doğrudan transfer)|Freezing in ethylene glycol for direct transfer
+>Etilen glikol embriyodan hızlı çıktığı için çözdürülen payet, mikroskop olmadan doğrudan alıcıya verilebilir.
+#Ana basamaklar
+|Basamak|Yaygın uygulama
+|Karışım|1,5 M etilen glikol; bazı ortamlarda ek 0,1 M sükroz
+|Bekletme|Ortamın talimatındaki süre; gereksiz uzatmayın
+|Başlangıç|Yaklaşık -6 °C
+|Buzlandırma (seeding)|Payetin ucuna soğuk pensle; sonra yaklaşık 10 dakika
+|Soğutma|Dakikada yaklaşık 0,5 °C ile -30/-35 °C’ye
+|Son|Sıvı azota daldırma
+#Hangi embriyo?
+Kod 1, morula-blastosist, zona sağlam. Kod 2 dondurulabilir ama gebelik düşer. Kod 3 ve 4 dondurulmaz.
+#Sık hata
+-Buzlandırmayı embriyonun olduğu sütundan yapmak
+-Hava kabarcıklarını yanlış dizmek
+-Makineyi -6 °C’ye inmeden doldurmak
+Kesin değerler için kullandığınız ortamın ve cihazın talimatı geçerlidir.
+=etdondur,etdt
+@Gliserol ile dondurma|Freezing in glycerol
+>Daha eski ve sonucu iyi bir yöntemdir. Gliserol yavaş çıktığı için çözdürdükten sonra sükrozla basamaklı seyreltme gerekir.
+#Etilen glikolle farkı
+|Konu|Gliserol|Etilen glikol
+|Embriyodan çıkışı|Yavaş|Hızlı
+|Çözdürme sonrası|Seyreltme ve mikroskop|Doğrudan transfer
+|Kalite kontrolü|Embriyo görülür|Görülmez
+|Saha|Laboratuvar ister|Kolay
+#Nasıl çıkarılır?
+Tek ya da üç basamaklı sükroz seyreltmesi, ardından tutma sıvısı. Basamak atlanırsa embriyo su alıp şişer ve patlar.
+#Dikkat
+<b>Payetin hangi yöntemle dondurulduğu etiketten okunmadan çözdürülmez.</b> Gliserollü payeti doğrudan transfer etmek gebeliği düşürür. Kaynaklar, doğru uygulandığında iki yöntemin gebelik oranını benzer bildirir.
+=etdondur,etdt
+@Vitrifikasyon|Vitrification
+>Embriyo buz kristali oluşmadan, cam gibi katılaşır. Makine gerekmez, ama el hızı ve çözelti süresi belirleyicidir.
+#Yavaş dondurmayla farkı
+|Konu|Yavaş dondurma|Vitrifikasyon
+|Kriyoprotektan|Düşük yoğunluk|Yüksek yoğunluk
+|Süre|1,5-2 saat|Dakikalar
+|Cihaz|Programlı dondurucu|Özel taşıyıcı
+|Saha transferi|Kolay|Çözdürme çoğunlukla laboratuvarda
+|En uygun|In vivo embriyo|IVF embriyosu, oosit
+#Püf noktaları
+-Son çözeltide süre saniyelerle ölçülür; fazlası zehirler, azı buz yapar
+-Damla hacmi çok küçük olmalı
+-Azot dışına çıkan taşıyıcı saniyeler içinde bozulur
+#Başlarken
+Değersiz ya da kod 3 embriyolarla deneyip 24 saat kültürde yeniden genişleme oranına bakın.
+=etdondur
+@Embriyo çözdürme|Embryo thawing
+>Sperma çözdürmeyle aynı değildir: önce havada, sonra suda. Süre atlanırsa zona çatlar.
+#Yaygın uygulama
+|Basamak|Değer
+|Payeti havada tutma|Yaklaşık 3-10 saniye
+|Su|Yaklaşık 30-37 °C
+|Suda süre|20-30 saniye
+|Transfere kadar|10 dakikayı geçmeyin
+Kaynaklarda küçük farklar vardır. Embriyoyu donduran merkezin yazılı talimatına uyun.
+#Kontrol sırası
+-Etiketi okuyun: donör, yöntem, evre, kod, tarih
+-Alıcı hazır ve sarı cismi işaretlenmiş olmalı; <b>önce alıcı, sonra çözdürme</b>
+-Payeti kurulayın, ucunu doğru yerden kesin
+-Kılıfı takıp soğutmadan taşıyın
+Çözdürülen embriyo yeniden dondurulmaz.
+=etdondur
+@Payet doldurma, etiketleme ve tankta saklama|Loading, labelling and storing embryos
+>Kimliği belirsiz embriyo değersizdir. Etiket, embriyodan önce hazırlanır.
+#Doldurma
+-0,25 ml payet
+-Sıvı, hava, <b>embriyolu sıvı</b>, hava, sıvı sırası: kabarcıklar embriyoyu yerinde tutar
+-Embriyonun payete girdiğini mikroskopta, girdikten sonra kabı yeniden tarayarak doğrulayın
+#Etikette
+-Ekip ya da işletme kodu, donör kimliği ve ırkı
+-Boğa kodu, dondurma tarihi
+-Evre ve kod, sayı, yöntem (doğrudan transfer işareti)
+#Tank
+-Azot düzeyi haftada bir ölçülür, yazılır
+-Kanister tank ağzının altında, birkaç saniyeyi geçmeden
+-Yer haritası: tank, kanister, bardak
+-Taşıma tankını önceden tam doldurun, dik taşıyın
+#Mevzuat
+Resmî formda istenen alanlar etiketle aynı olmalıdır.
+=etdondur
+@ET sonuçlarını kaydetme ve değerlendirme|Recording and analysing ET results
+>“Gebelik oranımız %45” tek başına bir şey söylemez. Hangi embriyo, hangi alıcı, hangi el sorusu ayrılınca iş değişir.
+#Asgari kayıt
+|Kimin|Ne
+|Donör|FSH partisi, sarı cisim sayısı, toplanan, döllenen, aktarılabilir
+|Embriyo|Evre, kod, taze ya da donmuş, yöntem
+|Alıcı|Düve ya da inek, sarı cisim tarafı, eşzamanlılık farkı
+|İşlem|Yapan, saat, zorluk derecesi
+|Sonuç|30. ve 60. gün muayenesi, doğum, buzağı
+#Oranlar
+-Döllenme: döllenen / toplanan
+-Aktarılabilirlik: aktarılabilir / toplanan
+-Gebelik: gebe / transfer
+-Kayıp: 30. günde gebe olup 60. günde olmayan
+#Yorum
+-Grupta 50’den az transfer varsa fark çoğunlukla rastlantıdır
+-Taze ve donmuşu, düve ve ineği ayrı hesaplayın
+-Ayda bir aynı tabloyla bakın; tek kötü haftaya göre protokol değiştirmeyin
+=et
+@Embriyodan biyopsi ve genomik test|Embryo biopsy and genomic testing
+>Embriyodan alınan birkaç hücreyle cinsiyet ve genomik değer, transferden önce öğrenilir.
+#Nasıl?
+-Morula ya da blastosistten mikrobıçak, iğne ya da aspirasyonla 5-10 hücre
+-DNA çoğaltılır, SNP çipiyle okunur
+-Embriyo sonuç gelene kadar dondurulur ya da kısa süre bekletilir
+#Kazanç ve bedel
+|Kazanç|Bedel
+|Yalnız en iyiler aktarılır|Gebelikte bir miktar düşme
+|Alıcı boşa kullanılmaz|Cihaz, deneyim, laboratuvar
+|Kalıtsal hastalık elenir|Bazı örneklerde sonuç çıkmaz
+#Zona açıldığı için
+Standart yıkamanın hijyen güvencesi geçmez; ticaret kurallarını önceden sorun.
+#Ne zaman anlamlı?
+Embriyo sayısı alıcı sayısından fazlaysa ve genetik farkın değeri test maliyetini karşılıyorsa.
+=biyopsi
+@Embriyo cinsiyet belirleme|Embryo sexing
+>Bugün iki yol var: cinsiyeti belirlenmiş spermayla baştan yönlendirmek ya da embriyoyu test etmek.
+#Yollar
+|Yol|Doğruluk|Not
+|Cinsiyeti belirlenmiş sperma|Yaklaşık %90|Süperovule donörde döllenme ve embriyo sayısı düşebilir
+|Biyopsi ve PCR|%95 ve üzeri|Donanım ve el becerisi ister
+|Görünüşe, gelişme hızına bakma|Güvenilmez|Kullanmayın
+#Hangisi?
+Az sayıda, çok değerli embriyoda biyopsi; geniş programda ve IVF’de cinsiyeti belirlenmiş sperma daha uygundur.
+#Kayıt
+Cinsiyet bilgisinin yöntemini de yazın: “sperma” ve “biyopsi” aynı güvenilirlikte değildir. Doğumda doğrulayıp oranı izleyin.
+=biyopsi
+@Klonlama ve gen düzenleme|Cloning and gene editing
+>Genel kültür sayfasıdır. Bugün saha programlarının parçası değildir.
+#Klonlama
+Vücut hücresinin çekirdeği, çekirdeği çıkarılmış oosite aktarılır. Verim düşüktür; gebelik kaybı, hidrops, iri ve zayıf buzağı sıktır.
+#Gen düzenleme
+DNA’nın belirli bir yeri kesilip değiştirilir. Boynuzsuzluk, sıcağa dayanıklı kısa tüy ve hastalığa direnç üzerinde çalışılmıştır.
+#Sınırlar
+-İstenmeyen yerde değişiklik ve karma hücreli doğum
+-Ülkeden ülkeye değişen izin kuralları
+-Türkiye’de genetiği değiştirilmiş hayvan üretimi izne ve biyogüvenlik mevzuatına bağlıdır; hukuki durumu güncel metinden doğrulayın
+#Islahla ilişkisi
+Bugün aynı hedeflere genomik seçim ve embriyo transferiyle daha güvenli ve ucuz gidilir.
+=embriyogel
+@Genç boğada ergenlik ve gelişim|Puberty and development of young bulls
+>Yaştan çok testis çevresi ve vücut gelişimi belirleyicidir.
+#Basamaklar
+|Dönem|Ne olur?
+|2-5 ay|LH erken yükselir; iyi beslenme testis gelişimini kalıcı etkiler
+|8-11 ay|Ergenlik: testis çevresi yaklaşık 28-30 cm
+|12-16 ay|Sperma sayısı ve biçimi olgunlaşır
+|2 yaş üzeri|Tam üretim
+#Yönetim
+-İlk altı ayda yetersiz besleme sonradan kapanmaz
+-Ergenlikten sonra aşırı enerji skrotumu yağlandırır, testis ısınır
+-Yaşıt grupta büyütme, ayak ve bacak izlemi
+#İlk sperma
+Genç boğada proksimal damlacık ve baş kusuru sıktır. Elemeden önce 4-8 hafta arayla yineleyin. [[boga|Muayene ölçütleri]]
+=bogamuayene
+@Testis ve epididim hastalıkları|Testicular and epididymal diseases
+>Testisteki ısı artışı spermaya birkaç hafta sonra yansır ve düzelmesi yaklaşık iki ay sürer.
+#Başlıcaları
+|Hastalık|Bulgu
+|Orşit|Sıcak, şiş, ağrılı; brusella, travma
+|Dejenerasyon|Yumuşak, küçülen testis; ateş, sıcak, yaşlılık
+|Hipoplazi|Doğuştan küçük; kalıtsal olabilir
+|Epididimit|Kuyrukta sert şişlik
+|Hidrosel|Sıvı, ultrasonda siyah
+|Kriptorşidizm|İnmemiş testis; damızlıkta tutulmaz
+#Yaklaşım
+-Ölçü, kıvam, ultrason ve sperma birlikte
+-<b>Şiş testiste brusella testi sonuçlanana kadar sperma kullanılmaz</b>
+-Travma ve ateşte serinletme, ağrı kesici, 60-70 gün sonra yeniden muayene
+-Kalıcı küçülmede eleme
+=bogahast
+@Penis ve prepusyum hastalıkları|Penile and preputial diseases
+>Boğa istekli ama birleşemiyorsa penisi ereksiyonda görmeden karar vermeyin.
+#Başlıcaları
+|Sorun|Bulgu
+|Penis hematomu|Aşımdan sonra skrotumun önünde ani şişlik
+|Papillom|Genç boğada siğil, kanama
+|Frenulum kalıntısı|Uç aşağı kıvrılır
+|Spiral sapma|Birleşme anında kıvrılma
+|Prepusyum sarkması, yırtığı|Dışarıda kalan şiş mukoza
+|Kıl halkası|Penis boynunda boğulma
+#Yaklaşım
+-Hematomda en az 2-3 ay cinsel dinlenme, enfeksiyon izlemi
+-Siğil ve frenulum ameliyatla düzelir; frenulum kalıtsal olabilir
+-Sarkan mukozayı yıkayın, yağlayın, sarıp askıya alın
+-Sperma alımında suni vajen ısısı ve basıncı yaralanmayı azaltır
+=bogahast,bogakusur
+@Kese bezi iltihabı (vezikülitis)|Vesicular adenitis
+>Genç ve grup halinde tutulan boğada sıktır. Boğa sağlıklı görünür, ejakülatta irin hücresi vardır.
+#Tanı
+-Makattan büyümüş, sert, lobları silinmiş ya da ağrılı bez
+-Spermada pıhtı ve lökosit
+-Ultrason, prepusyumu temizleyip alınan spermadan kültür
+#Etkenler
+Trueperella pyogenes, E. coli, streptokoklar, Histophilus; brusella ve mikoplazma dışlanmalıdır.
+#Seyir
+-Gençlerin bir bölümü kendiliğinden düzelir
+-Antibiyotik beze zor ulaşır, yineleme sıktır
+-Sperma dondurmaya uygun değildir; düzelme üst üste temiz muayenelerle kanıtlanana kadar kullanılmaz
+-Düzelmeyen boğa elenir
+=vezikul
+@Boğa kısırlığı ve cinsel isteksizlik|Bull infertility and low libido
+>Üç soruyu ayırın: istiyor mu, birleşebiliyor mu, sperması dölleyebiliyor mu?
+#Ayırma
+|Sorun|Nedenler|Test
+|İstek yok|Gençlik, yaşlılık, ağrı, aşırı kullanım, sosyal baskı|Kızgın ineğe karşı gözlem
+|Birleşemiyor|Ayak, sırt, penis|Aşımı izleme
+|Dölleyemiyor|Testis, kese bezi, ateş öyküsü|Sperma muayenesi
+|Gebelik kayboluyor|Trichomonas, Campylobacter, BVD|Kılıf yıkantısı, test
+#Boğa başına inek
+Genç boğada 10-20, olgun boğada 25-40 inek yaygın sınırdır.
+#Yaklaşım
+-Topallık ve ağrıyı önce tedavi edin
+-Son 60 günde hastalık varsa yeniden muayene tarihi verin
+-Hormon iğnesiyle istek artırmaya çalışmayın; asıl nedeni örter
+=bogamuayene
+@Boğa bakımı ve beslemesi|Bull management and nutrition
+>Amaç kilo değil, sağlam ayak ve serin testistir. Her boğa tehlikeli kabul edilir.
+#Besleme
+-Kondisyon 3 civarı; kaba yem ağırlıklı
+-İnek rasyonundaki yüksek kalsiyum yaşlı boğada omurga kireçlenmesini artırabilir
+-Çinko, selenyum, A ve E vitamini dengeli
+-Yem değişikliğini 2-3 haftaya yayın
+#Bakım
+-Yılda en az iki tırnak kesimi, kuru altlık
+-Her gün hareket alanı
+-Sıcakta gölge, duş, sabah sperma alımı
+#Güvenlik
+-Burun halkası ve iki kişi
+-Boğayla aynı bölmeye tek başına girilmez; kaçış geçidi bulunur
+-Elle büyütülmüş boğa daha az korkar, <b>daha tehlikelidir</b>
+=bogamuayene
+@Sperma alma (suni vajen, elektroejakülasyon)|Semen collection
+>Merkezlerde tercih suni vajendir: hayvan eğitilir, sperma temsilidir. Elektroejakülasyon saha muayenesi içindir.
+#Suni vajen
+|Ayar|Yaygın değer
+|İç ısı|Yaklaşık 42-45 °C
+|Basınç|Boğaya göre
+|Kaydırıcı|Girişte az, spermisit olmayan
+|Toplama kabı|Ilık, ışıktan korunmuş
+#Hazırlık
+Yalancı atlama ve bekletme, ejakülattaki sperm sayısını artırır. Prepusyum kılları kısa, çevre temiz olmalı.
+#Sıklık
+Haftada 2-3 gün, günde 1-2 ejakülat yaygındır.
+#Elektroejakülasyon
+Makat probu ile düşük akımdan başlanır. Ağrı ve stres verir; bazı ülkelerde sınırlıdır. Hacim artar, yoğunluk düşer; sonuç buna göre yorumlanır.
+#Güvenlik
+Sabitlenmiş atlama bölmesi, deneyimli iki kişi, kaymaz zemin.
+=bogamuayene,spermdondur
+@Sulandırma ve dondurma|Semen extension and freezing
+>Dondurma spermlerin kabaca yarısını öldürür. İş, kalanların yeterli ve eşit olmasını sağlamaktır.
+#Akış
+|Basamak|Amaç
+|İlk değerlendirme|Hacim, yoğunluk, hareket
+|İlk sulandırma, aynı ısıda|Isı ve ozmotik şoku önleme
+|4 °C’ye yavaş soğutma|Soğuk şokunu önleme
+|Dengeleme, birkaç saat|Gliserolün etkisi
+|Payetleme|0,25 ml, baskılı etiket
+|Azot buharı, sonra sıvı azot|Buz kristalini denetleme
+|Çözdürme testi|Yayına çıkma kararı
+#Sulandırıcı
+Yumurta sarısı, süt ya da bitkisel lesitin; gliserol; şeker; tampon; antibiyotik.
+#Doz
+Konvansiyonelde payet başına çoğunlukla 15-20 milyon, cinsiyeti belirlenmişte 2-4 milyon. Boğalar arasında gereken sayı değişir.
+=spermdondur
+@Bilgisayarlı analiz (CASA) ve kalite denetimi|CASA and semen quality control
+>Cihaz göz yanılgısını azaltır, ama ayarı ve örneği kötüyse hatayı virgülden sonraki basamakla verir.
+#Ölçülenler
+|Ölçüm|Anlamı
+|Toplam ve ileri hareket|Canlılık ve yön
+|VAP, VCL, VSL|Hız türleri
+|Yoğunluk|Payet sayısı hesabı
+|Akış sitometrisi|Zar, akrozom, DNA bütünlüğü
+#Ayar
+-37 °C ısıtmalı tabla, sabit derinlikli lam
+-En az 5 alan, birkaç yüz sperm
+-Aynı ayarla aynı laboratuvar; farklı cihaz sonuçları karşılaştırılmaz
+#Çözdürme sonrası yaygın kabul sınırı
+İleri hareket en az %30-40; merkezin kendi standardı geçerlidir.
+#Hijyen
+Her partide bakteri yükü, belirli aralıkla virüs testleri.
+#Sınırı
+Tek ölçüm döl verimini öngörmez; birkaç testin birlikte kullanımı daha iyidir.
+=spermdondur
+@Cinsiyet ayırma teknolojisi|Sperm sexing technology
+>X taşıyan sperm yaklaşık %4 daha fazla DNA içerir. Boya bu farkı ışıltıya çevirir, cihaz tek tek ayırır.
+#Akış
+-Spermler DNA’ya bağlanan floresan boyayla işaretlenir
+-Lazerden geçerken ışıma ölçülür
+-Damlalar elektrik yüküyle X, Y ve belirsiz olarak ayrılır
+-Az sayıda sperm payetlenir ve dondurulur
+#Neden gebelik düşer?
+-Doz düşüktür
+-Boya, lazer ve basınç ömrü kısaltır; döllenme süresi daha kısadır
+#Sahada sonucu
+-Önce düve, sonra iyi durumdaki genç inek
+-Kızgınlık başlangıcından biraz daha geç tohumlama
+-Çözdürme ve süre hatasına tolerans yoktur
+Seçim ve zamanlama için [[cinsiyetli|cinsiyeti belirlenmiş sperma]].
+=teagasc
+@Sperma istasyonu kuruluşu ve boğa karantinası|Semen station and bull quarantine
+>İstasyonun değeri boğadan önce sağlık güvencesidir: bir enfekte boğa binlerce ineğe ulaşır.
+#Bölümler
+-Karantina ahırı: ana ahırdan, ekipten ve aletten ayrı
+-Yerleşik boğa ahırı
+-Sperma alma alanı
+-Laboratuvar: kirli ve temiz akış ayrı
+-Depo ve sevk; ayrı ziyaretçi girişi
+#Boğanın yolu
+|Aşama|İş
+|Kaynakta|Sürü durumu ve ön testler
+|Karantina, en az 28 gün|Testlerin yinelenmesi
+|Yerleşik sürü|Düzenli yıllık testler
+|Sperma|Belirli süre bekletme, parti kaydı
+#Aranan başlıca hastalıklar
+Brusella, tüberküloz, BVD (kalıcı enfekte ve testiste kalan virüs), IBR, löykoz, Trichomonas, Campylobacter, şap.
+#Mevzuat
+Türkiye’de sperma üretimi tebliğ ve çalışma iznine bağlıdır. Plan çizilmeden önce güncel tebliğin ekleri okunmalıdır.
+=spermteblig
+@Rahim tembelliği (uterus atonisi)|Uterine inertia
+>Serviks açık, yavru doğru, ama rahim itmiyor.
+#İki tür
+|Tür|Neden
+|Birincil|Hipokalsemi, aşırı gerilme (ikiz, hidrops), yaşlılık
+|İkincil|Uzun süren güç doğumun yorgunluğu
+#Yaklaşım
+-Önce [[hipokalsemi|hipokalsemiyi]] düşünün ve tedavi edin
+-Yavru düzgünse çekerek yardım
+-Oksitosin yalnız serviks tam açık ve engel yokken
+-Yavru çıkamayacak büyüklükteyse çekmeyi sürdürmeyin: sezaryen
+#Ardından
+Sonun atılamaması, kanama ve prolapsus riski yüksektir; ayağa kalkana kadar izleyin.
+=dogum
+@Yavru büyüklüğü uyumsuzluğu|Fetopelvic disproportion
+>Düvede güç doğumun başlıca nedenidir. Duruş düzgündür, yavru sığmaz.
+#Karar testi
+|Geliş|Çekmeyle doğabilir
+|Önden|Baş ve iki ön ayak leğene giriyor, iki kişinin gücüyle omuz ilerliyor
+|Arkadan|Kalça leğene giriyor, topuklar görünüyor
+Giremiyorsa sezaryene geçin; güç artırmak çözüm değildir.
+#Doğru çekme
+-Bol kaydırıcı, zincir bileğin üstünde iki noktadan
+-Ayakları sırayla, ineğin ıkınmasıyla
+-Baş çıkana kadar yatay, sonra aşağı
+#Önleme
+-Düvede kolay doğum değerli boğa
+-Tohumlamada yeterli ağırlık; doğumda kondisyon 3-3,25
+-IVF embriyosu taşıyan alıcıyı işaretleyin: yavru iri olabilir
+=dogum
+@Serviksin açılmaması|Failure of cervical dilation
+>Önce sorun: gerçekten doğum başladı mı? Erken müdahale en sık yapılan hatadır.
+#Ayırma
+|Durum|Bulgu
+|Birinci evre sürüyor|Serviks yumuşak, giderek açılıyor; 1-2 saat sonra yeniden bakın
+|Hipokalsemi|Rahim gevşek, inek dalgın
+|Rahim dönmesi|Vajina kıvrımları burgu
+|Nedbe|Sert, açılmayan halka
+|Erken doğum, yavru atma|Bağlar gevşememiş
+#Yaklaşım
+-Kalsiyum gerekiyorsa verin
+-Elle nazik genişletme yalnız yumuşak servikste
+-Zorla çekme serviks yırtığı ve öldürücü kanama yapar
+-Yavru canlı ve ilerleme yoksa sezaryen
+=dogum
+@Doğumun başlatılması|Induction of parturition
+>Gebelik günü kesin değilse yapılmaz. Kazanç kadar sonun atılamaması da beklenir.
+#Ne zaman?
+-İri yavru beklenen uzamış gebelik
+-İneğin hayatını tehdit eden hastalık, hidrops, vajina prolapsusu
+-Değerli embriyo gebeliğinde planlı doğum
+#Zamanlama
+Yavru, normal süreden yaklaşık iki haftadan fazla önce alınırsa akciğeri olgun değildir.
+#Yöntem
+Kortizon, prostaglandin ya da ikisi birlikte; doğum çoğunlukla 24-72 saat içinde başlar. İlaç, doz ve arınma hekim ve prospektüs kararıdır.
+#Hazırlık
+-O saatlerde ekip bulunmalı
+-Ağız sütü azalabilir: dondurulmuş yedek hazır
+-Sonun atılamaması için izlem planı
+-Kortizon enfeksiyonlu hayvanda sakıncalıdır
+=uzamis,dogum
+@Perine ve vajina yırtıkları|Perineal and vaginal lacerations
+>Acele ve kuru çekmenin sonucudur. Derinliği ilk gün belirleyin.
+#Dereceler
+|Derece|Doku|Yaklaşım
+|1|Mukoza ve deri|Temizlik, çoğu kendiliğinden
+|2|Kas da yırtık|Erken dikiş
+|3|Makat ile vajina birleşmiş|İyileşme sonrası planlı ameliyat, 4-8 hafta
+#Hemen bakın
+-Yırtık karın boşluğuna açılıyor mu? Parmakla bağırsak ya da serbest boşluk hissi acildir
+-Atardamar kanaması: pens, bağlama ya da baskı
+#Bakım
+Ağrı kesici, geniş yaralarda antibiyotik, yumuşak dışkı. Yara iyileşmeden tohumlama yapılmaz.
+#Önleme
+Kaydırıcı, zaman tanıma, gerekirse epizyotomi.
+=vajinit
+@Doğum sonrası kanama|Postpartum hemorrhage
+>Vulvadan taze kan gelmeyebilir: karın içine ya da leğen çevresine kanayan inek sessizce solar.
+#Nerede?
+|Kaynak|İpucu
+|Vajina atardamarı|Parlak kırmızı, fışkıran
+|Rahim duvarı, karunkül|Pıhtılı, koyu
+|Geniş bağ damarı|Dışarı kan yok; solukluk, hızlı nabız
+#İlk iş
+-Vajinayı elle yoklayın, kanayan damarı bulup <b>pensle tutun</b>; pens 24-48 saat kalabilir
+-Rahim kanamasında oksitosin ve kalsiyum kararı
+-Hayvanı sakin ve ayakta tutun
+-Mukoza beyaz, nabız 100’ün üzerindeyse sıvı ve [[babezyoz|kan nakli]] değerlendirmesi
+#Yapmayın
+Körlemesine bol tampon ve yıkama; pıhtıyı söker.
+=dogum
