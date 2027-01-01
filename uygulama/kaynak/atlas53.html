@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Sığır Üremesi Atlası</title>
+<meta name="claude:search" content="Türkçe görsel sığır üremesi atlası. Yumurtalık, kızgınlık, embriyo evreleri ve kaliteleri, gebelik, doğum, sperma ve üreme teknikleri çizimlerle anlatılır. Telefonda uygulama gibi kullanılır: konuya dokun, çizimi ve açıklamayı oku, gerçek fotoğrafın sayfasına geç. Bovine reproduction visual guide.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0d13);--ink:light-dark(#2a0f18,#fbe9ea);--dim:light-dark(#6f4a55,#d3aab2);--band:light-dark(#6d1a36,#4d1026);--pink:light-dark(#f9dfe0,#3a1a25);--acc:light-dark(#08717a,#5fd0d6);--line:light-dark(#ecc9cd,#5a2d3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}button,input{font:inherit;color:inherit}button,a{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}[hidden]{display:none!important}
+svg{display:block;width:100%;height:auto}svg text{font:600 7px Figtree,system-ui,sans-serif;fill:#3a1420}svg .w{fill:#fff}
+.in{max-width:1000px;margin:auto;padding-inline:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--band);color:#fff;padding-block:22px 18px}
+header h1{font-size:clamp(32px,8vw,48px);line-height:1.05;font-weight:800;text-wrap:balance}
+#strip{display:flex;gap:8px;margin:16px 0;overflow-x:auto;scrollbar-width:none}
+#strip a{flex:1 0 74px;color:#fff;text-decoration:none;font-size:13px;text-align:center;line-height:1.25}
+#strip svg{border-radius:50%;aspect-ratio:1;margin-bottom:5px}
+#q{width:100%;height:48px;border:0;border-radius:12px;padding:0 16px;background:#fff;color:#2a0f18;font-size:17px}#q::placeholder{color:#6f4a55}
+#cats{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+#cats div{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+#cats button{flex:none;height:44px;padding:0 16px;border-radius:22px;border:0;background:var(--pink);font-weight:600;cursor:pointer}
+#cats button[aria-pressed=true]{background:var(--band);color:#fff}
+h2{font-size:23px;line-height:1.2;font-weight:800;margin:26px 0 12px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 12px}
+.g a{color:inherit;text-decoration:none;font-weight:600;line-height:1.3;font-size:16px}
+.g svg,#fig svg{border-radius:12px}.g svg{margin-bottom:7px}.g svg .l{display:none}
+#none{padding:40px 0}
+#bar{position:sticky;top:0;z-index:2;background:var(--band);color:#fff}#bar .in{display:flex;align-items:center;gap:12px;height:56px}
+#bar a{color:#fff;text-decoration:none;font-weight:600;padding:10px 0}#bar span{margin-left:auto;font-size:15px}
+#one{padding-block:16px 32px;max-width:720px}#one h1{font-size:32px;line-height:1.1;font-weight:800;margin-top:18px}
+#en{color:var(--dim);margin-bottom:12px}#tx p{margin-bottom:12px}
+#tip{background:var(--pink);border-radius:12px;padding:14px 16px;margin:6px 0 16px}
+#real{display:block;background:var(--acc);color:light-dark(#fff,#10262a);text-align:center;font-weight:600;text-decoration:none;border-radius:12px;padding:13px}
+#src{font-size:14px;color:var(--dim);margin-top:10px}
+nav{display:flex;gap:10px;margin-top:22px}nav a{flex:1;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:inherit;text-decoration:none;font-weight:600;line-height:1.3}nav a:last-child{text-align:right}nav small{display:block;font-weight:400;color:var(--dim);font-size:14px}
+footer{margin-top:36px;background:var(--pink);padding-block:20px 30px;font-size:15px}footer p+p{margin-top:8px}footer a{color:var(--acc)}
+</style></head><body>
+<div id="home">
+<header><div class="in"><h1>Sığır Üremesi Atlası</h1><div id="strip"></div><input id="q" type="search" placeholder="Ara: morula, kist, ultrason…" aria-label="Atlasta ara"></div></header>
+<div id="cats"><div class="in"></div></div>
+<main class="in"><div id="list"></div><p id="none" hidden>Bu kelimeyle konu bulunamadı. Daha kısa bir kelime deneyin.</p></main>
+<footer><div class="in"><p>Görseller bu atlas için yapılmış şematik çizimlerdir; ölçekli değildir. Gerçek fotoğraflar her konudaki düğmeyle Florida Üniversitesi’nin VISGAR sitesinde açılır.</p><p>Çizimler öğrenmek içindir. Teşhis ve tedavi kararını muayeneye göre verin.</p></div></footer>
+</div>
+<div id="view" hidden><div id="bar"><div class="in"><a href="#atlas">‹ Atlas</a><span id="where"></span></div></div>
+<article id="one" class="in"><div id="fig"></div><h1 id="ti"></h1><p id="en" lang="en"></p><div id="tx"></div><p id="tip"></p><a id="real" target="_blank" rel="noopener">Gerçek fotoğrafları aç (VISGAR)</a><p id="src"></p><nav id="nx"></nav></article></div>
+<script>{
+const V='https://visgar.vetmed.ufl.edu/en_bovrep/',url=s=>V+s+'/'+s+'.html';
+/* ---- çizim yardımcıları ---- */
+const S=(b,bg='#f9dfe0',t='')=>`<svg viewBox="0 0 200 150" role="img" aria-label="${t}"><rect width="200" height="150" fill="${bg}"/>${b}</svg>`;
+const c=(x,y,r,f,s='none',w=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+const e=(x,y,a,b,f,s='none',w=1,r=0)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" stroke="${s}" stroke-width="${w}" transform="rotate(${r} ${x} ${y})"/>`;
+const p=(d,s,w=2,f='none')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const T=(x,y,t,a='start',k='')=>`<text class="l ${k}" x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
+const L=(x1,y1,x2,y2,s='#3a1420')=>`<path class="l" d="M${x1} ${y1}L${x2} ${y2}" stroke="${s}" stroke-width=".7" fill="none"/>`;
+const pack=(n,k,r,X,Y,f,s)=>{let o='';for(let i=n-1;i>=0;i--){const a=i*2.4+.6,d=k*Math.sqrt(i+.5);o+=c((X+d*Math.cos(a)).toFixed(1),(Y+d*Math.sin(a)).toFixed(1),r,f,s,1.1)}return o};
+/* ---- embriyo ---- */
+const F='#c99a6b',D='#7d5332',MB='#dfe9e6',Z='#fdfaf3',ZS='#8b9a95';
+const zona=(r=52,w=7)=>c(100,75,r,Z,ZS,1)+c(100,75,r-w,'#eef3f0',ZS,.8);
+const blob=(r,f=F)=>{let o='';for(let i=0;i<14;i++){const a=i*Math.PI/7;o+=c((100+r*Math.cos(a)).toFixed(1),(75+r*Math.sin(a)).toFixed(1),8,f,D,1)}return o+c(100,75,r+3,f)+[[-14,-10],[10,-16],[16,8],[-6,14],[-20,8],[2,0]].map(([x,y])=>p(`M${100+x-5} ${75+y}q5 -6 10 0`,D,.8)).join('')};
+const blast=(R,w,X=100,Y=75)=>c(X,Y,R,'#f7ead8',D,w)+p(`M${X-R*.93} ${Y+R*.3}A${R} ${R} 0 0 0 ${X+R*.1} ${Y+R*.97}Q${X-R*.1} ${Y+R*.25} ${X-R*.93} ${Y+R*.3}Z`,D,1,F);
+const E={
+ufo:()=>zona()+c(100,75,36,F,D,1.4)+T(100,143,'Tek hücre, düz ve pürüzsüz kenar','middle'),
+c2:()=>zona()+c(82,75,20,F,D,1.2)+c(119,75,20,F,D,1.2),
+c4:()=>zona()+c(84,62,17,F,D)+c(117,63,17,F,D)+c(86,92,17,F,D)+c(116,92,17,F,D),
+c8:()=>zona()+pack(8,11,13,100,75,F,D),
+em:()=>zona()+pack(24,6.4,8.5,100,75,F,D)+T(100,143,'Hücreler tek tek seçilir','middle'),
+m:()=>zona()+blob(26)+T(100,143,'Sıkışmış kitle, dalgalı kenar','middle'),
+eb:()=>zona()+c(100,75,42,F,D,1.2)+[[-22,-12],[-10,20],[14,24],[-26,10],[-4,-2]].map(([x,y])=>p(`M${95+x} ${75+y}q5 -6 10 0`,D,.8)).join('')+c(115,62,17,'#fbf3e6',D,1)+L(125,55,152,36)+T(154,35,'Boşluk'),
+b:()=>zona()+blast(43,4)+L(124,60,156,36)+T(158,35,'Boşluk')+L(80,98,44,128)+T(42,134,'İç hücre kitlesi','middle'),
+xb:()=>zona(62,3)+blast(57,2.6)+L(158,55,172,40)+T(150,34,'İnce zona')+L(76,108,40,132)+T(38,139,'İç hücre kitlesi','middle'),
+hb:()=>p('M112 30A46 46 0 1 0 112 120',ZS,7)+p('M112 30A46 46 0 1 0 112 120',Z,5)+blast(38,2.6,90,75)+c(138,75,24,'#f7ead8',D,2.6)+`<rect x="112" y="60" width="12" height="30" fill="#f7ead8"/>`+T(140,112,'Zonadan çıkıyor','middle'),
+hx:()=>blast(56,3)+T(100,143,'Zona yok','middle'),
+q1:()=>zona()+blob(27)+T(100,143,'Simetrik, sağlam kitle','middle'),
+q2:()=>zona()+blob(19)+c(66,58,6,'#a8795a',D)+c(133,62,7,'#a8795a',D)+c(128,98,6,'#a8795a',D)+T(100,143,'Birkaç hücre kitle dışında','middle'),
+q3:()=>zona()+pack(13,9.5,7,100,76,'#8d6044','#4a2c18')+c(90,68,15,F,D)+T(100,143,'Sağlam kısım küçük, çok sayıda ölü hücre','middle'),
+q4:()=>zona()+pack(30,6.6,4,100,77,'#5a3a28','#2e1a10')+T(100,143,'Dağılmış, koyu, granüllü','middle')};
+const emb=k=>S(E[k](),MB,'Embriyo çizimi');
+/* ---- yumurtalık ---- */
+const ov=b=>S(e(100,75,66,46,'#f3c9bd','#a4554f',2)+b,'#fbe9e6','Yumurtalık çizimi');
+const fol=(x,y,r)=>c(x,y,r,'#cfe3ec','#5d8394',1.4)+e(x-r*.3,y-r*.35,r*.25,r*.15,'#fff');
+const sm=fol(62,60,5)+fol(70,92,4)+fol(84,104,4);
+const cl=(x,y,r,f,s)=>c(x,y,r,f,s,1.6)+e(x+r*.3,y-r,r*.42,r*.3,f,s,1.4)+p(`M${x-r*.5} ${y}q${r*.5} -${r*.5} ${r} 0M${x-r*.3} ${y+r*.45}q${r*.3} -${r*.3} ${r*.7} 0`,s,1);
+/* ---- genital kanal ---- */
+const tract=(x='',lab=1)=>S(['','translate(200 0) scale(-1 1)'].map(t=>`<g transform="${t}">`+p('M98 72C84 44 50 34 34 52C22 68 36 84 48 74','#a4554f',17)+p('M98 72C84 44 50 34 34 52C22 68 36 84 48 74','#efaeA6',14)+p('M48 74C58 66 62 80 54 86S36 92 34 98','#a4554f',2.4)+e(28,104,11,8,'#f7d8ae','#a4554f',1.4)+'</g>').join('')+`<path d="M88 68h24v20h-24z" fill="#efaea6"/><rect x="86" y="86" width="28" height="30" rx="5" fill="#d98880" stroke="#a4554f"/>`+p('M88 93h24M88 100h24M88 107h24','#a4554f',1.4)+p('M90 116L84 150H116L110 116','#a4554f',1.5,'#f6c8c2')+x+(lab?T(60,26,'Uterus boynuzu','middle')+T(26,121,'Yumurtalık','middle')+T(122,103,'Serviks')+T(122,140,'Vajina')+L(54,87,58,126)+T(58,133,'Yumurta kanalı','middle'):''),'#fdeeed','Genital kanal çizimi');
+/* ---- ultrason ---- */
+const us=(d,mm,b)=>S(`<path d="M70 4H130L190 142Q100 158 10 142Z" fill="#5b5f63"/>`+[[60,40],[140,48],[42,110],[160,112],[96,22],[120,134],[70,132]].map(([x,y])=>e(x,y,16,4,'#74797e')).join('')+e(100,82,52,35,'#0b0d0f','#9aa0a5',2)+b+T(8,14,d,'start','w')+(mm?p('M14 128v8M14 132h'+mm*.9+'m0 -4v8','#fff',1)+T(18+mm*.9,135,mm+' mm','start','w'):''),'#15181a','Ultrason görüntüsünün şeması');
+const fet=(s,g='#d5d9dc')=>`<g transform="translate(100 84) scale(${s})">`+e(6,0,17,9,g)+c(-13,-7,8.5,g)+p('M0 7l-3 8M17 6l3 8',g,3.4)+c(-2,0,2,'#222')+'</g>';
+/* ---- doğum ---- */
+const calf=k=>{const H='#6b4a3a',B='#8a6350',leg=(d)=>p(d,'#3e2a20',9)+p(d,B,7);
+let o=p('M150 46H200V112H150C150 130 110 140 74 136C24 130 8 104 10 74C12 36 50 16 92 18C128 20 148 34 150 46Z','#a4554f',2,'#f6c8c2')+p('M150 40Q162 32 176 38M150 118Q162 126 176 120','#e9dcc0',8);
+const body=e(78,80,48,27,B,H,1.5),head=(x,y,r=0)=>e(x,y,20,12,B,H,1.5,r)+e(x-12,y-11,8,4,B,H,1,30)+c(x+3,y-3,1.8,'#1c100b');
+const hind=leg('M44 98L66 112L44 122');
+if(k=='n')o+=hind+leg('M110 92H188')+leg('M112 102H182')+body+head(142,74);
+if(k=='p')o+=leg('M104 76H188')+leg('M106 92H182')+body+head(32,58,-30)+p('M122 66Q140 56 152 62',H,3);
+if(k=='k')o+=hind+leg('M110 92H188')+leg('M108 100L138 112L112 120')+body+head(142,74);
+if(k=='h')o+=hind+leg('M110 92H188')+leg('M112 102H182')+body+p('M114 72Q128 50 104 46',H,16)+p('M114 72Q128 50 104 46',B,13)+`<g transform="translate(178 0) scale(-1 1)">${head(90,46)}</g>`;
+if(k=='b')o+=leg('M112 98L70 116L36 118')+leg('M108 94L66 108L34 108')+body+c(122,80,22,B,H,1.5)+c(118,80,21,B)+head(32,58,-30)+p('M142 70Q154 72 154 88',H,3);
+return S(o,'#fdeeed','Buzağı geliş çizimi')};
+/* ---- sperm ---- */
+const sp=(k)=>{const h='#3c5f9e',o={
+ok:e(50,75,18,10,h)+p('M68 75h26',h,4)+p('M94 75q16 -16 32 0t32 0t26 0',h,1.8)+T(50,98,'Baş','middle')+T(82,98,'Orta parça','middle')+T(144,98,'Kuyruk','middle'),
+bas:e(50,75,18,6,h)+p('M68 75h26',h,4)+p('M94 75q16 -16 32 0t32 0t26 0',h,1.8)+T(50,98,'Dar baş','middle'),
+pd:e(50,75,18,10,h)+p('M68 75h26',h,4)+c(74,75,6.5,'#e0115f')+p('M94 75q16 -16 32 0t32 0t26 0',h,1.8)+L(74,84,74,98)+T(74,106,'Damlacık başın dibinde','middle'),
+dd:e(50,75,18,10,h)+p('M68 75h26',h,4)+c(94,75,6.5,'#e0115f')+p('M98 75q16 -16 32 0t32 0t22 0',h,1.8)+L(94,84,94,98)+T(94,106,'Damlacık orta parçanın sonunda','middle'),
+kv:e(60,75,18,10,h)+p('M78 75h24',h,4)+p('M102 75c26 0 26 30 4 28s-16 -22 0 -20s12 12 4 12',h,1.8)+T(112,122,'Kıvrılmış kuyruk','middle'),
+ay:e(56,62,18,10,h)+p('M84 92h26',h,4)+p('M110 92q12 -14 26 0t26 0',h,1.8)+T(56,86,'Ayrı baş','middle')};return S(o[k],'#e6ecf6','Sperm çizimi')};
+/* ---- grafikler ---- */
+const X=d=>18+d*7.9;
+const cycle=()=>S(p(`M${X(0)} 118C${X(4)} 116 ${X(5)} 60 ${X(10)} 42S${X(16)} 40 ${X(17)} 50S${X(18)} 114 ${X(21)} 118`,'#b5541c',3)+[[1,5,10],[10,16,21]].map(([a,m,z],i)=>p(`M${X(a)} 118Q${X(m)} ${i?50:66} ${X(z)} ${i?74:118}`,'#08717a',2.2)).join('')+p('M18 120H186','#3a1420',1)+[0,7,14,21].map(d=>T(X(d),131,d+'. gün','middle')).join('')+T(X(13),32,'Progesteron','middle')+T(X(4.5),80,'1. dalga','middle')+T(X(13.6),84,'2. dalga','middle')+T(100,144,'0 = kızgınlık günü','middle'),'#fdeeed','Kızgınlık döngüsü grafiği');
+const timing=()=>S([['#e0115f',0,12,'Kızgınlık'],['#08717a',12,18,'Tohumlama için uygun aralık'],['#6d1a36',24,30,'Ovulasyon']].map(([f,a,b,t],i)=>`<rect x="${16+a*5.5}" y="${26+i*32}" width="${(b-a)*5.5}" height="14" rx="3" fill="${f}"/>`+T(i==2?178:16+a*5.5,22+i*32,t,i==2?'end':'start')).join('')+p('M16 118H181','#3a1420',1)+[0,6,12,18,24,30].map(h=>T(16+h*5.5,129,h,'middle')).join('')+T(100,143,'Kızgınlık başından sonra saat','middle'),'#fdeeed','Tohumlama zamanı çizelgesi');
+const crl=()=>{const a=[[28,9],[31,11],[33,13],[35,16],[42,26],[45,29],[49,36],[54,48]];return S(a.map(([d,m],i)=>`<rect x="${14+i*22.4}" y="${124-m*2}" width="15" height="${m*2}" rx="2" fill="#08717a"/>`+T(21.5+i*22.4,120-m*2,m,'middle')+T(21.5+i*22.4,133,d,'middle')).join('')+T(14,16,'Boy (mm)')+T(100,145,'Gebelik günü','middle'),'#fdeeed','Embriyo boyu grafiği')};
+const invo=()=>S([[0,46,'12 saat'],[1,36,'5. gün'],[2,28,'9. gün'],[3,22,'14. gün'],[4,15,'30. gün']].map(([i,r,t])=>{const x=[30,78,117,150,180][i];return e(x,76,r*.6,r,'#efaea6','#a4554f',1.5)+e(x,76,r*.2,r*.5,'#8c2b33')+T(x,138,t,'middle')}).join(''),'#fdeeed','Uterusun küçülmesi');
+const plac=()=>{let v='';for(let i=0;i<9;i++){const a=Math.PI*(1.1+i*.1),x=100+40*Math.cos(a),y=104+40*Math.sin(a);v+=p(`M${(100+54*Math.cos(a)).toFixed(1)} ${(104+54*Math.sin(a)).toFixed(1)}L${(100+32*Math.cos(a)).toFixed(1)} ${(104+32*Math.sin(a)).toFixed(1)}`,'#8c2b33',4)}
+return S(`<rect y="104" width="200" height="46" fill="#d98880"/>`+p('M0 70Q40 66 50 76M200 70Q160 66 150 76','#8c2b33',3)+p('M42 104A58 58 0 0 1 158 104Z','#8c2b33',1.5,'#c04a52')+p('M54 104A46 46 0 0 1 146 104Z','#a4554f',1,'#f0b7a8')+v+T(100,97,'Karunkül (anne)','middle')+L(122,52,136,34)+T(132,30,'Kotiledon (yavru)')+T(100,130,'Uterus duvarı','middle','w')+T(8,62,'Yavru zarı'),'#fdeeed','Plasentom kesiti')};
+const mount=()=>{const cow=(x,y,f,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r})">`+p('M-24 8V38M-16 10V38M18 10V38M25 8V38',f,5)+`<rect x="-31" y="-14" width="62" height="28" rx="11" fill="${f}"/>`+p('M28 -6L44 -14',f,12)+e(50,-12,11,7,f,'none',1,18)+p('M-30 -8Q-38 4 -35 20',f,2.4)+'</g>';
+return S(`<rect y="128" width="200" height="22" fill="#9bb36a"/>`+`<g>${cow(70,70,'#8a6350',-34)}</g>`+cow(122,92,'#2f2a2c')+e(118,86,12,7,'#fff')+T(192,62,'Duran inek kızgındır','end'),'#dcebf2','Atlamaya duran inek')};
+const petri=()=>S(e(100,80,82,50,'#fff','#7f9aa0',2)+e(100,77,74,43,'#f6d7dd','#c9a3ab',1)+[[60,70],[86,58],[118,64],[142,82],[104,92],[72,96]].map(([x,y],i)=>c(x,y,10,'#f3e2b8','#a98c4e',1.2)+c(x,y,5,F,D,1)).join('')+T(100,143,'Kumulus hücreleriyle çevrili oositler','middle'),MB,'IVF kabı');
+const opu=()=>S(`<path d="M70 0H130L196 150H4Z" fill="#4d5256"/>`+e(100,88,54,38,'#7b8186')+c(80,80,12,'#0b0d0f')+c(112,72,9,'#0b0d0f')+c(108,102,14,'#0b0d0f')+c(136,92,8,'#0b0d0f')+p('M150 4L109 99','#fff',1.6)+L(140,28,160,22,'#fff')+T(158,20,'İğne','start','w')+T(56,134,'Foliküller siyah görünür','start','w'),'#15181a','OPU şeması');
+const ET7='embriyo evresi';
+/* ---- içerik: [id, başlık, İngilizce, çizim, metin, sahada, sayfa, okundu mu] ---- */
+const iv='in-vivo-embryos',ob='ovaries';
+const A=[
+['Organlar',[
+['genital-kanal','Dişi genital kanalı','Female reproductive tract',()=>tract(),'Dıştan içe sırasıyla vajina, serviks, kısa uterus gövdesi, iki boynuz, yumurta kanalları ve yumurtalıklar yer alır. Döllenme yumurta kanalında olur. Embriyo 4-5. günlerde uterusa iner.','Muayenede önce serviksi bulun, sonra boynuzların simetrisine, en son yumurtalıklara bakın.','uterus',0],
+['serviks','Serviks','Cervix',()=>S(`<rect x="20" y="36" width="160" height="78" rx="16" fill="#d98880" stroke="#a4554f" stroke-width="2"/>`+p('M20 75H180','#fdeeed',8)+[50,84,118,152].map(x=>p(`M${x} 44Q${x+13} 62 ${x} 71M${x} 106Q${x+13} 88 ${x} 79`,'#8c2b33',5)).join('')+T(100,130,'Kıvrımlı halkalar','middle')+T(22,28,'Vajina tarafı')+T(178,28,'Uterus tarafı','end'),'#fdeeed','Serviks kesiti'),'Sert, halkalı bir geçittir. Halkalar pipetin yolunu keser. Kızgınlıkta gevşer ve akışkan mukus salgılar; gebelikte koyu bir tıkaçla kapanır.','Pipeti zorlamayın. Serviksi elinizle pipetin üzerine geçirin. Gebelik şüphesinde serviksten geçmeyin.','cervix',0]]],
+['Yumurtalık',[
+['folikul','Dominant folikül','Dominant follicle',()=>ov(sm+fol(122,64,21)),'İçi sıvı dolu, ince duvarlı, gergin bir kesedir. Kızgınlık günü normal çapı 15-20 mm’dir. Döngünün büyük bölümünde korpus luteumla birlikte de bulunur.','Elle dalgalanan bir kabarcık gibi gelir. Ultrasonda düzgün kenarlı ve siyahtır.',ob,1],
+['korpus-hemorajikum','Korpus hemorajikum','Corpus hemorrhagicum',()=>ov(sm+c(124,62,13,'#8c1f2c','#5a0f1a',1.5)+e(128,50,5,4,'#b23345','#5a0f1a')),'Ovulasyondan sonra, döngünün 2-4. günlerinde görülen yumuşak ve kanlı yapıdır. Korpus luteumun başlangıcıdır.','Yumuşaktır, kolay atlanır. Bu dönemde prostaglandin beklenen cevabı vermez.',ob,1],
+['korpus-luteum','Korpus luteum','Corpus luteum (CL)',()=>ov(sm+cl(118,70,25,'#eda13b','#a65f14')),'Progesteron üreten sarı cisimdir. 6-7. günlerde gelişir, 16. güne kadar olgun kalır. 6. günden itibaren prostaglandine duyarlı hale gelmeye başlar.','Embriyo transferinde alıcıda önce CL aranır ve embriyo CL’nin olduğu taraftaki boynuza bırakılır.',ob,1],
+['kaviteli-cl','Boşluklu korpus luteum','Cavitary CL',()=>ov(sm+cl(118,70,27,'#eda13b','#a65f14')+c(117,71,12,'#cfe3ec','#a65f14')),'Ortasında sıvı dolu boşluk olan normal bir korpus luteumdur. Progesteronu normal düzeyde üretir; kist değildir.','Alıcıyı yalnızca bu boşluk yüzünden elemeyin.',ob,1],
+['gerileyen-cl','Gerileyen korpus luteum','Regressing CL',()=>ov(sm+cl(128,58,12,'#c98a4a','#7d4d1c')+fol(86,64,19)),'20. gün civarında CL küçülür ve aktif CL’ye göre daha sert hissedilir. Yanında yeni ovulasyon folikülü büyür. Sonunda geriye sert bir iz, korpus albikans kalır.','Küçük ve sert CL ile büyük folikül bir aradaysa inek kızgınlığa yaklaşmış olabilir.',ob,1],
+['inaktif','İnaktif yumurtalık','Inactive ovary',()=>S(e(100,75,42,29,'#f3c9bd','#a4554f',2)+fol(84,68,3.5)+fol(104,84,3)+fol(116,66,3.5)+T(100,128,'Yaklaşık 20 x 15 x 15 mm','middle'),'#fbe9e6','İnaktif yumurtalık'),'Anöstrustaki yumurtalık küçük ve düzdür; üzerinde CL ya da büyük folikül yoktur. Ölçüsü yaklaşık 20 x 15 x 15 mm’dir.','Tek muayeneyle karar vermeyin; 7-10 gün sonra tekrar bakın. Enerji açığını ve kondisyonu da değerlendirin.',ob,1],
+['folikul-kisti','Folikül kisti','Follicular cyst',()=>ov(fol(100,72,38)),'Ovulasyona gitmeyen, kalıcı ve ince duvarlı büyük yapıdır. Yaygın ölçüt: CL yokken yaklaşık 20-25 mm’nin üzerinde olması ve tekrar muayenede sürmesi.','Tek ölçümle kist demeyin. Normal ovulasyon folikülü de 20 mm’ye yaklaşır.',ob,0],
+['luteal-kist','Luteal kist','Luteal cyst',()=>ov(c(100,72,40,'#eda13b','#a65f14',1.5)+c(100,72,31,'#cfe3ec','#a65f14',1)),'Duvarı kalın ve progesteron üreten kisttir. Ultrasonda duvar kalınlığının 3 mm ve üzerinde olması yaygın ölçüttür.','Folikül kistinden yalnızca elle ayırmak güçtür; ultrason ya da progesteron ölçümü yardım eder.',ob,0]]],
+['Kızgınlık',[
+['dongu','21 günlük döngü','Estrous cycle',cycle,'Kızgınlık 0. gündür. Ardından CL gelişir ve progesteron yükselir. Foliküller dalgalar halinde büyür; çoğu inekte iki ya da üç dalga olur. CL gerileyince son dalganın folikülü ovulasyona gider.','Çizimde iki dalgalı döngü var. Embriyo transferi günü, progesteronun yükseldiği 7. güne denk gelir.','cycle-control',0],
+['durma','Atlamaya durma','Standing estrus',mount,'Üzerine atlanırken kaçmadan duran inek kızgındır. Bu, kızgınlık takibinin en güvenilir belirtisidir. Atlayan inek ise kızgın, kızgınlığa yaklaşan ya da yeni çıkmış olabilir.','Atlayanı değil, duranı yazın. Atlayan ineği de takip listesine alın.','estrous-behavior',1],
+['zamanlama','Tohumlama zamanı','Timing of insemination',timing,'Ovulasyon, kızgınlık başladıktan 24-30 saat sonra olur. Spermin önceden yerine ulaşması gerekir. Klasik sabah-akşam kuralı, tohumlamayı kızgınlık görüldükten yaklaşık 12 saat sonraya koyar.','Asıl zorluk başlangıç saatini bilmektir. Aktivite ölçer varsa alarmın başlangıç saatini esas alın.','estrus-dect',0]]],
+['Embriyo evreleri',[
+['dollenmemis','Döllenmemiş yumurta (evre 1)','Unfertilized ovum, UFO',()=>emb('ufo'),'Tek hücredir ve zarı düzgündür. 7. gün yıkamasında embriyolarla birlikte gelebilir. Bozulmaya başlayınca granüllü, tuz-biber görünümü alır.','Moruladan ayırmak için kenara bakın: yumurtanın kenarı pürüzsüz, morulanınki dalgalıdır.',iv,1],
+['iki-hucre','2 hücreli embriyo (evre 2)','2-cell embryo',()=>emb('c2'),'Yaklaşık 2. günde görülür ve yumurta kanalındadır. IETS sınıflamasında 2-12 hücreli embriyoların hepsi evre 2’dir.','7. gün yıkamasında bu evre çıkarsa gelişmesi durmuştur; transfer edilmez.',iv,1],
+['dort-hucre','4 hücreli embriyo (evre 2)','4-cell embryo',()=>emb('c4'),'Yaklaşık 3. günde görülür. İlk bölünmeler kabaca 24 saat arayla olur.','7. günde bulunan 4 hücreli embriyo dejeneredir.',iv,1],
+['sekiz-hucre','8 hücreli embriyo (evre 2)','8-cell embryo',()=>emb('c8'),'Yaklaşık 4. günde görülür. Embriyo 4-5. günlerde yumurta kanalından uterusa iner.','Çok erken yapılan uterus yıkamasında embriyo henüz kanalda olabilir.',iv,1],
+['erken-morula','Erken morula (evre 3)','Early morula',()=>emb('em'),'Hücreler hâlâ tek tek seçilir; görünüş duta benzer. Kitle, zona içindeki boşluğun yaklaşık yüzde 60’ını doldurur.','7. günde biraz geri kalmış sayılır, ama iyi kalitedeyse gebelik verebilir.',iv,1],
+['morula','Sıkışmış morula (evre 4)','Compact morula',()=>emb('m'),'Hücreler birbirine yapışıp tek kitle olur. Yaklaşık 64 hücre, boşluğun yüzde 80 kadarını doldurur. Kenarı dalgalıdır.','Netlik ayarını yukarı aşağı oynatın ve embriyoyu pipetle çevirin. 7. gün yıkamasının beklenen evresidir.',iv,1],
+['erken-blastosist','Erken blastosist (evre 5)','Early blastocyst',()=>emb('eb'),'Kitlenin içinde açık renkli ilk boşluk belirir. Embriyo zona içini neredeyse tamamen doldurur. 7. günde beklenir.','Boşluğun görülmesi, gelişmenin sürdüğünü gösteren iyi bir işarettir.',iv,1],
+['blastosist','Blastosist (evre 6)','Blastocyst',()=>emb('b'),'Boşluk büyümüştür. Yavruyu oluşturacak iç hücre kitlesi ile plasentayı oluşturacak dış tabaka ayırt edilir. 7-7,5. günde görülür.','İç hücre kitlesini mutlaka arayın; seçilemiyorsa kaliteyi düşürün.',iv,1],
+['genislemis','Genişlemiş blastosist (evre 7)','Expanded blastocyst',()=>emb('xb'),'Embriyo büyür, zona belirgin biçimde incelir. Yaklaşık 7,5. günde görülür.','Sönüp büzülmüş olabilir. Hemen dejenere demeyin; kısa süre sonra yeniden bakın.',iv,1],
+['cikan','Zonadan çıkan blastosist (evre 8)','Hatching blastocyst',()=>emb('hb'),'Embriyo yırtılan zonadan dışarı çıkar. 7,5-8. günde görülür.','Zona bütünlüğü bozulduğu için embriyo daha hassastır ve standart yıkamanın hijyen güvencesi geçerli olmaz.',iv,1],
+['cikmis','Zonadan çıkmış blastosist (evre 9)','Expanded hatched blastocyst',()=>emb('hx'),'Zona artık yoktur, embriyo yeniden küre biçimini alır. Sonraki günlerde hızla uzar.','Döküntü ve doku parçasıyla karışabilir. Şüpheli yapıyı bekletip gelişmesine bakın.',iv,1]]],
+['Embriyo kalitesi',[
+['kalite-1','Kalite 1: mükemmel ya da iyi','Code 1, excellent or good',()=>emb('q1'),'Embriyo simetriktir; renk ve hücre büyüklüğü düzgündür. Hücre kitlesinin en az yüzde 85’i sağlamdır.','Dondurma için ilk tercih budur.',iv,0],
+['kalite-2','Kalite 2: orta','Code 2, fair',()=>emb('q2'),'Kitlenin en az yarısı sağlamdır. Birkaç hücre kitlenin dışında kalmıştır ya da şekil biraz bozuktur.','Taze transfer genelde daha güvenlidir; dondurma sonuçları kalite 1’e göre düşüktür.',iv,0],
+['kalite-3','Kalite 3: zayıf','Code 3, poor',()=>emb('q3'),'Sağlam kısım kitlenin en az dörtte biridir. Ölü ve dışarı atılmış hücre çoktur.','Dondurmayın. İyi senkronize bir alıcı varsa taze transfer düşünülebilir.',iv,0],
+['kalite-4','Kalite 4: ölü ya da dejenere','Code 4, dead or degenerating',()=>emb('q4'),'Hücreler dağılmış, koyu ve granüllüdür. Canlı bir kitle yoktur.','Transfer edilmez. Döllenmemiş yumurtadan ayırıp kaydedin: biri döllenme, diğeri gelişme sorununu gösterir.',iv,0]]],
+['Gebelik',[
+['usg-28','Ultrason: 28. gün','Ultrasound, day 28',()=>us('28. gün',9,fet(.62)),'Embriyo görülür, boyu yaklaşık 9 mm’dir. 26. günden itibaren kalp atışı izlenebilir.','Yalnızca sıvı gördüyseniz gebeliği kesinleştirmeyin, tekrar kontrol yazın.','pregnancy-diagnosis',1],
+['usg-35','Ultrason: 35. gün','Ultrasound, day 35',()=>us('35. gün',16,fet(.95)+p('M62 84A38 24 0 1 1 138 84A38 24 0 1 1 62 84','#8d9499',1)),'Embriyo yaklaşık 16 mm’dir. Çevresinde amniyon kesesi seçilmeye başlar.','İkizi atlamamak için iki boynuzu da baştan sona tarayın. İki CL varsa ikiz olasılığı yaklaşık yüzde 50’dir.','pregnancy-diagnosis',1],
+['usg-45','Ultrason: 45. gün','Ultrasound, day 45',()=>us('45. gün',29,fet(1.5)),'Yavru yaklaşık 29 mm’dir. Baş, gövde ve dört bacak 43. günden itibaren ayırt edilir.','Kalp atışı yoksa, sıvı bulanıksa ya da zar ayrılmışsa ölüm düşünün.','pregnancy-diagnosis',1],
+['usg-60','Ultrason: 60. gün, cinsiyet','Ultrasound, fetal sexing',()=>us('60. gün',0,fet(2)+c(97,92,3.4,'#fff')+L(97,95,86,124,'#fff')+T(80,131,'Erkekte tüberkül göbeğe yakın','middle','w')),'60. günde cinsiyet belirlenebilir. Genital tüberkül erkekte göbek kordonuna, dişide kuyruğa yakındır.','Önce göbek kordonunu ve kuyruğu bulun, sonra tüberkülün hangisine yakın olduğuna bakın.','gender-diagnosis',0],
+['boy','Güne göre embriyo boyu','Crown-rump length',crl,'28. günde 9 mm olan boy, 54. günde 48 mm’ye ulaşır. 58. günden sonra yavru kıvrık durabilir; o zaman baş çapı ya da göğüs çapı ölçülür.','Ölçülen boy tohumlama gününe uymuyorsa önce kaydı, sonra embriyonun canlılığını kontrol edin.','pregnancy-diagnosis',1],
+['plasentom','Plasentom','Placentome',plac,'Annenin karunkülü ile yavrunun kotiledonunun birleştiği düğmedir. Besin ve oksijen alışverişi burada olur. Sığırda karunkül dışbükeydir, kotiledon onu şapka gibi sarar.','Elle muayenede plasentomun hissedilmesi gebeliğin kesin bulgularındandır.','normal-placenta',0],
+['fetus-boyu','Fetüs büyüklüğü','Fetal size by month',()=>S([[26,8,'2 ay','fare'],[72,15,'80 gün','küçük sıçan'],[134,28,'4-4,5 ay','kedi']].map(([x,r,t,u])=>`<g transform="translate(${x} 72) scale(${r/12})">`+e(3,0,13,7,'#c98f86','#a4554f')+c(-10,-5,6.5,'#c98f86','#a4554f')+p('M0 6l-2 6M12 5l2 6','#c98f86',3)+'</g>'+T(x+2,122,t,'middle')+T(x+2,132,u,'middle')).join(''),'#fdeeed','Fetüs büyüklükleri'),'60. günde yaklaşık fare, 80. günde küçük sıçan, 4-4,5 ayda kedi büyüklüğündedir. 61. günde elle hissedilebilir.','Büyüklüğü tohumlama kaydıyla karşılaştırın.','conceptus',1]]],
+['Doğum',[
+['normal-gelis','Normal önden geliş','Normal anterior presentation',()=>calf('n'),'İki ön ayak önde, baş dizlerin üstündedir ve sırt yukarı bakar. Önce pelvis bağları gevşer, serviks açılır; zar yırtılınca etkin doğum başlar.','Buzağı doğduktan sonra 5 dakika içinde solumaya başlamalıdır.','normal-calving',1],
+['arka-gelis','Arkadan geliş','Posterior presentation',()=>calf('p'),'Arka ayaklar önce gelir, tabanlar yukarı bakar. Diz yerine tarsal eklem ele gelir. Doğabilir, ama göbek kordonu baş çıkmadan sıkışır.','Kalça çıktıktan sonra doğumu geciktirmeyin; yavru içeride soluyabilir.','calving-problems',0],
+['bilek-bukulu','Ön ayak bükülmesi','Carpal flexion',()=>calf('k'),'Yalnızca bir ayak ve baş görünür; diğer ön ayak bilekten bükülü kalmıştır.','Çekmeden önce yavruyu geri itin, tırnağı avucunuzla kapatıp ayağı düzeltin.','calving-problems',0],
+['bas-donuk','Başın yana dönmesi','Lateral deviation of the head',()=>calf('h'),'İki ayak gelir ama baş yoktur; boyun yana ve geriye dönmüştür.','Ayakları çekmek başı daha da geriye iter. Önce geri itip başı düzeltin.','calving-problems',0],
+['makat','Makat gelişi','True breech',()=>calf('b'),'Kalça ve kuyruk gelir, iki arka bacak karın altında öne uzanır. Yavru doğum kanalına girmediği için sancı zayıf kalabilir.','Uzun süre huzursuz olup ıkınmayan ineği bekletmeden muayene edin.','true-breech',0]]],
+['Doğum sonrası',[
+['involusyon','Uterusun toparlanması','Uterine involution',invo,'12 saatte uterus iyi kasılmıştır. 9. günde akıntı kan, mukus ve döküntü içerir; kokusu yok ya da çok azdır. 14. günde pelvis boşluğuna çekilebilir. Normal doğumdan sonra 30. günde toparlanma yaklaşık yüzde 95’tir.','Kötü kokulu, sulu, kırmızı-kahverengi akıntı normal değildir; ateşe ve genel duruma bakın.','uterine-involution',1],
+['son-atamama','Sonun atılamaması','Retained placenta',()=>S(p('M70 0Q64 40 74 62H126Q136 40 130 0Z','#3b2c2a',1,'#4a3835')+e(100,46,10,20,'#d98880','#8c2b33',1.5)+p('M94 54Q84 90 92 118Q98 132 104 116Q114 88 106 54Z','#8c2b33',1.5,'#c04a52')+[[95,78],[103,92],[96,106]].map(([x,y])=>c(x,y,4,'#7a1f2b')).join('')+L(108,94,138,94)+T(140,96,'Sarkan zar'),'#fdeeed','Sonun atılamaması'),'Zarlar normalde doğumdan sonraki ilk saatlerde atılır. 24 saat içinde atılmamışsa genellikle sonun atılamaması denir.','Elle zorla ayırmayın, uterusa zarar verir. Ateşi ve akıntıyı izleyin.','abnormal-placenta',0]]],
+['Sperma',[
+['normal-sperm','Normal sperm','Normal spermatozoon',()=>sp('ok'),'Oval baş genetik materyali taşır, orta parça enerji üretir, kuyruk hareketi sağlar. Boğa muayenesinde yaygın eşik, en az yüzde 70 normal sperm ve en az yüzde 30 ileri harekettir.','Morfolojiyi en az 100 sperm sayarak değerlendirin.','semen',0],
+['bas-kusuru','Baş kusuru','Head defect',()=>sp('bas'),'Baş dar, armut biçimli, küçük ya da büyük olabilir. Bazı kusurlu spermler yumurtaya ulaşsa bile sağlıklı embriyo gelişmeyebilir.','Oran yüksekse sperma dozunu artırmak sorunu her zaman çözmez.','semen',0],
+['proksimal-damla','Proksimal damlacık','Proximal droplet',()=>sp('pd'),'Damlacık başın hemen altındadır. Olgunlaşmamış spermi gösterir; genç boğalarda sık görülür.','Genç boğada hemen karar vermeyin, haftalar sonra muayeneyi tekrarlayın.','semen',0],
+['distal-damla','Distal damlacık','Distal droplet',()=>sp('dd'),'Damlacık orta parçanın sonundadır. Proksimal damlacığa göre döllenme açısından daha önemsiz kabul edilir.','Proksimal ve distal damlacığı ayrı sayın.','semen',0],
+['kivrik-kuyruk','Kıvrık kuyruk','Coiled tail',()=>sp('kv'),'Kuyruk kendi üzerine dolanmıştır, sperm ileri gidemez. Testis ya da epididim sorununda görülebilir; soğuk ve ozmotik şok da yapar.','Önce lamın, boyanın ve sulandırıcının sıcaklığını kontrol edin.','semen',0],
+['ayrik-bas','Kopuk baş','Detached head',()=>sp('ay'),'Baş ve kuyruk ayrılmıştır. Uzun süre dinlenmiş boğada birikmiş spermle artabilir.','Birkaç kez sperma aldıktan sonra yeniden değerlendirin.','semen',0]]],
+['Teknikler',[
+['tohumlama','Suni tohumlama','Artificial insemination',()=>tract(p('M100 150V80','#08717a',3)+c(100,78,3.5,'#e0115f')+L(104,77,122,92)+T(124,96,'Bırakma yeri')+T(122,128,'Tabanca'),0),'Tabanca serviksin bütün halkalarını geçer, sperma uterus gövdesine yavaşça bırakılır.','Ucun yerini parmağınızla doğrulayın. Spermayı bırakırken tabancayı geri çekmeyin.','artificial-insemination',0],
+['yikama','Embriyo yıkama','Uterine flushing',()=>tract(p('M100 150V84Q98 66 82 54','#08717a',3)+e(78,51,8,6,'#9fdce0','#08717a',1.4,35)+p('M66 46Q48 40 38 54','#4fb3ba',2.4)+L(78,44,86,24)+T(88,22,'Balon')+T(122,128,'Kateter'),0),'Kızgınlıktan yaklaşık 7 gün sonra balonlu kateter boynuza yerleştirilir. Balon şişirilir, boynuz yıkama sıvısıyla doldurulup boşaltılır. Sonra diğer boynuza geçilir.','Verilen ve geri alınan sıvıyı yazın; fark büyükse embriyo içeride kalmış olabilir. İş bitince donöre prostaglandin planlayın.','embryo-transfer',0],
+['transfer','Embriyo transferi','Embryo transfer',()=>tract(p('M100 150V84Q96 62 74 50','#08717a',3)+c(69,47,4,'#e0115f')+c(28,102,5.5,'#eda13b','#a65f14')+L(69,42,76,24)+T(78,22,'Embriyo')+T(28,124,'CL bu tarafta','middle'),0),'7. gün embriyosu, CL’nin bulunduğu taraftaki boynuza bırakılır. Alıcı ile embriyonun yaşı arasındaki fark tercihen bir günü geçmez.','Boynuzu zedelemeden ilerleyin. Kolay ulaşılan yere nazik bırakmak, zorlayarak derine gitmekten iyidir.','embryo-transfer',0],
+['opu','Canlı hayvandan oosit toplama','Ovum pick-up, OPU',opu,'Vajinadan yerleştirilen ultrason probu yumurtalığı gösterir. İğneyle foliküllere girilir ve oositler emilerek toplanır.','Oosit kaybının sık nedenleri uygun olmayan vakum ve körelmiş iğnedir.','ovum-pick-up',0],
+['ivf','Laboratuvarda embriyo üretimi','In vitro fertilization, IVF',petri,'Oositler yaklaşık bir gün olgunlaştırılır, spermle bir araya getirilir ve 7-8. güne kadar kültürde tutulur. Oluşan blastosistler transfer edilir ya da dondurulur.','IVF embriyoları dondurmaya genelde in vivo embriyolardan daha duyarlıdır.','in-vitro-fertilization',0]]]];
+/* ---- uygulama ---- */
+const $=i=>document.getElementById(i),all=A.flatMap(([k,r])=>r.map(x=>[k,...x])),low=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
+let cat='Tümü',y=0;
+$('strip').innerHTML=[['dort-hucre','c4','3. gün'],['sekiz-hucre','c8','4. gün'],['morula','m','6-7. gün'],['blastosist','b','7-7,5. gün'],['cikan','hb','8. gün']].map(([i,k,t])=>`<a href="#${i}"><svg viewBox="35 10 130 130" aria-hidden="true"><rect x="35" y="10" width="130" height="130" fill="${MB}"/>${E[k]().replace(/<(text|path) class="l[\s\S]*?(<\/text>|\/>)/g,'')}</svg>${t}</a>`).join('');
+const cb=$('cats').firstElementChild;
+const draw=()=>{cb.innerHTML=['Tümü',...A.map(a=>a[0])].map(k=>`<button aria-pressed="${k==cat}">${k}</button>`).join('');
+const q=low($('q').value.trim());let n=0;
+$('list').innerHTML=A.filter(a=>q||cat=='Tümü'||a[0]==cat).map(([k,r])=>{const h=r.filter(x=>!q||low([k,x[1],x[2],x[4],x[5]].join(' ')).includes(q));n+=h.length;return h.length?`<h2>${k}</h2><div class="g">${h.map(x=>`<a href="#${x[0]}">${x[3]()}${x[1]}</a>`).join('')}</div>`:''}).join('');$('none').hidden=n>0};
+cb.onclick=v=>{const b=v.target.closest('button');if(!b)return;cat=b.textContent;$('q').value='';const s=cb.scrollLeft;draw();cb.scrollLeft=s;const t=$('cats').offsetTop;if(scrollY>t)scrollTo(0,document.querySelector('header').offsetHeight)};
+$('q').oninput=draw;
+const show=()=>{const i=all.findIndex(x=>x[1]==location.hash.slice(1)),was=!$('home').hidden;
+if(i<0){$('view').hidden=true;$('home').hidden=false;if(!was)scrollTo(0,y);return}
+if(was)y=scrollY;const [k,,t,en,d,tx,tip,s,ok]=all[i];
+$('home').hidden=true;$('view').hidden=false;$('where').textContent=k;$('fig').innerHTML=d();$('ti').textContent=t;$('en').textContent=en;$('tx').innerHTML=`<p>${tx}</p>`;$('tip').innerHTML=`<b>Sahada:</b> ${tip}`;$('real').href=url(s);
+$('src').textContent=ok?'Kaynak: temel bilgiler VISGAR’ın bu sayfasından. “Sahada” notu genel veteriner hekimlik bilgisidir.':'Kaynak: genel veteriner hekimlik bilgisi. Düğme, VISGAR’ın ilgili fotoğraf sayfasını açar.';
+const z=(x,w)=>x?`<a href="#${x[1]}"><small>${w}</small>${x[2]}</a>`:'';$('nx').innerHTML=z(all[i-1],'Önceki')+z(all[i+1],'Sonraki');scrollTo(0,0)};
+addEventListener('hashchange',show);draw();show();
+}</script></body></html>

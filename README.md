@@ -15,3 +15,9 @@ Kural: Buraya yalnızca genel bilimsel bilgi konur. İşletmeye, kişilere veya 
 
 Uygulamanın okuduğu adres (`ekler.json` ve `sekil/` de aynı klasörden okunur):
 `https://raw.githubusercontent.com/lokmanaltinpinar-cpu/Sigiruremeatlasi/main/notlar.json`
+
+## Telefon uygulaması (7. sürümden itibaren)
+
+`uygulama/index.html` uygulamanın arayüzüdür. Telefondaki uygulama her açılışta bu dosyaya bakar; başındaki `<!--ATLAS-UI n-->` sayısı büyükse indirir ve **bir sonraki açılışta** kullanır. Arayüzü değiştirmek için `uygulama/kaynak/ui.html` düzenlenir, hem `ATLAS-UI` hem `SURUM` sayısı artırılır, `veri.py` ve `birles.py` ile birleştirilir, `test.py` geçince yüklenir. Dosya `</html><!--SON-->` ile bitmelidir. Bölüm çizimleri (`s/`) uygulamanın içindedir.
+
+İmza anahtarı bu depoya konmaz. Yayımlanmış bir şekil değiştirilecekse yeni dosya adı verilir, çünkü telefon eskisini saklar.
