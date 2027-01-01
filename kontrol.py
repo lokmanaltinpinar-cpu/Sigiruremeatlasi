@@ -43,6 +43,10 @@ if os.path.exists("kutuphane.json"):
         if x["ders"] not in ders: hata.append(ad + ": ders yok")
         if x["durum"] not in ("bekliyor", "onayli"): hata.append(ad + ": durum yanlış")
         if not x["kaynak"] or any(not u.startswith("https://") for _, u in x["kaynak"]): hata.append(ad + ": kaynak eksik")
+        for z in x.get("gorsel", []):
+            if z["src"].startswith("sekil/"):
+                if not re.fullmatch(r"sekil/[\w-]+\.png", z["src"]) or not os.path.exists(z["src"]): hata.append(f"{ad}: görsel yok {z['src']}")
+            elif not z["src"].startswith("https://") or not z.get("kredi") or not z.get("url"): hata.append(f"{ad}: görselin kaynağı eksik")
         for i in x["ilgili"] + re.findall(r"\[\[([\w-]+)\|", metin):
             if i not in ids: hata.append(f"{ad}: olmayan sayfaya bağlantı {i}")
         for m in re.finditer(YASAK, metin, re.I): hata.append(f"{ad}: özel bilgi olabilir: {m[0]}")

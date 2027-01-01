@@ -251,6 +251,80 @@
      ]
     },
     {
+     "b": "Etkene göre hangi antibiyotik?",
+     "p": [
+      "Sekiz Avrupa ülkesinde, 2019-2020’de hasta sığırlardan alınan 307 bakteride <b>direnç oranı</b>. Küçük sayı iyidir."
+     ],
+     "tb": {
+      "bas": [
+       "Antibiyotik",
+       "P. multocida",
+       "M. haemolytica",
+       "H. somni"
+      ],
+      "sat": [
+       [
+        "Seftiofur",
+        "%0",
+        "%0",
+        "%0"
+       ],
+       [
+        "Enrofloksasin",
+        "%1,4",
+        "%0,8",
+        "%0"
+       ],
+       [
+        "Florfenikol",
+        "%2,1",
+        "%2,3",
+        "%0"
+       ],
+       [
+        "Tulatromisin",
+        "%8,3",
+        "%1,5",
+        "%0"
+       ],
+       [
+        "Gamitromisin",
+        "%11,0",
+        "%2,3",
+        "%0"
+       ],
+       [
+        "Tetrasiklin",
+        "<b>%29,7</b>",
+        "<b>%19,6</b>",
+        "%3,5"
+       ]
+      ]
+     }
+    },
+    {
+     "l": [
+      "<b>M. haemolytica:</b> Tetrasiklin dışındaki seçeneklerin hepsinde direnç düşük.",
+      "<b>P. multocida:</b> Florfenikolde direnç düşük; makrolidlerde daha yüksek.",
+      "<b>H. somni:</b> Test edilenlerin hemen hepsine duyarlı.",
+      "<b>Mycoplasma bovis:</b> Hücre duvarı yoktur; penisilin, amoksisilin ve <b>seftiofur etki etmez</b>. Belçika’da 141 suşta direnç gamitromisinde %50,4, enrofloksasinde %6,6, florfenikolde %2,9, oksitetrasiklinde %0 bulundu. Fransa’daki bir çalışmada ise suşlar bunların çoğuna dirençliydi; ülkeden ülkeye çok değişiyor."
+     ]
+    },
+    {
+     "b": "Sahada sonuç nasıl?",
+     "l": [
+      "<b>Florfenikol ve oksitetrasiklin:</b> Doğal bir salgında tek tedaviden sonra ultrasonda temizlenen akciğer oranı %80,6’ya karşı %60,3.",
+      "<b>Tulatromisin ve gamitromisin:</b> Besi sığırında tulatromisin yeniden tedavi riskini yaklaşık %40 azalttı.",
+      "<b>Türkiye’den veri az:</b> 2024 tarihli çalışmada yalnızca 16 sığır ve koyun suşu var. Hepsi ampisilin ve trimetoprim-sülfaya dirençli, biri dışında hepsi seftiofura duyarlıydı."
+     ]
+    },
+    {
+     "b": "Seçerken",
+     "p": [
+      "Laboratuvarda duyarlı olmak, hayvanda en iyi sonuç demek değildir. En düşük direnç seftiofur ve enrofloksasinde görünüyor, ama ikisi de insan hekimliği için kritik önemdedir; ilk tercih değil, antibiyogramla gerekçelendirilen seçenek olmalıdır. En doğru liste, kendi hayvanlarınızdan alınan örneklerin antibiyogramıdır."
+     ]
+    },
+    {
      "b": "Kullanılan ilaçlar",
      "p": [
       "Ayrıntı için ilacın adına dokunun."
@@ -345,6 +419,30 @@
     [
      "Buzağı sağlığı araştırma çerçevesi (Renaud, 2025)",
      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11758631/"
+    ],
+    [
+     "Avrupa’da solunum bakterilerinin direnci, VetPath 2019-2020 (2026)",
+     "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1745115/full"
+    ],
+    [
+     "Mycoplasma bovis direnci, Belçika (2020)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7764132"
+    ],
+    [
+     "Mycoplasma bovis direnci, Fransa",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3913625"
+    ],
+    [
+     "Florfenikol ve oksitetrasiklin, ultrasonla izlem (2022)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8965221"
+    ],
+    [
+     "Antibiyotiklerin karşılaştırılması: meta-analiz ve denemeler",
+     "https://bovine-ojs-tamu.tdl.org/aabp/article/view/8018/7608"
+    ],
+    [
+     "Türkiye: sığır ve koyun akciğer suşları (2024)",
+     "https://journals.tubitak.gov.tr/veterinary/vol48/iss6/2"
     ]
    ],
    "ilgili": [
@@ -353,6 +451,24 @@
     "seftiofur",
     "florfenikol-meloksikam",
     "meloksikam"
+   ],
+   "gorsel": [
+    {
+     "src": "sekil/k-akciger.png",
+     "alt": "Şema: pnömoninin akciğerde yerleştiği bölge. Ölçekli değildir."
+    },
+    {
+     "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5264/4895683/9bf3f5837aa9/JVIM-29-1728-g002.jpg",
+     "alt": "Sağ akciğerin ön lobunda katılaşma: yerinde ve çıkarılmış halde.",
+     "kredi": "JVIM 2015, PMC4895683, CC BY-NC 4.0",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4895683/"
+    },
+    {
+     "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ea9b/5153996/3c15c11b78f3/JVIM-30-1396-g001.jpg",
+     "alt": "Holştayn buzağıda akciğer katılaşması, ultrason (7,5 MHz doğrusal prob).",
+     "kredi": "JVIM 2016, PMC5094515, CC BY-NC 4.0",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5094515"
+    }
    ]
   },
   {
@@ -407,6 +523,12 @@
      }
     },
     {
+     "b": "Avrupa’da direnç (2019-2020)",
+     "l": [
+      "P. multocida %8,3; M. haemolytica %1,5; H. somni %0"
+     ]
+    },
+    {
      "b": "Neye etkili?",
      "p": [
       "Mannheimia haemolytica, Pasteurella multocida, Histophilus somni ve Mycoplasma bovis. Moraxella bovis kaynaklı göz iltihabında da ruhsatlı."
@@ -430,10 +552,20 @@
     [
      "Draxxin, AB kaydı: et arınması 22 gün",
      "https://medicines.health.europa.eu/veterinary/en/node/197460/printable/pdf"
+    ],
+    [
+     "Avrupa’da solunum bakterilerinin direnci (2026)",
+     "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1745115/full"
     ]
    ],
    "ilgili": [
     "pnomoni"
+   ],
+   "gorsel": [
+    {
+     "src": "sekil/k-arinma-tulatromisin.png",
+     "alt": "Bu sayfalarda okunan ürünlerin et arınma süresi. Başka markada farklı olabilir."
+    }
    ]
   },
   {
@@ -492,6 +624,12 @@
      }
     },
     {
+     "b": "Avrupa’da direnç (2019-2020)",
+     "l": [
+      "P. multocida %2,1; M. haemolytica %2,3; H. somni %0"
+     ]
+    },
+    {
      "b": "Neye etkili?",
      "p": [
       "Mannheimia haemolytica, Pasteurella multocida ve Histophilus somni kaynaklı solunum enfeksiyonları."
@@ -510,11 +648,21 @@
     [
      "Florkem kısa ürün bilgisi (Ceva Türkiye)",
      "https://ruminants.ceva.com/app/uploads/sites/28/2022/12/Florkem-Kisa-Urun-Bilgisi.pdf"
+    ],
+    [
+     "Avrupa’da solunum bakterilerinin direnci (2026)",
+     "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1745115/full"
     ]
    ],
    "ilgili": [
     "pnomoni",
     "florfenikol-meloksikam"
+   ],
+   "gorsel": [
+    {
+     "src": "sekil/k-arinma-florfenikol.png",
+     "alt": "Bu sayfalarda okunan ürünlerin et arınma süresi. Başka markada farklı olabilir."
+    }
    ]
   },
   {
@@ -569,6 +717,13 @@
      }
     },
     {
+     "b": "Avrupa’da direnç (2019-2020)",
+     "l": [
+      "P. multocida, M. haemolytica ve H. somni %0",
+      "<b>Mycoplasma bovis’e etki etmez;</b> bu bakterinin hücre duvarı yoktur"
+     ]
+    },
+    {
      "b": "Diğer kullanımları",
      "l": [
       "Ayak çürüğü (interdigital nekrobasilloz): 3 gün",
@@ -588,10 +743,20 @@
     [
      "Cevaxel RTU kısa ürün bilgisi (Ceva Türkiye)",
      "https://ruminants.ceva.com/app/uploads/sites/28/2022/10/Cevaxel-RTU-Kisa-urun-Bilgisi-.pdf"
+    ],
+    [
+     "Avrupa’da solunum bakterilerinin direnci (2026)",
+     "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1745115/full"
     ]
    ],
    "ilgili": [
     "pnomoni"
+   ],
+   "gorsel": [
+    {
+     "src": "sekil/k-arinma-seftiofur.png",
+     "alt": "Bu sayfalarda okunan ürünlerin et arınma süresi. Başka markada farklı olabilir."
+    }
    ]
   },
   {
@@ -673,6 +838,12 @@
     "pnomoni",
     "florfenikol",
     "meloksikam"
+   ],
+   "gorsel": [
+    {
+     "src": "sekil/k-arinma-florfenikol-meloksikam.png",
+     "alt": "Bu sayfalarda okunan ürünlerin et arınma süresi. Başka markada farklı olabilir."
+    }
    ]
   },
   {
@@ -749,6 +920,12 @@
    "ilgili": [
     "pnomoni",
     "florfenikol-meloksikam"
+   ],
+   "gorsel": [
+    {
+     "src": "sekil/k-arinma-meloksikam.png",
+     "alt": "Bu sayfalarda okunan ürünlerin et arınma süresi. Başka markada farklı olabilir."
+    }
    ]
   }
  ]
