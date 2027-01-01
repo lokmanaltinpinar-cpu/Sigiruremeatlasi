@@ -20,5 +20,19 @@ for x in d["notlar"]:
     for m in ozel(metin): hata.append(f"Not {x['n']}: özel bilgi olabilir: {m}")
     for e in re.findall(r"<[^>]*>", metin):
         if not re.fullmatch(r'</?b>|</a>|<a href="https://[^"\s]+">', e): hata.append(f"Not {x['n']}: izin verilmeyen etiket {e}")
+import os
+if os.path.exists("ekler.json"):
+    for g in json.load(open("ekler.json", encoding="utf-8"))["gunler"]:
+        ad = "Ek " + g.get("tarih", "?")
+        if not re.fullmatch(r"\d{4}-\d\d-\d\d", g.get("tarih", "")): hata.append(ad + ": tarih biçimi yanlış")
+        P = [x for e in g.get("en", []) for x in [e["t"], *e["p"]]] + [z["alt"] for z in g.get("sekil", [])]
+        for k in ("makale", "oneri", "sinav", "cevap", "vaka", "vakadeg"): P += [x for l in g.get(k, {}).values() for x in l]
+        metin = " ".join(P)
+        for m in re.finditer(YASAK + r"|own herd", metin, re.I): hata.append(f"{ad}: özel bilgi olabilir: {m[0]}")
+        for m in ozel(metin): hata.append(f"{ad}: özel bilgi olabilir: {m}")
+        for e in re.findall(r"<[^>]*>", metin):
+            if not re.fullmatch(r'</?b>|</a>|<a href="https://[^"\s]+">', e): hata.append(f"{ad}: izin verilmeyen etiket {e}")
+        for z in g.get("sekil", []):
+            if not re.fullmatch(r"sekil/[\w-]+\.png", z["dosya"]) or not os.path.exists(z["dosya"]): hata.append(f"{ad}: şekil dosyası yok {z['dosya']}")
 print("\n".join(hata) or f"Tamam: {len(n)} not, son not {n[-1]}")
 sys.exit(bool(hata))

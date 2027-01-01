@@ -1,0 +1,498 @@
+{
+ "surum": 1,
+ "gunler": [
+  {
+   "tarih": "2026-12-28",
+   "en": [
+    {
+     "n": 1,
+     "t": "The oocyte that ovulates today started to grow months ago",
+     "p": [
+      "In the fetus, primordial follicles appear at about day 90 of gestation. Primary follicles appear at about day 140. The reserve is not renewed after birth. An activated primordial follicle needs an estimated 100-180 days to reach preovulatory size. So, by this calculation, a follicle that ovulates on day 70 of lactation started to grow 30-110 days before calving.",
+      "<b>In the field:</b> When you look for the cause of low fertility in one cow, do not look only at the last 3 weeks. Also check the dry period, the calving and the first weeks. In the herd, the first insemination result partly reflects management 2-4 months earlier (our inference from the timing).",
+      "<b>Evidence:</b> supported by several studies (two reviews); the duration is an estimate. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5418586\">Fortune et al. review, from a 2012 symposium</a>; <a href=\"https://publish.csiro.au/RD/fulltext/RD24142\">review of in vitro follicle growth in cattle, Reproduction, Fertility and Development</a>"
+     ]
+    },
+    {
+     "n": 2,
+     "t": "Follicular wave and selection: what changes at 8.5 mm?",
+     "p": [
+      "A rise in FSH starts each wave. The follicle is first seen at 4-5 mm. Estradiol and inhibin from the growing follicles lower FSH. About 2-3 days later, at around 8.5 mm, the future dominant follicle has more LH receptors, and its free IGF-1 stays high. This follicle changes from FSH to LH. The other follicles become atretic. In a two-wave cycle, the second wave starts on day 9-10 (cycle about 20 days). In a three-wave cycle, waves start on days 8-9 and 15-16 (cycle about 23 days).",
+      "<b>In the field:</b> On ultrasound, if the largest follicle is smaller than 8 mm, it is probably not dominant yet. Expect a low ovulation response. In one study, the chance of ovulation was 50% at 8.3 mm. A cow that returns to estrus on day 20 or day 23 is not abnormal. The number of waves can be different.",
+      "<b>Evidence:</b> generally accepted knowledge (two reviews). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536070\">Garcia-Guerra et al., 2018</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4095965\">Colazo and Mapletoft, 2014</a>"
+     ]
+    },
+    {
+     "n": 3,
+     "t": "When the dominant follicle waits too long: persistent follicle and embryo death",
+     "p": [
+      "When progesterone is high, LH pulses are rare. The dominant follicle regresses after a few days and a new wave starts. When progesterone stays at a middle level (no corpus luteum, only a weak external source), LH pulses stay frequent. The follicle does not ovulate and does not regress. Its estradiol stays high for days. In beef cows, fertilization was 97% in both groups. But only 14% of embryos from persistent follicles reached at least 16 cells, compared with 86% from growing follicles. Pregnancy after ovulation of a growing follicle compared with a persistent follicle was 54.2% and 14.0% in lactating cows, and 62.0% and 35.9% in heifers.",
+      "<b>In the field:</b> The problem is not fertilization. It is the early embryo. The cow can still show normal estrus. If you use a progesterone device, check the records: was it removed late? For duration and use, follow the product label in Türkiye and your own clinical judgment.",
+      "<b>Evidence:</b> supported by several studies (only the abstracts of both studies were read). <a href=\"https://agris.fao.org/search/ru/records/65de51db0f3e94b9e5cd725b\">Ahmad et al., 1995</a>; <a href=\"https://findscholars.unh.edu/display/publication457532\">regional project with 98 cows and 89 heifers, 1996</a>. Low progesterone only in the first days of the wave did not harm oocyte markers in beef cows: <a href=\"https://ars.usda.gov/ARSUserFiles/30300500/Publications/Uploaded1272012/2018%20Anim%20Repr%20Sci%20196%2059-68.pdf\">Abreu et al., 2018</a>"
+     ]
+    },
+    {
+     "n": 4,
+     "t": "An underfed pregnant dam has a daughter with fewer follicles",
+     "p": [
+      "Some dams received only 60% of maintenance energy in the first 110 days of gestation. Their heifers had an antral follicle count of about 60% of the control group (14.1 compared with 23.9 at 7 weeks of age). In a 2024 study in dairy heifers, restriction in the first 80 or 120 days also lowered antral follicles and AMH in the calves. The number of primordial follicles did not change. Birth weight and growth were normal, so you cannot see the effect from outside. The AMH difference disappeared from day 90. The lasting effect on fertility is not known yet.",
+      "<b>In the field:</b> In one animal, a low follicle count can come from its dam's pregnancy. In the herd, check heifers and cows in the first third of gestation. Look for feed restriction, sudden ration changes and competition at the feed bunk.",
+      "<b>Evidence:</b> supported by several studies, but the groups are small (13 and 10 heifers; 5 and 8-9 calves). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5418586\">Fortune et al. review, from a 2012 symposium</a> (table: Mossa et al., 2009); <a href=\"https://iris.uniss.it//retrieve/handle/11388/350809/420973/Frau_2024.pdf\">Frau et al., 2024</a>. The earlier work found higher testosterone in the dams and higher blood pressure in the offspring. The 2024 study did not."
+     ]
+    },
+    {
+     "n": 5,
+     "t": "AMH in donor selection: it predicts number, not quality",
+     "p": [
+      "Granulosa cells of small, healthy follicles produce AMH. So AMH shows the pool of follicles that can respond to FSH. In 72 lactating Holstein cows, the lowest and highest AMH quartiles had 12.0 and 25.6 corpora lutea. They had 3.1 and 7.2 transferable embryos. The rates of fertilization and degenerate embryos were not related to AMH. The day of the cycle did not affect AMH, and repeatability in the same cow was 0.91. So one blood sample is usually enough.",
+      "<b>In the field:</b> Do not quickly reject a genetically valuable donor with low AMH. Plan for fewer embryos from her. If embryo quality is poor, do not blame AMH. Check the semen, insemination time, energy balance and uterus. The cut-off value changes with the laboratory and the tube (EDTA or heparin). Do not copy the cut-off from the paper.",
+      "<b>Evidence:</b> supported by several studies; results conflict for the number of transferable embryos. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5963272\">Souza et al., 2015</a> (weak relation with this number: r = 0.28); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4354234\">study in Holstein heifers with no significant relation with in vivo embryo number, 2015</a> (abstract read)"
+     ]
+    },
+    {
+     "n": 6,
+     "t": "Body condition loss in the first 3 weeks predicts pregnancy months later",
+     "p": [
+      "In 1,887 lactating cows, body condition change from calving to week 3 was recorded. Pregnancy at day 70 was 22.8% in cows that lost condition, 36.0% in cows that kept it, and 78.3% in cows that gained it. But the difference was very large on one farm, and there was no statistical difference on the other farm. In the same paper, some cows were superovulated. Cows with the greatest weight loss in the first 3 weeks (average 7.5%) had 35.2% degenerate structures. The other groups had 10-15%. The fertilization rate was the same. This fits with the long follicle development in note 1, but the mechanism is not proven.",
+      "<b>In the field:</b> In one cow, do not score body condition only at insemination. Score it at calving and on day 21 too. The change tells you more than one score. When you select donors, also consider weight loss in the first 3 weeks.",
+      "<b>Evidence:</b> supported by several studies; this study is retrospective and the two farms had different results. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5963276\">Carvalho et al., 2014, Journal of Dairy Science</a>"
+     ]
+    },
+    {
+     "n": 7,
+     "t": "The strength of estrus is also information: weak estrus, lower pregnancy",
+     "p": [
+      "Activity monitors followed 1,099 estrus events in 318 lactating Holstein cows. Pregnancy per insemination was higher with a high activity increase than with a low increase: 36.5% and 24.6% in one system, 33.5% and 21.4% in the other. Low body condition reduced both activity and pregnancy. Cows with more than one calving had a smaller increase than first-lactation cows. Estrus strength was not related to the diameter of the preovulatory follicle. So a large follicle does not mean a good estrus. In lactating recipients, pregnancy per embryo transfer was also higher in cows that showed estrus.",
+      "<b>In the field:</b> If estrus is weak, do not just skip the cow. Look for the cause: body condition, lameness, floor, false alarm. Do not record only “in estrus”. Also record strong or weak. Use this information when you select recipients.",
+      "<b>Evidence:</b> supported by several studies; they show a relation, not cause and effect (abstracts read). <a href=\"https://repositorio.unesp.br/items/05250b92-591e-434a-a1b1-456625d17301/full\">Madureira et al., 2015</a>; <a href=\"https://doaj.org/article/75f198ef25574f3daeff271800f41636\">Madureira et al., 2022, embryo recipients</a>"
+     ]
+    }
+   ],
+   "makale": {
+    "tr": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6447263\">Physiology and Endocrinology Symposium: Anti-Müllerian hormone: a biomarker for the ovarian reserve, ovarian function, and fertility in dairy cows</a> (Mossa ve Ireland, 2019, Journal of Animal Science; ücretsiz tam metin, İngilizce)",
+     "Neden okumalı: 1, 4 ve 5. notları tek çerçevede birleştiriyor ve AMH'nin sınırlarını da gösteriyor.",
+     "Özet: Bir dalgadaki en yüksek antral folikül sayısı inekler arasında 8 ile 54 arasında değişir, ama aynı inekte neredeyse sabittir (tekrarlanabilirlik 0,95). Düşük sayılı (15 ve altı) sığırlarda progesteron %30-50 daha düşük, endometriyum daha incedir. İlişki doğrusal değildir: düveyken 25 ve üzeri folikülü olanlar sürüde düşük sayılılardan daha kısa kaldı. En düşük AMH çeyreğindeki düvelerin sürü ömrü orta gruplardan 180 gün kısaydı, fakat AMH düvelerde tohumlama başına gebe kalmayı öngörmedi. Sınırlılık: çoğunlukla yazarların kendi çalışmalarının derlemesidir; bazı gruplar küçüktür ve yazarlar büyük sürülerde doğrulama istiyor."
+    ],
+    "en": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6447263\">Physiology and Endocrinology Symposium: Anti-Müllerian hormone: a biomarker for the ovarian reserve, ovarian function, and fertility in dairy cows</a> (Mossa and Ireland, 2019, Journal of Animal Science; free full text, in English)",
+     "Why read it: It joins notes 1, 4 and 5 in one picture. It also shows the limits of AMH.",
+     "Summary: The highest antral follicle count in a wave is between 8 and 54 in different cows. But it is almost constant in the same cow (repeatability 0.95). Cattle with a low count (15 or fewer) have 30-50% lower progesterone and a thinner endometrium. The relation is not linear. Heifers with 25 or more follicles stayed in the herd for a shorter time than heifers with a low count. Heifers in the lowest AMH quartile had a herd life 180 days shorter than the middle groups. But AMH did not predict conception rate in heifers. Limitation: this is mostly a review of the authors' own studies. Some groups are small, and the authors ask for confirmation in large herds."
+    ]
+   },
+   "oneri": {
+    "tr": [
+     "Bu hafta doğuran bir grup inekte kondisyonu aynı kişi, doğumda ve 21. günde puanlasın. İnekleri “kaybetti / korudu / kazandı” diye üçe ayır.",
+     "Bakılacak gösterge: bu üç grupta ilk tohumlamada gebelik oranı, ilk laktasyon ve çoklu laktasyon ayrı ayrı. Sonuç birkaç ayda oluşur. Geçmiş kayıtlarda iki puan da varsa bugün geriye dönük bakabilirsin.",
+     "Bu öneri ilaç, hormon veya protokol değişikliği içermez. Böyle bir değişiklikte Türkiye'deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
+    ],
+    "en": [
+     "Choose a group of cows that calve this week. The same person scores body condition at calving and on day 21. Put the cows into three groups: lost, kept or gained condition.",
+     "What to check: the pregnancy rate at first insemination in these three groups. Check first-lactation cows and older cows separately. You will see the result in a few months. If your old records have both scores, you can look back today.",
+     "This suggestion does not change any drug, hormone or protocol. For such a change, follow the license and label information in Türkiye and your own clinical judgment."
+    ]
+   },
+   "sekil": [
+    {
+     "n": 1,
+     "dosya": "sekil/2026-12-28-1.png",
+     "alt": "Temsili çizimdir, ölçekli değildir. Süre kaynağı: 100-180 gün (RFD derlemesi); ovulasyon günü örnektir. Schematic drawing, not to scale. Source of duration: 100-180 days (RFD review); the ovulation day is an example."
+    },
+    {
+     "n": 2,
+     "dosya": "sekil/2026-12-28-2.png",
+     "alt": "Temsili çizimdir, ölçekli değildir. Dalga günleri ve 8,5 mm: Colazo ve Mapletoft 2014; Garcia-Guerra ve ark. 2018."
+    }
+   ]
+  },
+  {
+   "tarih": "2026-12-29",
+   "en": [
+    {
+     "n": 8,
+     "t": "The LH surge wakes the oocyte: the last hours before ovulation",
+     "p": [
+      "After luteolysis, progesterone falls. Estradiol from the dominant follicle rises and triggers the LH surge. The LH surge comes about 3-5 hours after the start of estrus. Until then, the oocyte waits at the beginning of meiosis (germinal vesicle stage). After the surge, it starts to divide again. Most oocytes reach the stage ready for fertilization (metaphase II) in 19-22 hours. Proestrus is the final preparation time for the oocyte. In suckled beef cows, estradiol was about 8.8 pg/mL when the embryo cleaved, and 6.7 pg/mL when the oocyte was not fertilized.",
+      "<b>In the field:</b> GnRH can make a small follicle ovulate early, but the oocyte may not be ready. In synchronization, check that the time between PGF2α and the last GnRH is applied as planned. One review reports that increasing this time from 48 to 56 hours improved pregnancy in dairy cows.",
+      "<b>Evidence:</b> supported by several studies (reviews). Same sources as above."
+     ]
+    },
+    {
+     "n": 9,
+     "t": "The time of ovulation is different from cow to cow",
+     "p": [
+      "The follicle ruptures about 21-30 hours after the LH surge. This is about 24-33 hours after the start of estrus and 15-22 hours after the end of estrus. But the variation is large. In a study of 106 cows, 47% ovulated at 26-30 hours, 25% at 22-25 hours, 17% at 31-35 hours, and 10% later than 36 hours. Heat stress increases both this variation and ovulation failure. After ovulation, the oocyte lives for only about 8-12 hours.",
+      "<b>In the field:</b> In a single repeat breeder cow, use ultrasound about 24 hours after insemination. Check if the follicle has disappeared. If a large follicle is still there, think of delayed ovulation. In the herd, the first question is: does the record show when estrus started, or when someone saw it?",
+      "<b>Evidence:</b> supported by several studies (review). Studies disagree on the effect of lactation number. Same source as above."
+     ]
+    },
+    {
+     "n": 10,
+     "t": "The window for fertilization is wide, but the window for a good embryo is narrow",
+     "p": [
+      "Sperm need about 6-8 hours for transport and capacitation. So the sperm should wait for the oocyte. In one study, ovulation was checked by ultrasound every 4 hours. Fertilization was 85% with insemination 36-24 hours before ovulation, 82% at 24-12 hours before, and 56% after ovulation. The main difference was embryo quality. Good embryos were 68% at 24-12 hours before ovulation, but only 6% after ovulation. So, with late insemination, the oocyte can be fertilized, but an old oocyte rarely gives a good embryo.",
+      "<b>In the field:</b> If a cow was inseminated late, do not assume that fertilization failed. The embryo may have died in the first days. The same idea applies to donors. If you find many fertilized but degenerate embryos at flushing, also check the insemination time.",
+      "<b>Evidence:</b> supported by several studies, but sources do not fully agree on the best interval. Roelofs et al., 2006 (122 oocytes/embryos; abstract read) suggest 24-12 hours before ovulation. The De Rensis et al. review, 2024, suggests 7-18 hours. Same sources as above."
+     ]
+    },
+    {
+     "n": 11,
+     "t": "Insemination time in heifers: after 32 hours, pregnancy drops clearly",
+     "p": [
+      "Researchers studied 4,159 inseminations in 2,858 Holstein heifers on six German farms. The heifers had activity monitors. Pregnancy by time from the start of estrus to insemination was: 0-8 hours 46.0%; 9-16 hours 50.1%; 17-24 hours 51.5%; 25-32 hours 52.5%; after 32 hours 33.8%. Pregnancy was 43.3% with sexed semen and 50.1% with conventional semen. The best time was not different between the two semen types. In a study of cows by the same team, the best time was 7-24 hours. So the window may close earlier in cows.",
+      "<b>In the field:</b> In heifers, the main danger is not being a few hours early. The danger is waiting until the next day and passing 32 hours. With sexed semen, avoid very early insemination. Sorting may shorten the fertile life of sperm.",
+      "<b>Evidence:</b> studies disagree (for sexed semen). Tippenhauer et al., 2023 found no difference. In beef heifers, later insemination was better (45.4% at 12 hours, 56.5% at 28 hours): Kasimanickam et al., 2025 (abstract read). Same sources as above."
+     ]
+    },
+    {
+     "n": 12,
+     "t": "In superovulation, the day of the first FSH is very important",
+     "p": [
+      "FSH treatment does not create new follicles. It saves the small follicles of that wave from atresia. If the dominant follicle is already selected (note 2), fewer follicles can be saved. Starting FSH on the day the wave begins, or one day before, increased the number of ovulations. Starting one day later or more reduced the response. GnRH given on a random day causes ovulation in less than 60% of animals. Without ovulation, the wave is not synchronized. Even with good timing, results vary. In 2,048 beef donor collections, the average was 6.2 transferable embryos, but 24% of collections had no viable embryos.",
+      "<b>In the field:</b> Before the first FSH, check the ovaries with ultrasound. Is there a large dominant follicle, or a new group of 4-5 mm follicles? Write this in the donor record. After a poor flush, look at this first. For the choice, dose and duration of hormones, follow the Turkish licence and product leaflet, and your own clinical judgement.",
+      "<b>Evidence:</b> supported by several studies (two reviews; they do not give the size of the ovulation difference). Same sources as above."
+     ]
+    },
+    {
+     "n": 13,
+     "t": "Disease after calving heals, but it leaves a mark on the oocyte and uterus",
+     "p": [
+      "Metritis, mastitis, lameness, digestive disease and respiratory disease can heal clinically. But they still reduce fertilization and development to the morula stage, and they harm conceptus development. The effect may last longer than 4 months. The result was similar when disease occurred in the early (preantral) or late (antral) stage of follicle growth. The likely main reason is lower oocyte competence, but the uterine environment also plays a part. In cows with inflammatory disease, the odds of pregnancy per breeding were about 30% lower, and the odds of calving were about 42% lower.",
+      "<b>In the field:</b> If a cow does not become pregnant, do not look only at the uterus. Check all diseases since calving. Also ask about disease history when you choose recipients. Embryo transfer bypasses a damaged oocyte, but not the effect of the uterus (inferred from the mechanism).",
+      "<b>Evidence:</b> supported by several studies (abstracts read). Same sources as above."
+     ]
+    },
+    {
+     "n": 14,
+     "t": "Heat stress first hits the oocyte, then the embryo on day 1",
+     "p": [
+      "In Gir cattle, even heat stress 105-133 days before oocyte collection reduced blastocyst formation. This fits the long follicle growth in note 1. In one study, fertilization was 88% in winter and 55% in summer. The embryo is most sensitive on day 1 after estrus. Heat stress on days 3, 5 and 7 did not reduce the blastocyst rate. An embryo transferred on day 7 has already passed this sensitive time. So the summer drop in recipients was only 3-4%. There is one exception: vitrified in vitro embryos were not better than insemination in summer.",
+      "<b>In the field:</b> Plan for summer now. It makes sense to do more donor work in the cool months, and to have frozen embryos and ready recipients for summer (inferred from the mechanism). In autumn, oocyte quality recovers slowly. Do not expect pregnancy to rise as soon as the weather is cool.",
+      "<b>Evidence:</b> supported by several studies (review). Same source as above."
+     ]
+    }
+   ],
+   "makale": {
+    "tr": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11054615/\">Interval from Oestrus to Ovulation in Dairy Cows—A Key Factor for Insemination Time: A Review</a> (De Rensis ve ark., 2024, Veterinary Sciences; ücretsiz tam metin, İngilizce)",
+     "<b>Neden okumalı:</b> 8-11. notları tek zaman çizgisinde birleştiriyor.",
+     "<b>Özet:</b> Sütçü ineklerin çoğu kızgınlığın başlamasından 24-33 saat sonra ovule olur, ama bireysel farklar tek bir “doğru saat” belirlemeyi zorlaştırır. Yazarlar konvansiyonel spermada ovulasyondan yaklaşık 7-18 saat öncesini, cinsiyeti belirlenmiş spermada ovulasyona daha yakın tohumlamayı öneriyor. Sıcaklık stresi, yüksek süt verimi ve enfeksiyon ovulasyonun zamanını veya gerçekleşmesini etkiliyor. Zamanlama riskliyse GnRH bir seçenek olarak tartışılıyor. Sınırlılık: farklı kızgınlık tespit yöntemleri kullanan çalışmalar birlikte yorumlanmış; laktasyon sayısının etkisi çelişkili. Makalenin tamamına değil, büyük bölümüne ulaşabildim."
+    ],
+    "en": [
+     "Interval from Oestrus to Ovulation in Dairy Cows—A Key Factor for Insemination Time: A Review (De Rensis et al., 2024, Veterinary Sciences; free full text, in English)",
+     "<b>Why read it:</b> It puts notes 8-11 on one timeline.",
+     "<b>Summary:</b> Most dairy cows ovulate 24-33 hours after the start of estrus. But cows are different, so there is no single “right hour”. For conventional semen, the authors suggest insemination about 7-18 hours before ovulation. For sexed semen, they suggest insemination closer to ovulation. Heat stress, high milk yield and infection can affect when, or if, a cow ovulates. The authors discuss GnRH as an option when timing is risky. Limits: the studies used different methods to detect estrus, and results on lactation number disagree. I could read most of the article, not all of it."
+    ]
+   },
+   "oneri": {
+    "tr": [
+     "Son 6 ayın tohumlamalarında “kızgınlık başlangıcı (aktivite alarmı) – tohumlama” süresini çıkar ve 0-8, 9-16, 17-24, 25-32 ve 32 saat üstü diye grupla. Alarm saati yoksa bu haftadan itibaren kızgınlığın ilk görüldüğü saati ve tohumlama saatini kaydettir.",
+     "<b>Bakılacak gösterge:</b> her grupta tohumlama başına gebelik; düve, ilk laktasyon ve çoklu laktasyon ayrı, konvansiyonel ve cinsiyeti belirlenmiş sperma ayrı. 32 saat üstünde kalanların oranı yüksekse sorun spermada değil, iş akışında olabilir. Az sayılı gruplardan kesin sonuç çıkarma.",
+     "Bu öneri ilaç veya protokol değişikliği içermez. Böyle bir değişiklikte Türkiye'deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
+    ],
+    "en": [
+     "For inseminations in the last 6 months, calculate the time from the start of estrus (activity alert) to insemination. Make groups: 0-8, 9-16, 17-24, 25-32, and more than 32 hours. If you have no alert time, start this week: record the time when estrus is first seen and the time of insemination.",
+     "<b>What to check:</b> pregnancy per insemination in each group. Look at heifers, first lactation and later lactations separately. Also separate conventional and sexed semen. If many animals are over 32 hours, the problem may be the workflow, not the semen. Do not make firm conclusions from small groups.",
+     "This suggestion does not change any drug or protocol. For such changes, follow the Turkish licence and product leaflet, and your own clinical judgement."
+    ]
+   },
+   "sekil": [
+    {
+     "n": 8,
+     "dosya": "sekil/2026-12-29-8.png",
+     "alt": "Şekil 1. Kızgınlıktan ovulasyona olayların sırası (Figure 1. Order of events from estrus to ovulation). Aralıklar yaklaşıktır; metafaz II aralığı iki kaynağın toplamından hesaplandı. Kaynak: De Rensis ve ark., 2024; Dadarwal ve ark., 2015."
+    },
+    {
+     "n": 11,
+     "dosya": "sekil/2026-12-29-11.png",
+     "alt": "Şekil 2. Holştayn düvelerde tohumlama saatine göre gebelik (Figure 2. Pregnancy per AI by insemination time in"
+    }
+   ]
+  },
+  {
+   "tarih": "2026-12-30",
+   "en": [
+    {
+     "n": 15,
+     "t": "The first week: the embryo first lives on the oocyte’s stores, then on its own genes",
+     "p": [
+      "The first cleavage happens 23-36 hours after fertilization. The embryo has 8 cells at about 60 hours and 16 cells at about 102 hours. Until then, it lives on RNA and protein stored in the oocyte. Its own genes mainly switch on at the 8- to 16-cell stage. So a poor oocyte can be fertilized, but the embryo may stop at this step. The embryo enters the uterus on about day 4. It becomes a blastocyst on days 7-8 and hatches on days 8-10. One review says that 20-50% of high-producing lactating cows lose the embryo in the first week alone.",
+      "<b>In the field:</b> If you see embryos stopped at 8-16 cells in a day-7 flush, do not blame the flush first. Look at the oocyte, fertilization and the environment of the first 4 days (inferred from the mechanism). Do not record them in the same column as “unfertilized”.",
+      "<b>Evidence:</b> supported by several studies (reviews). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10251927\">Speckhart et al., 2023</a> (hours and days); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7234086\">embryo-maternal interaction review</a> (loss rate); <a href=\"https://connectsci.au/rd/article/38/1/RD25167/266056/Gene-editing-and-multi-omics-approaches-to-study\">gene editing and multi-omics review</a> (entry into the uterus; only the part shown in the search summary was read)"
+     ]
+    },
+    {
+     "n": 16,
+     "t": "An early rise in progesterone makes the embryo grow faster, but it works through the uterus",
+     "p": [
+      "After ovulation, the corpus luteum forms and progesterone rises. Progesterone does not make the embryo grow directly. It changes the secretions of the endometrium, and the embryo feeds on them. If progesterone stays low in the first week, the conceptus falls behind. In one study, a progesterone device from day 3 to day 5 increased conceptus length on day 14 from 2.1 mm to 17.0 mm. When the device stayed from day 3 to day 7, length also increased. But progesterone was lower on days 9-14 and the corpus luteum was smaller. So early support can weaken the animal’s own corpus luteum.",
+      "<b>In the field:</b> A longer conceptus does not guarantee pregnancy. Studies disagree on whether progesterone after insemination improves pregnancy, so do not use it as a routine. In recipients on day 7, record three things together: presence of a corpus luteum, its side, and the day of estrus. For hormone use, the Turkish license/package leaflet and your own clinical judgment come first.",
+      "<b>Evidence:</b> several studies support the effect on elongation; studies conflict on pregnancy. <a href=\"https://publish.csiro.au/rd/Fulltext/rd12370\">day 3-7 progesterone study, Reproduction, Fertility and Development</a> and <a href=\"https://www.animal-reproduction.org/article/10.21451/1984-3143-AR867/pdf/animreprod-13-3-143.pdf\">progesterone review, Animal Reproduction 13(3)</a> (only the abstract part of both was read); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7234086\">embryo-maternal interaction review</a>"
+     ]
+    },
+    {
+     "n": 17,
+     "t": "From 5 mm to 25 cm in three days: the most critical growth of pregnancy",
+     "p": [
+      "Elongation starts on days 13-14. In about 3 days, the conceptus grows from less than 5 mm to about 250 mm. It needs this fast growth to make enough interferon-tau to stop luteolysis. Enough interferon-tau is needed by day 16. Lactation alone does not seem to harm elongation: on day 17, length was 251 mm in lactating cows and 200 mm in nonlactating cows. The cows that fell behind had disease after calving. Their conceptuses were shorter and made less interferon-tau. According to a review, average loss is about 30% on days 8-27 and about 12% on days 28-60.",
+      "<b>In the field:</b> Disease history matters in recipients too. After embryo transfer, pregnancy loss was 11.1% in healthy recipients and 22.4% in recipients that had been sick (this supports the uterine effect in note 13). Add a column to the recipient list: “disease since calving: yes/no”.",
+      "<b>Evidence:</b> supported by several studies (two reviews). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536068\">Ribeiro et al., 2018</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7234086\">embryo-maternal interaction review</a> (loss rates and day 16)"
+     ]
+    },
+    {
+     "n": 18,
+     "t": "In semen thawing, damage often happens in the hand, not in the water",
+     "p": [
+      "The danger zone for ice crystals is about -50 to 0 °C. The straw must pass this zone fast. A 0.25 mL straw has a large surface for its volume, so it warms and cools quickly. The main advice in the review is 35 °C water for 45 seconds (30-60 seconds). Moving the straw from the tank to the water should take no more than 3 seconds. It is advised to thaw no more than 6 straws at once. For the time from thawing to insemination, the same review gives three limits: 6-8, 10 and 15 minutes. Aiming for the shortest is the safe choice.",
+      "<b>In the field:</b> Check the thaw-bath thermometer against a second thermometer. In winter, warm the gun first. Carry the loaded gun in a gun warmer or wrapped in a towel. If the bull company gives a different thawing instruction, follow that instruction.",
+      "<b>Evidence:</b> supported by several studies (narrative review); the source is not consistent on the time limit. <a href=\"https://www.cambridge.org/core/product/414EE5D0B704862B4224B5A15D3F3855/core-reader\">Diskin, 2018, animal</a>"
+     ]
+    },
+    {
+     "n": 19,
+     "t": "Sexed semen in donors: a higher dose did not close the gap",
+     "p": [
+      "In superovulation, many oocytes ovulate at different hours. Sperm transport may also be disturbed. This is harder for sexed sperm. In 23 Holstein heifers, fertilization was about 62-64% with sexed semen and 90.9% with unsorted semen. Viable embryos per flush were 1.9 with one dose of 20 million sexed sperm, 2.3 with two doses of 10 million sexed sperm, and 6.3 with two doses of 10 million unsorted sperm. In 32 Angus cows, grade 1 embryos fell from 4.3 to 2.3, and unfertilized ova rose from 3.0 to 5.6. If half of the embryos are female, unsorted semen would still give more female embryos in the heifer study (about 3). This is my calculation, not a result of the study.",
+      "<b>In the field:</b> When you choose semen for a donor, do not compare “how many embryos”. Compare “how many viable embryos of the sex I want”. These studies are from 2004 and 2010. Current products may perform differently, so decide with your own flush records.",
+      "<b>Evidence:</b> supported by several studies (small groups, old products). <a href=\"https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/185543/1/ID-24857-2-6.pdf\">Sartori et al., 2004, Animal Reproduction</a>; <a href=\"https://www.pubmed.gov/20053429/\">Angus donor study, 2010</a> (abstract read)"
+     ]
+    },
+    {
+     "n": 20,
+     "t": "Does subclinical ketosis lower pregnancy? The answer depends on the cow",
+     "p": [
+      "In a 2014 meta-analysis, cows with subclinical ketosis had lower odds of calving from the first insemination (OR 0.67). They became pregnant 16-22 days later. In the same cows, the risk was 1.75 times higher for metritis and 1.52 times higher for retained placenta. Part of the effect on reproduction may come through these diseases (inference). But in 2021, a study of 2,024 cows found no clear overall difference in pregnancy at first insemination. The difference appeared only in ketotic cows with low milk in the first week (risk ratio 0.62). Ketosis was 4.5% in first-lactation cows and 19.6% in older cows.",
+      "<b>In the field:</b> If one cow has high BHB, look at her milk too. High BHB together with low milk may mean that she is not adapting. Also examine her for metritis and abomasal displacement. Calculate the herd rate separately for first-lactation and older cows. The average hides the problem.",
+      "<b>Evidence:</b> studies conflict; the cut-offs also differ (1.4 and 1.2 mmol/L BHB). <a href=\"https://agris.fao.org/search/ru/records/65df3eb00f3e94b9e5d6806f\">Raboisson et al., 2014, meta-analysis</a> (abstract read); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9623760\">Rodriguez et al., 2021</a>"
+     ]
+    },
+    {
+     "n": 21,
+     "t": "In heifers, the clock starts before the first insemination",
+     "p": [
+      "Puberty depends more on reaching a certain share of mature body weight than on age. This share differs by breed. Puberty should come at least 6 weeks before the target breeding age. Severe disease in calfhood can delay this development for a long time. According to the review, a gain of about 0.75 kg per day is suitable for dairy heifers. In US Holsteins, conception peaked at 57% at 15-16 months and was lower in older heifers. The best age at first calving is 23-25 months. Calving after 30 months is linked with a shorter stay in the herd.",
+      "<b>In the field:</b> If one heifer shows no estrus, first check her weight and her calfhood disease record. Then examine the ovaries. In the herd, split late-calving heifers into two groups: those inseminated late (a growth or decision problem) and those that conceived late (a fertility problem).",
+      "<b>Evidence:</b> supported by several studies (review; abstract read); the link between age and herd life does not prove cause and effect. <a href=\"https://www.cambridge.org/core/journals/animal/article/abs/heifer-fertility-and-carry-over-consequences-for-life-time-production-in-dairy-and-beef-cattle/A154DF0788FC05034A6491B8FD5C2500\">Wathes et al., 2014, animal</a>"
+     ]
+    }
+   ],
+   "makale": {
+    "tr": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10251927\">Developmental Hurdles That Can Compromise Pregnancy during the First Month of Gestation in Cattle</a> (Speckhart ve ark., 2023, Animals; ücretsiz tam metin, İngilizce)",
+     "<b>Neden okumalı:</b> 15 ve 17. notlardaki aşamaları tek hikâyede birleştiriyor; IVF embriyosunun neden daha çok kaybedildiğini de anlatıyor.",
+     "<b>Özet:</b> Sağmal ve emziren ineklerin yaklaşık %45’i tek tohumlamadan sonraki ilk ayın sonunda gebe değildir. İn vitro üretilen embriyolarda gebeliğin sürmesi, in vivo embriyolara göre %10-20 daha düşüktür ve kaybın çoğu ilk aydadır. İn vitro embriyoların %5-25’inde kromozom sayısı bozuktur; bunların gebelik oranı %5’in altında, normal olanların %60’tır. Embriyonik diski 15-17. günde görülebilen in vitro konseptusların gebeliği sürdürme oranı %62,5, görülemeyenlerin %6,7’dir. Sınırlılık: bir derlemedir ve ağırlığı in vitro embriyolardadır; in vivo üretime doğrudan aktarılamaz. Uzun makalenin yaklaşık ilk yarısını okudum."
+    ],
+    "en": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10251927\">Developmental Hurdles That Can Compromise Pregnancy during the First Month of Gestation in Cattle</a> (Speckhart et al., 2023, Animals; free full text)",
+     "<b>Why read it:</b> It joins the stages of notes 15 and 17 in one story. It also explains why more IVF embryos are lost.",
+     "<b>Summary:</b> About 45% of lactating and suckling cows are not pregnant one month after a single insemination. Pregnancy survival is 10-20% lower with in vitro embryos than with in vivo embryos, and most loss is in the first month. The chromosome number is abnormal in 5-25% of in vitro embryos. Their pregnancy rate is below 5%, but it is 60% for normal embryos. When the embryonic disc was visible on days 15-17, 62.5% of in vitro conceptuses kept the pregnancy; without it, only 6.7% did. Limitation: this is a review, and it focuses on in vitro embryos. It does not apply directly to in vivo production. I read about the first half of this long article."
+    ]
+   },
+   "oneri": {
+    "tr": [
+     "Son 10 donör yıkamasının kaydını aç ve yapıları dört sütuna ayır: döllenmemiş, erken evrede durmuş (8-16 hücre), dejenere, transfer edilebilir. Her satıra sperma türünü (konvansiyonel/cinsiyeti belirlenmiş), boğayı ve tohumlama saatlerini ekle.",
+     "Bakılacak gösterge: sperma türüne ve boğaya göre döllenme oranı ile yıkama başına transfer edilebilir embriyo. Döllenmemiş çoksa sperma, çözdürme ve zamanlamaya; dejenere veya durmuş çoksa oosit kalitesine ve donörün son aylarına bak. On yıkama yön gösterir, kesin sonuç vermez.",
+     "Bu öneri ilaç, hormon veya protokol değişikliği içermez. Böyle bir değişiklikte Türkiye’deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
+    ],
+    "en": [
+     "Open the records of your last 10 donor flushes. Sort the structures into four columns: unfertilized, stopped early (8-16 cells), degenerate, transferable. For each flush, add the semen type (conventional/sexed), the bull and the insemination times.",
+     "Indicator to check: fertilization rate and transferable embryos per flush, by semen type and by bull. If many are unfertilized, look at semen, thawing and timing. If many are degenerate or stopped early, look at oocyte quality and the donor’s last months. Ten flushes show a direction, not a final answer.",
+     "This suggestion does not include any change in drugs, hormones or protocols. For such a change, the Turkish license/package leaflet and your own clinical judgment come first."
+    ]
+   },
+   "sekil": [
+    {
+     "n": 15,
+     "dosya": "sekil/2026-12-30-15.png",
+     "alt": "Temsili çizimdir, ölçekli değildir. Günler: Speckhart ve ark., 2023; uterusa giriş: gen düzenleme ve multi-omik derlemesi."
+    },
+    {
+     "n": 19,
+     "dosya": "sekil/2026-12-30-19.png",
+     "alt": "Kaynak: Sartori ve ark., 2004 (23 Holştayn düve). × 1: 12. saatte tek, × 2: 12 ve 24. saatte iki tohumlama."
+    }
+   ]
+  },
+  {
+   "tarih": "2026-12-31",
+   "en": [
+    {
+     "n": 22,
+     "t": "The embryo protects the corpus luteum by silencing the uterus",
+     "p": [
+      "In an open cow, the signal that destroys the corpus luteum comes from the uterus. Oxytocin stimulates the uterus, and the uterus releases PGF2α in short pulses. Interferon-tau from the embryo reduces oxytocin receptors in the uterus and stops these pulses. In cattle, the critical period is about days 17-25. If the signal is late or weak, the corpus luteum may be lost even if the embryo is alive.",
+      "<b>In the field:</b> If a cow returns to estrus more than 25 days after AI, think of two possibilities: a missed heat, or a pregnancy lost in this period (inferred from the mechanism).",
+      "<b>Evidence:</b> generally accepted knowledge (review). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536047\">Wiltbank et al., 2018, Animal Reproduction</a>"
+     ]
+    },
+    {
+     "n": 23,
+     "t": "In month two interferon is gone; the pregnant horn protects the corpus luteum",
+     "p": [
+      "In the second month, the embryo no longer secretes interferon-tau, but the corpus luteum survives. The protection is probably local. This was seen in pregnant cows given GnRH 5 days after AI to form an extra corpus luteum. On the side opposite the pregnancy, 66% of the extra corpora lutea regressed; on the same side, 12% did. Most of the regressions on the opposite side happened in the second month.",
+      "<b>In the field:</b> At pregnancy diagnosis, look at the corpus luteum on the same side as the embryo. Loss of an extra corpus luteum on the other side is not, by itself, a sign of pregnancy loss (inferred from the study).",
+      "<b>Evidence:</b> supported by several studies; how the protection works is still a hypothesis. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536047\">Review by Wiltbank et al., 2018</a> (rates: Baez et al., 2017)"
+     ]
+    },
+    {
+     "n": 24,
+     "t": "Pushing the catheter deep during flushing loses embryos",
+     "p": [
+      "In the same heifer, the catheter was placed deep in one horn and shallow in the other. With shallow placement, near the start of the horn, the number of structures recovered was 64% of the number of corpora lutea. With deep placement, near the tip of the horn, it was 37%. The part behind the balloon is not flushed, so embryos there stay inside.",
+      "<b>In the field:</b> If you flush each horn separately, place the balloon about 5 cm in front of the point where the horns divide (toward the horn tip).",
+      "<b>Evidence:</b> single study (10 Holstein heifers, two superovulations; abstract read). Results in cows may differ. <a href=\"https://agris.fao.org/search/ar/records/65df41fe0f3e94b9e5d6ad02\">Sartori et al., 2003</a>"
+     ]
+    },
+    {
+     "n": 25,
+     "t": "The tip of the AI gun may not be where we think it is",
+     "p": [
+      "In a trial checked by X-ray, only 39% of gun tips were in the uterine body. Another 25% were still in the cervix. The trial had 20 professional technicians and 20 owner-inseminators. The other tips had gone into one horn, most often the right horn.",
+      "<b>In the field:</b> Test each inseminator at least once a year with dye-filled straws in uteri from a slaughterhouse; look together at where the dye went.",
+      "<b>Evidence:</b> single study (reproductive tract specimens; the extension page does not give the year of the study). <a href=\"https://fieldreport.caes.uga.edu/publications/B1325/improving-artificial-insemination-techniques/\">University of Georgia, Bulletin 1325, last reviewed 2017</a>. In superovulated lactating cows, placing semen in the horns on purpose did not improve fertilization; in a small trial with 17 heifers it did: <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5942213\">Carvalho et al., 2013</a>"
+     ]
+    },
+    {
+     "n": 26,
+     "t": "One bull, about 525,000 lost pregnancies",
+     "p": [
+      "The famous Holstein bull Chief, born in 1962, carried a hidden defect called HH1. It caused an estimated 525,000 abortions worldwide over 35 years. If a carrier bull is mated to a carrier cow, one quarter of the embryos cannot survive.",
+      "<b>In the field:</b> Before you match a donor with a bull, check the HH1 code in both genomic reports (C: carrier, T: tested, not a carrier).",
+      "<b>Evidence:</b> supported by several studies; the number of losses is an estimate. Carrier frequency had fallen to about 2% by 2015. <a href=\"https://aipl.arsusda.gov/publish/jds/2016/JDS_99_8_6693_AdamsEtAl.pdf\">Adams et al., 2016, Journal of Dairy Science</a>; codes: <a href=\"https://www.holsteinusa.com/pdf/Interpreting_and_Utilizing_Haplotype_Information_1218.pdf\">Holstein USA</a> (only the part shown in the search result was read)"
+     ]
+    }
+   ],
+   "makale": {
+    "tr": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536047\">Physiological mechanisms involved in maintaining the corpus luteum during the first two months of pregnancy</a> (Wiltbank ve ark., 2018, Animal Reproduction; ücretsiz tam metin, İngilizce)",
+     "Neden okumalı: 22 ve 23. notların kaynağıdır; birinci ve ikinci ayda korumanın neden farklı olduğunu anlatır.",
+     "Özet: İlk ayda korpus luteumu interferon-tau korur, ikinci ayda bu koruma biter. Buna rağmen ikinci ayda kayıp tohumlanan sağmal ineklerde ortalama %12, embriyo alıcılarında %16-17 dolayındadır. Sınırlılık: kaybı embriyonun mu, korpus luteumun mu başlattığı bilinmiyor; yazarların ikinci ay modeli kendi deyimleriyle varsayımdır. Uzun makalenin ilk bölümünü okudum, tamamını değil."
+    ],
+    "en": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536047\">Physiological mechanisms involved in maintaining the corpus luteum during the first two months of pregnancy</a> (Wiltbank et al., 2018, Animal Reproduction; free full text, in English)",
+     "Why read it: it is the source of notes 22 and 23. It explains why protection is different in month one and month two.",
+     "Summary: Interferon-tau protects the corpus luteum in the first month; this protection ends in the second month. Even so, second-month loss averages about 12% in inseminated lactating cows and about 16-17% in embryo recipients. Limitation: we do not know whether the embryo or the corpus luteum starts the loss; the authors call their second-month model speculative. I read the first part of this long article, not all of it."
+    ]
+   },
+   "oneri": {
+    "tr": [
+     "Sonraki 10 donörde, ilk yıkamadan 1 saat sonra ikinci bir yıkama yap ve çıkan yapıları ayrı say. 319 Holştayn inekte ilk yıkama ortalama 5,9, ikincisi 2,3 transfer edilebilir embriyo daha verdi (<a href=\"https://www.publish.csiro.au/RD/RDv21n1Ab139\">Dupras ve Chorfi, 2008, kongre özeti</a>). Kazanç sende daha az olabilir: tek yıkamalı karşılaştırma grubu yoktu, eski bir <a href=\"https://www.fao.org/4/t0117e/T0117E05.htm\">FAO kılavuzu</a> ise yaklaşık %10 artış bildirir.",
+     "Bakılacak gösterge: donör başına geri alma oranı (bulunan toplam yapı / sayılan korpus luteum). Epidural veya başka ilaç gerekirse Türkiye’deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
+    ],
+    "en": [
+     "In your next 10 donors, do a second flush 1 hour after the first and count the structures separately. In 319 Holstein cows, the first flush gave an average of 5.9 transferable embryos, and the second gave 2.3 more (<a href=\"https://www.publish.csiro.au/RD/RDv21n1Ab139\">Dupras and Chorfi, 2008, conference abstract</a>). Your gain may be smaller: there was no single-flush comparison group, and an older <a href=\"https://www.fao.org/4/t0117e/T0117E05.htm\">FAO manual</a> reports about 10% more embryos.",
+     "Indicator to check: recovery rate per donor (total structures found / corpora lutea counted). If an epidural or another drug is needed, follow the Turkish license/package insert and your own clinical judgment."
+    ]
+   },
+   "sekil": [
+    {
+     "n": 24,
+     "dosya": "sekil/2026-12-31-24.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "tarih": "2027-01-01",
+   "en": [
+    {
+     "n": 27,
+     "t": "The calf’s cells fuse with the mother’s cells",
+     "p": [
+      "Binucleate cells of the placenta move to the surface of the uterus and fuse with the mother’s cells. In this way, they release their hormones and proteins close to the mother’s blood vessels. Placentomes are the “buttons” where mother and calf exchange nutrients. They form only on days 30-60. Pregnancy losses in the second month happen in this same period.",
+      "<b>Evidence:</b> generally accepted knowledge (a review and the introduction of a research paper). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10041116\">Davenport et al., 2023, PNAS</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9476219\">review on binucleate cells</a>"
+     ]
+    },
+    {
+     "n": 28,
+     "t": "The embryo dies, but the blood test still says “pregnant” for a while",
+     "p": [
+      "The PAG test detects pregnancy loss 7-14 days later than ultrasound. This is because the test does not measure the embryo. It measures a protein made by the binucleate cells in note 27. When the embryo dies, this protein does not leave the blood at once. Ultrasound shows the heartbeat, so it shows that the embryo is alive.",
+      "<b>In the field:</b> Do not call a PAG-positive cow surely pregnant without a second check. If you retest with PAG, wait until day 74, because PAG also falls for a time in pregnant cows.",
+      "<b>Evidence:</b> supported by several studies (review). <a href=\"https://iris.unito.it/bitstream/2318/1596973/2/Fricke%20et%20al.%2C%202016%20Methods%20for%20preg%20Dx%20Vet%20Clin%20NA.pdf\">Fricke et al., 2016</a>"
+     ]
+    },
+    {
+     "n": 29,
+     "t": "The same expert may give the same embryo a different grade the second time",
+     "p": [
+      "Six experienced experts graded embryos on video. Some embryos were repeated on the video. The quality grade was the same in only about two thirds of the repeats. Results for the stage of development were much more consistent. Experts agreed more on very good and dead embryos. The confusion was in grades 2 and 3.",
+      "<b>In the field:</b> If you cannot decide between grade 2 and grade 3, roll the embryo with a pipette and look at every side. If possible, ask a second person to grade it too.",
+      "<b>Evidence:</b> one study (40 evaluations, on video; abstract read). <a href=\"https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/29536435\">Farin et al., 1995</a>. Quality affects pregnancy: in 618 fresh transfers, day-30 pregnancy was 44% with grade 1 and 33% with grade 2: <a href=\"https://link.springer.com/article/10.1007/s11250-020-02287-6\">Erdem et al., 2020</a> (abstract read). Advice to roll the embryo: <a href=\"https://www.fao.org/4/t0117e/T0117E07.htm\">FAO manual</a>",
+      "Real images: <a href=\"https://visgar.vetmed.ufl.edu/en_bovrep/in-vivo-embryos/in-vivo-embryos.html\">unfertilized oocytes, morulae by quality grade and degenerate embryos, University of Florida, The Drost Project</a>"
+     ]
+    },
+    {
+     "n": 30,
+     "t": "Most sperm flow back out within 12 hours",
+     "p": [
+      "About 60% of the inseminated sperm flowed out with mucus within 12 hours. Only 6.5% stayed in the genital tract.",
+      "<b>In the field:</b> Make sure the tip of the AI gun passes the cervix. When semen was placed in the cervix, more sperm flowed back in the first hours.",
+      "<b>Evidence:</b> one study (6 cows; one bull with about 70% abnormal sperm; abstract read). <a href=\"https://pure.psu.edu/en/publications/distribution-and-retention-of-spermatozoa-with-acrosomal-and-nucl/\">Mitchell et al., 1985</a>. Cervix comparison: <a href=\"https://searchworks.jioinstitute.edu.in/articles/edo__ejs46986901\">heifer study, 1989</a> (abstract read)"
+     ]
+    },
+    {
+     "n": 31,
+     "t": "When a dry cow is not cooled, her daughter pays the price",
+     "p": [
+      "Some cows had only shade in the summer dry period. Others were cooled with fans and water. Daughters of the cows with only shade had a productive life about 5 months shorter. They also gave less milk in their first three lactations. Pregnancy per insemination was not significantly different. So the loss was in milk and time in the herd, not in pregnancy rate.",
+      "<b>In the field:</b> Before summer, check if fans and water cooling are only for milking cows, or also for dry cows and pregnant heifers (for heifers, this is an inference).",
+      "<b>Evidence:</b> one study (one herd in Florida, 10 years of records, 156 daughters). <a href=\"https://mro.massey.ac.nz/server/api/core/bitstreams/a70bbc6d-04a7-460b-997e-d58fa677e11f/content\">Laporta et al., 2020, Journal of Dairy Science</a>"
+     ]
+    }
+   ],
+   "makale": {
+    "tr": [
+     "<a href=\"https://iris.unito.it/bitstream/2318/1596973/2/Fricke%20et%20al.%2C%202016%20Methods%20for%20preg%20Dx%20Vet%20Clin%20NA.pdf\">Methods for and Implementation of Pregnancy Diagnosis in Dairy Cows</a> (Fricke ve ark., 2016, Veterinary Clinics: Food Animal Practice; ücretsiz tam metin, İngilizce)",
+     "Neden okumalı: Hangi testin hangi günde neyi kaçırdığını tek yerde gösteriyor.",
+     "Özet: Erken kontrolün asıl değeri gebe olanı değil, boş olanı erken bulmaktır. 29. günde embriyosu görülen ineklerin %9’u, yalnızca sıvı görülenlerin %28’i 74. güne kadar gebe çıkmadı. Sınırlılık: bir derlemedir; rakamlar belirli sürülerden gelir ve senin süründe farklı olabilir. Makalenin ilgili bölümlerini okudum, tamamını değil."
+    ],
+    "en": [
+     "<a href=\"https://iris.unito.it/bitstream/2318/1596973/2/Fricke%20et%20al.%2C%202016%20Methods%20for%20preg%20Dx%20Vet%20Clin%20NA.pdf\">Methods for and Implementation of Pregnancy Diagnosis in Dairy Cows</a> (Fricke et al., 2016, Veterinary Clinics: Food Animal Practice; free full text, in English)",
+     "Why read it: It shows in one place what each test can miss, and on which day.",
+     "Summary: The main value of an early check is to find open cows early, not pregnant cows. At day 29, some cows had a visible embryo. By day 74, 9% of them were no longer pregnant. When only fluid was seen, this was 28%. Limitation: this is a review. The numbers come from certain herds and may be different in your herd. I read the related parts, not the whole article."
+    ]
+   },
+   "oneri": {
+    "tr": [
+     "İlk gebelik kontrolünde sonucu tek bir “gebe” olarak yazma. “Embriyo ve kalp atışı görüldü” ile “yalnızca sıvı görüldü” diye ikiye ayır.",
+     "Bakılacak gösterge: bu iki grupta ilk ve ikinci kontrol arasındaki gebelik kaybı; düve, ilk laktasyon ve çoklu laktasyon ayrı. “Yalnızca sıvı” grubunda kayıp çok yüksekse bir bölümü gerçek kayıp değil, erken veya yanlış teşhis olabilir."
+    ],
+    "en": [
+     "At the first pregnancy check, do not write only “pregnant”. Use two groups: “embryo and heartbeat seen” and “only fluid seen”.",
+     "What to check: pregnancy loss between the first and second check in these two groups. Look at heifers, first-lactation cows and older cows separately. If loss is very high in the “only fluid” group, some of it may be an early or wrong diagnosis, not a real loss."
+    ]
+   },
+   "sinav": {
+    "tr": [
+     "1. Bir donörün yıkamasında yapıların çoğu döllenmiş ama dejenere çıktı. Kayıttan, tohumlamayla ilgili ilk neyi kontrol edersin ve neden?",
+     "2. Aktivite alarmı gece gelen bir düve ertesi akşama bırakılmak isteniyor. Asıl tehlike nedir?",
+     "3. Embriyo transferi zayıf oositi atlar. Öyleyse doğum sonrası hastalık geçirmiş bir inek neden yine de riskli bir alıcıdır?",
+     "4. Süperovulasyona başlarken ovaryumda büyük bir dominant folikül var. Bu, yanıtı neden düşürür?",
+     "5. 32. günde PAG testi pozitif, ama aynı gün ultrasonda canlı embriyo görülmüyor. Bunu nasıl açıklarsın ve ne yaparsın?"
+    ]
+   },
+   "cevap": {
+    "tr": [
+     "1. Tohumlama saatini ovulasyona göre kontrol et. Geç tohumlamada oosit döllenebilir, ama yaşlandığı için iyi embriyo zor çıkar. (10. not)",
+     "2. Kızgınlık başlangıcından sonra 32 saatin geçilmesidir; Holştayn düvelerde gebelik bu sınırdan sonra belirgin düştü. (11. not)",
+     "3. Hastalığın etkisi uterusta da kalır. Konseptus daha kısa kalabilir ve daha az interferon-tau üretebilir. (13 ve 17. notlar)",
+     "4. Dominant folikül seçildiyse küçük foliküllerin çoğu gerilemeye başlamıştır. FSH yeni folikül yaratmaz, yalnızca var olan küçükleri kurtarır. (2 ve 12. notlar)",
+     "5. Embriyo yakın zamanda ölmüş olabilir; PAG kandan hemen temizlenmez. İneği gebe yazma, ultrasonu kısa süre sonra tekrarla ve sonuca göre karar ver. (28. not)"
+    ]
+   },
+   "sekil": [
+    {
+     "n": 27,
+     "dosya": "sekil/2027-01-01-27.png",
+     "alt": "Temsili çizimdir, ölçekli değildir. Kaynak: Davenport ve ark., 2023, PNAS; Fricke ve ark., 2016"
+    },
+    {
+     "n": 28,
+     "dosya": "sekil/2027-01-01-27.png",
+     "alt": "Temsili çizimdir, ölçekli değildir. Kaynak: Davenport ve ark., 2023, PNAS; Fricke ve ark., 2016"
+    }
+   ]
+  }
+ ]
+}
