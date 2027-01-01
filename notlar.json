@@ -1,0 +1,347 @@
+{
+ "surum": 1,
+ "guncelleme": "2027-01-01",
+ "notlar": [
+  {
+   "n": 1,
+   "tarih": "2026-12-28",
+   "t": "Bugün ovule olan oosit, büyümeye aylar önce başladı",
+   "k": "folikül rezervi ve folikül gelişimi",
+   "p": [
+    "Primordial foliküller fötüste gebeliğin yaklaşık 90. gününde, primer foliküller yaklaşık 140. gününde görülür. Rezerv doğumdan sonra yenilenmez. Uyanan bir primordial folikülün preovulatör boya gelmesi tahminen 100-180 gün sürer. Yani 70. laktasyon gününde ovule olan folikül, bu hesaba göre doğumdan 30-110 gün önce büyümeye başlamıştır.",
+    "<b>Sahada:</b> Tek hayvanda düşük fertilitenin nedenini ararken yalnızca son 3 haftaya bakma; kuru dönemi, doğumu ve ilk haftaları da sorgula. Sürüde ilk tohumlama sonucu, kısmen 2-4 ay önceki yönetimin sonucudur (süreden çıkarım).",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (iki derleme); süre bir tahmindir. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5418586\">Fortune ve ark. derlemesi, 2012 sempozyum sunumu</a>; <a href=\"https://publish.csiro.au/RD/fulltext/RD24142\">sığırda in vitro folikül büyütme derlemesi, Reproduction, Fertility and Development</a>"
+   ]
+  },
+  {
+   "n": 2,
+   "tarih": "2026-12-28",
+   "t": "Folikül dalgası ve seçilim: 8,5 mm’de ne değişiyor?",
+   "k": "foliküler dinamik",
+   "p": [
+    "Her dalgayı bir FSH yükselişi başlatır; folikül 4-5 mm’de görünür hale gelir. Büyüyen foliküllerin östradiolü ve inhibini FSH’yi düşürür. Yaklaşık 2-3 gün sonra, 8,5 mm dolayında, geleceğin dominant folikülünde LH reseptörü artar ve serbest IGF-1 yüksek kalır; bu folikül FSH’den LH’ye geçer, diğerleri atreziye gider. İki dalgalı siklusta ikinci dalga 9-10. günde başlar (siklus yaklaşık 20 gün); üç dalgalı siklusta dalgalar 8-9. ve 15-16. günlerde başlar (yaklaşık 23 gün).",
+    "<b>Sahada:</b> Ultrasonda en büyük folikül 8 mm’nin altındaysa dominantlığını büyük olasılıkla henüz kazanmamıştır ve ovulasyon yanıtı düşük beklenir; bir çalışmada %50 ovulasyon olasılığı 8,3 mm’de görüldü. 20 veya 23 günde kızgınlığa dönen inek anormal değildir; dalga sayısı farklı olabilir.",
+    "<b>Kanıt:</b> genel kabul gören bilgi (iki derleme). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536070\">Garcia-Guerra ve ark., 2018</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4095965\">Colazo ve Mapletoft, 2014</a>"
+   ]
+  },
+  {
+   "n": 3,
+   "tarih": "2026-12-28",
+   "t": "Dominant folikül fazla beklerse: persiste folikül ve embriyo ölümü",
+   "k": "dominantlık, LH ve progesteron",
+   "p": [
+    "Progesteron yüksekken LH pulsları seyrektir; dominant folikül birkaç gün sonra geriler ve yeni dalga başlar. Progesteron ara düzeyde kalırsa (korpus luteum yok, yalnızca zayıf dış kaynak var) LH pulsları sık sürer; folikül ne ovule olur ne geriler, östradiolü günlerce yüksek kalır. Etçi ineklerde fertilizasyon iki grupta da %97 idi; ama en az 16 hücreye ulaşan embriyo oranı persiste folikülde %14, büyüyen folikülde %86 oldu. Büyüyen ve persiste folikülün ovulasyonunda gebelik, sağmal ineklerde %54,2’ye karşı %14,0; düvelerde %62,0’ye karşı %35,9 bulundu.",
+    "<b>Sahada:</b> Sorun döllenmede değil, erken embriyoda çıkar; inek yine de normal kızgınlık gösterebilir. Progesteronlu araç kullanılan hayvanda çıkarma gününün gecikip gecikmediğini kayıttan kontrol et. Süre ve kullanımda Türkiye’deki prospektüs ile kendi klinik değerlendirmen esastır.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (iki çalışmanın da özeti okundu). <a href=\"https://agris.fao.org/search/ru/records/65de51db0f3e94b9e5cd725b\">Ahmad ve ark., 1995</a>; <a href=\"https://findscholars.unh.edu/display/publication457532\">98 inek ve 89 düvelik bölgesel proje, 1996</a>. Dalganın yalnızca ilk günlerindeki düşük progesteron ise etçi ineklerde oosit göstergelerini bozmadı: <a href=\"https://ars.usda.gov/ARSUserFiles/30300500/Publications/Uploaded1272012/2018%20Anim%20Repr%20Sci%20196%2059-68.pdf\">Abreu ve ark., 2018</a>"
+   ]
+  },
+  {
+   "n": 4,
+   "tarih": "2026-12-28",
+   "t": "Gebe annenin aç kalması, kızının folikül sayısını düşürüyor",
+   "k": "fötal programlama",
+   "p": [
+    "Gebeliğin ilk 110 gününde yaşama payı enerjisinin %60’ıyla beslenen annelerin düvelerinde antral folikül sayısı, kontrolün yaklaşık %60’ıydı (7 haftalıkken 14,1’e karşı 23,9). 2024’te sütçü düvelerde yapılan çalışmada da ilk 80 veya 120 gündeki kısıtlama buzağıda antral folikülleri ve AMH’yi düşürdü; primordial folikül sayısı değişmedi. Buzağıların doğum ağırlığı ve büyümesi normaldi, yani etki dışarıdan görünmez. AMH farkı 90. günden sonra kayboldu; fertiliteye kalıcı etkisi henüz bilinmiyor.",
+    "<b>Sahada:</b> Tek hayvanda düşük folikül sayısının nedeni annesinin gebeliği olabilir. Sürüde, gebeliğin ilk üçte birindeki düve ve erken gebe inek gruplarında yem kısıtlaması, ani rasyon değişimi ve yemlik rekabetini kontrol et.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor, ama gruplar küçük (13’e karşı 10 ve 5’e karşı 8-9 düve/buzağı). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5418586\">Fortune ve ark. derlemesi, 2012 sempozyum sunumu</a> (tablo: Mossa ve ark., 2009); <a href=\"https://iris.uniss.it//retrieve/handle/11388/350809/420973/Frau_2024.pdf\">Frau ve ark., 2024</a>. Annede testosteron artışı ve yavruda yüksek tansiyon ilk çalışmada görüldü, 2024’te görülmedi."
+   ]
+  },
+  {
+   "n": 5,
+   "tarih": "2026-12-28",
+   "t": "Donör seçiminde AMH: sayıyı öngörür, kaliteyi öngörmez",
+   "k": "donör seçimi",
+   "p": [
+    "AMH’yi küçük, sağlıklı foliküllerin granuloza hücreleri salgılar; bu yüzden FSH’ye yanıt verebilecek folikül havuzunu yansıtır. 72 sağmal Holştaynda en düşük ve en yüksek AMH çeyreği arasında korpus luteum sayısı 12,0’a karşı 25,6; transfer edilebilir embriyo 3,1’e karşı 7,2 idi. Fertilizasyon ve dejenere embriyo oranı ise AMH ile ilişkili değildi. AMH siklus gününden etkilenmedi ve aynı inekte tekrarlanabilirliği 0,91 bulundu, yani tek kan örneği çoğunlukla yeter.",
+    "<b>Sahada:</b> Düşük AMH’li genetik olarak değerli donörü hemen eleme; ondan az embriyo bekleyerek plan yap. Kalite kötüyse AMH’ye değil spermaya, tohumlama zamanına, enerji dengesine ve uterusa bak. Eşik değer laboratuvara ve tüpe (EDTA/heparin) göre değişir; makaledeki eşiği aynen kullanma.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor; transfer edilebilir embriyo sayısında çelişki var. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5963272\">Souza ve ark., 2015</a> (bu sayıyla ilişki zayıf: r = 0,28); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4354234\">Holştayn düvelerde in vivo embriyo sayısıyla anlamlı ilişki bulmayan çalışma, 2015</a> (özeti okundu)"
+   ]
+  },
+  {
+   "n": 6,
+   "tarih": "2026-12-28",
+   "t": "İlk 3 haftadaki kondisyon kaybı, aylar sonraki gebeliği haber veriyor",
+   "k": "enerji dengesi ve kondisyon",
+   "p": [
+    "1.887 sağmal inekte, doğumdan 3. haftaya kadar kondisyon kaybedenlerde 70. gün gebeliği %22,8; koruyanlarda %36,0; kazananlarda %78,3 idi. Ama fark bir çiftlikte çok büyüktü, diğerinde istatistiksel olarak yoktu. Aynı makalede süperovule edilen ineklerden ilk 3 haftada en çok ağırlık kaybedenlerde (ortalama %7,5) dejenere yapı %35,2, diğer gruplarda %10-15’ti; fertilizasyon oranı aynıydı. Bu, 1. nottaki uzun folikül gelişimiyle uyumludur, fakat mekanizma kanıtlanmış değildir.",
+    "<b>Sahada:</b> Tek inekte kondisyonu yalnızca tohumlamada değil, doğumda ve 21. günde de puanla; değişim tek ölçümden daha çok şey söyler. Donör seçerken de ilk 3 haftadaki ağırlık kaybını dikkate al.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor; bu çalışma geriye dönük ve iki çiftlikte sonuç farklı. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5963276\">Carvalho ve ark., 2014, Journal of Dairy Science</a>"
+   ]
+  },
+  {
+   "n": 7,
+   "tarih": "2026-12-28",
+   "t": "Kızgınlığın şiddeti de bilgi verir: zayıf kızgınlık, düşük gebelik",
+   "k": "kızgınlık tespiti",
+   "p": [
+    "318 sağmal Holştaynda 1.099 kızgınlık aktivite ölçerle izlendi. Aktivite artışı yüksek olanlarda tohumlama başına gebelik, kullanılan sisteme göre %36,5’e karşı %24,6 ve %33,5’e karşı %21,4 idi. Düşük kondisyon hem aktiviteyi hem gebeliği düşürdü; çok doğum yapanlarda artış ilk laktasyondakilerden azdı. Şiddet, preovulatör folikül çapıyla ilişkili değildi; yani büyük folikül görmek iyi kızgınlık anlamına gelmez. Sağmal alıcılarda da kızgınlık gösterenlerde embriyo transferi başına gebelik daha yüksek bulundu.",
+    "<b>Sahada:</b> Zayıf kızgınlıkta ineği atlamak yerine nedenini ara: kondisyon, topallık, zemin, yanlış alarm. Kayda yalnızca “kızgın” değil, güçlü/zayıf bilgisini de yaz; alıcıları seçerken bu bilgiyi kullan.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor; ilişki gösterir, neden-sonuç kanıtı değildir (özetleri okundu). <a href=\"https://repositorio.unesp.br/items/05250b92-591e-434a-a1b1-456625d17301/full\">Madureira ve ark., 2015</a>; <a href=\"https://doaj.org/article/75f198ef25574f3daeff271800f41636\">Madureira ve ark., 2022, embriyo alıcıları</a>"
+   ]
+  },
+  {
+   "n": 8,
+   "tarih": "2026-12-29",
+   "t": "LH piki oositi uyandırır: ovulasyondan önceki son saatler",
+   "k": "LH piki ve oosit olgunlaşması",
+   "p": [
+    "Luteolizden sonra progesteron düşer, dominant folikülün östradiolü yükselir ve LH pikini tetikler. LH piki, kızgınlığın başlamasından yaklaşık 3-5 saat sonradır. Oosit o ana kadar mayozun başında (germinal vezikül) bekler; pikle birlikte yeniden bölünmeye başlar ve çoğu 19-22 saatte döllenebilir evreye (metafaz II) ulaşır. Proöstrus, oositin son hazırlık süresidir: emziren etçi ineklerde embriyosu bölünenlerin östradiolü yaklaşık 8,8 pg/mL, oositi döllenmeyenlerinki 6,7 pg/mL idi.",
+    "<b>Sahada:</b> Küçük folikülü GnRH ile erken ovule ettirmek ovulasyon sağlayabilir, ama oosit hazır olmayabilir. Senkronizasyonda PGF2α ile son GnRH arasındaki sürenin planlandığı gibi uygulandığını kontrol et; bir derlemeye göre bu süreyi 48 saatten 56 saate uzatmak sütçü ineklerde gebeliği artırdı.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (derlemeler). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9246662\">Moorey ve ark., 2022</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4650271\">Dadarwal ve ark., 2015 (19-22 saat)</a>; <a href=\"https://repositorio.usp.br/bitstreams/75e52e3a-15c9-4d77-a580-86598aec289c\">Mapletoft ve ark., 2018 (48/56 saat)</a>"
+   ]
+  },
+  {
+   "n": 9,
+   "tarih": "2026-12-29",
+   "t": "Ovulasyon saati inekten ineğe değişir",
+   "k": "ovulasyon",
+   "p": [
+    "LH pikinden yaklaşık 21-30 saat sonra folikül yırtılır. Bu, kızgınlığın başlangıcından yaklaşık 24-33 saat, bitişinden 15-22 saat sonrasıdır. Ama değişkenlik büyüktür: 106 ineklik bir çalışmada %47’si 26-30, %25’i 22-25, %17’si 31-35 saatte, %10’u ise 36 saatten geç ovule oldu. Sıcaklık stresi hem bu değişkenliği hem ovulasyon başarısızlığını artırır. Ovule olan oosit yalnızca 8-12 saat kadar canlı kalır.",
+    "<b>Sahada:</b> Tekrar eden tek inekte, tohumlamadan yaklaşık 24 saat sonra ultrasonla folikülün kaybolup kaybolmadığına bak; büyük folikül duruyorsa gecikmiş ovulasyonu düşün. Sürüde ilk soru şudur: kayıttaki saat kızgınlığın başladığı saat mi, yoksa görüldüğü saat mi?",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (derleme). Laktasyon sayısının etkisinde çalışmalar çelişkilidir. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11054615/\">De Rensis ve ark., 2024</a>"
+   ]
+  },
+  {
+   "n": 10,
+   "tarih": "2026-12-29",
+   "t": "Döllenme penceresi geniş, iyi embriyo penceresi dardır",
+   "k": "tohumlama zamanı",
+   "p": [
+    "Spermanın döllenme yerine ulaşması ve kapasitasyonu yaklaşık 6-8 saat sürer; bu yüzden sperm oositi beklemelidir. Ovulasyonun 4 saatte bir ultrasonla izlendiği çalışmada döllenme, ovulasyondan 36-24 saat önce tohumlamada %85, 24-12 saat önce %82, ovulasyondan sonra %56 idi. Asıl fark embriyo kalitesindeydi: iyi embriyo oranı 24-12 saat önce %68, ovulasyondan sonra yalnızca %6. Yani geç tohumlamada oosit döllenebilir, ama yaşlanmış oositten iyi embriyo zor çıkar.",
+    "<b>Sahada:</b> Geç tohumlanan ineğin “döllenmediğini” varsayma; embriyo ilk günlerde ölmüş olabilir. Donörde de aynı mantık geçerlidir: yıkamada döllenmiş ama dejenere yapı çoksa tohumlama zamanını da sorgula.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor; en uygun aralıkta kaynaklar tam uyuşmuyor. <a href=\"https://agris.fao.org/search/es/records/65de55f70f3e94b9e5cdb028\">Roelofs ve ark., 2006</a> (122 oosit/embriyo; özeti okundu) 24-12 saati, <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11054615/\">De Rensis ve ark. derlemesi, 2024</a> ovulasyondan 7-18 saat öncesini önerir."
+   ]
+  },
+  {
+   "n": 11,
+   "tarih": "2026-12-29",
+   "t": "Düvede tohumlama saati: 32 saatten sonra gebelik belirgin düşer",
+   "k": "tohumlama zamanı ve cinsiyeti belirlenmiş sperma",
+   "p": [
+    "Altı Alman çiftliğinde aktivite ölçerle izlenen 2.858 Holştayn düvenin 4.159 tohumlaması incelendi. Kızgınlık başlangıcından tohumlamaya kadar geçen süreye göre gebelik: 0-8 saat %46,0; 9-16 saat %50,1; 17-24 saat %51,5; 25-32 saat %52,5; 32 saatten sonra %33,8. Cinsiyeti belirlenmiş spermada gebelik %43,3, konvansiyonelde %50,1 idi; en uygun saat iki spermada farklı çıkmadı. Aynı ekibin ineklerdeki çalışmasında en iyi aralık 7-24 saatti, yani inekte pencere daha erken kapanabilir.",
+    "<b>Sahada:</b> Düvede asıl tehlike birkaç saat erken olmak değil, ertesi güne bırakıp 32 saati geçmektir. Cinsiyeti belirlenmiş spermada çok erken tohumlamadan kaçın; ayıklama işlemi spermin dölleme süresini kısaltabilir.",
+    "<b>Kanıt:</b> çalışmalar çelişkili (cinsiyeti belirlenmiş spermada). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10571989/\">Tippenhauer ve ark., 2023</a> fark bulmadı. Etçi düvelerde ise geç tohumlama daha iyiydi (12. saatte %45,4, 28. saatte %56,5): <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12359292/\">Kasimanickam ve ark., 2025</a> (özeti okundu)"
+   ]
+  },
+  {
+   "n": 12,
+   "tarih": "2026-12-29",
+   "t": "Süperovulasyonda ilk FSH’nin günü belirleyicidir",
+   "k": "süperovulasyon",
+   "p": [
+    "Dışarıdan verilen FSH yeni folikül yaratmaz; o dalgadaki küçük folikülleri atreziden kurtarır. Dominant folikül seçilmişse (2. not) kurtarılacak folikül azalmıştır. FSH’ye dalganın başladığı gün veya bir gün önce başlamak ovulasyon sayısını artırdı; bir gün veya daha geç başlamak yanıtı düşürdü. Rastgele günde verilen GnRH hayvanların %60’ından azını ovule ettirir; ovulasyon olmazsa dalga da senkronize olmaz. Zamanlama doğru olsa da değişkenlik sürer: 2.048 etçi donör yıkamasında ortalama 6,2 transfer edilebilir embriyo alındı, yıkamaların %24’ünde ise hiç canlı embriyo yoktu.",
+    "<b>Sahada:</b> İlk FSH’den önce ovaryumları ultrasonla kontrol et: büyük bir dominant folikül mü var, yoksa 4-5 mm’lik yeni bir grup mu? Bulguyu donör kaydına yaz; kötü yıkamada önce buna bak. Hormon seçimi, doz ve sürede Türkiye’deki ruhsat/prospektüs ve kendi klinik değerlendirmen esastır.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (iki derleme; derlemelerde ovulasyon farkının sayısı verilmemiş). <a href=\"https://rnd.edpsciences.org/articles/rnd/pdf/2002/07/R2605Mapletoft.pdf?access=ok\">Mapletoft ve ark., 2002</a>; <a href=\"https://repositorio.usp.br/bitstreams/75e52e3a-15c9-4d77-a580-86598aec289c\">Mapletoft ve ark., 2018</a>"
+   ]
+  },
+  {
+   "n": 13,
+   "tarih": "2026-12-29",
+   "t": "Doğum sonrası hastalık iyileşir, izi oositte ve uterusta kalır",
+   "k": "doğum sonrası yangısal hastalıkların kalıcı etkisi",
+   "p": [
+    "Metritis, mastitis, topallık, sindirim ve solunum hastalıkları klinik olarak düzelse bile döllenmeyi ve embriyonun morulaya ulaşmasını azaltır, konseptusun gelişimini bozar. Etki 4 aydan uzun sürebilir ve hastalığın folikülün erken (preantral) ya da geç (antral) döneminde geçirilmesi sonucu değiştirmedi. Olası ana neden oosit yeterliliğinin düşmesidir, ama uterus ortamı da pay sahibidir. Yangısal hastalık geçirenlerde tohumlama başına gebelik olasılığı (odds) yaklaşık %30, buzağılama olasılığı %42 daha düşüktü.",
+    "<b>Sahada:</b> Tek inekte gebelik tutmuyorsa yalnızca uterusa değil, doğumdan beri geçirdiği tüm hastalıklara bak. Alıcı seçerken de hastalık geçmişini sor: embriyo transferi hasarlı oositi atlar, ama uterusun etkisini atlamaz (mekanizmadan çıkarım).",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (özetleri okundu). <a href=\"https://pesquisa.bvsalud.org/infofrontera/resource/es/mdl-26723113\">Ribeiro ve ark., 2016, Journal of Dairy Science</a>; <a href=\"https://m.adsa.org/2019/abs/t/79541\">Ribeiro ve ark., 2019, ADSA kongre özeti (odds rakamları)</a>"
+   ]
+  },
+  {
+   "n": 14,
+   "tarih": "2026-12-29",
+   "t": "Sıcaklık stresi önce oositi, sonra ilk günkü embriyoyu vurur",
+   "k": "sıcaklık stresi",
+   "p": [
+    "Gir ırkında, oosit toplanmadan 105-133 gün önceki sıcaklık stresi bile blastosist oluşumunu düşürdü; bu, 1. nottaki uzun folikül büyümesiyle uyumludur. Bir çalışmada döllenme kışın %88, yazın %55 idi. Embriyo en çok kızgınlıktan sonraki 1. günde hassastır; 3, 5 ve 7. günlerdeki stres blastosist oranını düşürmedi. 7. günde transfer edilen embriyo bu hassas dönemi geçtiği için alıcılardaki yaz düşüşü yalnızca %3-4 bulundu. İstisna: vitrifiye edilmiş in vitro embriyolar yazın tohumlamaya üstün çıkmadı.",
+    "<b>Sahada:</b> Yazı bugünden planla: serin aylarda donör programını yoğunlaştırıp yaza dondurulmuş embriyo ve hazır alıcı bırakmak mantıklıdır (mekanizmadan çıkarım). Sonbaharda oosit kalitesi yavaş düzelir; havalar serinleyince gebeliğin hemen yükselmesini bekleme.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (derleme). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7234026\">Hansen, 2019, Animal Reproduction</a>"
+   ]
+  },
+  {
+   "n": 15,
+   "tarih": "2026-12-30",
+   "t": "İlk hafta: embriyo önce oositin stokuyla, sonra kendi genleriyle yaşar",
+   "k": "erken embriyonik gelişim",
+   "p": [
+    "Döllenmeden sonra ilk bölünme 23-36 saatte olur; embriyo yaklaşık 60. saatte 8, 102. saatte 16 hücrelidir. Bu ana kadar oositin biriktirdiği RNA ve proteinle yaşar; kendi genleri asıl 8-16 hücre evresinde devreye girer. Bu yüzden zayıf bir oosit döllenebilir, ama embriyo bu geçişte durabilir. Embriyo yaklaşık 4. günde uterusa girer, 7-8. günde blastosist olur, 8-10. günde zonadan çıkar. Bir derlemeye göre yüksek verimli sağmal ineklerde kayıp yalnızca ilk haftada %20-50’dir.",
+    "<b>Sahada:</b> 7. gün yıkamasında 8-16 hücrede kalmış yapı görürsen sorunu yıkamada değil, önce oositte, döllenmede ve ilk 4 günün ortamında ara (mekanizmadan çıkarım). Bu yapıları “döllenmemiş” ile aynı sütuna yazma.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (derlemeler). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10251927\">Speckhart ve ark., 2023</a> (saat ve günler); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7234086\">embriyo-anne etkileşimi derlemesi</a> (kayıp oranı); <a href=\"https://connectsci.au/rd/article/38/1/RD25167/266056/Gene-editing-and-multi-omics-approaches-to-study\">gen düzenleme ve multi-omik derlemesi</a> (uterusa giriş; yalnızca arama özetindeki bölümü okundu)"
+   ]
+  },
+  {
+   "n": 16,
+   "tarih": "2026-12-30",
+   "t": "Progesteron erken yükselirse embriyo daha hızlı büyür, ama etki uterus üzerindendir",
+   "k": "korpus luteum ve progesteron",
+   "p": [
+    "Ovulasyondan sonra korpus luteum kurulur ve progesteron yükselir. Progesteron embriyoyu doğrudan büyütmez; endometriyumun salgısını değiştirir, embriyo da bu salgıyla beslenir. İlk hafta progesteronu düşük kalan hayvanda konseptus geri kalır. Bir çalışmada 3-5. günler arasında progesteronlu araç, 14. gündeki konseptus boyunu 2,1 mm’den 17,0 mm’ye çıkardı. Araç 3-7. günler arasında kalınca boy yine arttı, ama 9-14. günlerde progesteron düştü ve korpus luteum küçüldü. Yani erken destek, hayvanın kendi korpus luteumunu zayıflatabilir.",
+    "<b>Sahada:</b> Uzun konseptus, garantili gebelik demek değildir: tohumlama sonrası progesteron desteğinin gebeliğe etkisi çalışmalarda çelişkilidir; rutin uygulama yapma. Alıcıda 7. günde korpus luteumun varlığını, yerini ve kızgınlık gününü birlikte kaydet. Hormon kullanımında Türkiye’deki ruhsat/prospektüs ve kendi klinik değerlendirmen esastır.",
+    "<b>Kanıt:</b> uzamaya etkisini birkaç çalışma destekliyor; gebeliğe etkisinde çalışmalar çelişkili. <a href=\"https://publish.csiro.au/rd/Fulltext/rd12370\">3-7. gün progesteron çalışması, Reproduction, Fertility and Development</a> ve <a href=\"https://www.animal-reproduction.org/article/10.21451/1984-3143-AR867/pdf/animreprod-13-3-143.pdf\">progesteron derlemesi, Animal Reproduction 13(3)</a> (ikisinin de yalnızca özet bölümü okundu); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7234086\">embriyo-anne etkileşimi derlemesi</a>"
+   ]
+  },
+  {
+   "n": 17,
+   "tarih": "2026-12-30",
+   "t": "Üç günde 5 mm’den 25 cm’ye: gebeliğin en kritik büyümesi",
+   "k": "konseptusun uzaması",
+   "p": [
+    "Uzama 13-14. günde başlar. Konseptus yaklaşık 3 günde 5 mm’nin altından 250 mm dolayına ulaşır. Bu hızlı büyüme, luteolizi durduracak kadar interferon-tau üretmek içindir; yeterli miktar 16. güne kadar gerekir. Laktasyon tek başına uzamayı bozmuyor gibi görünüyor: 17. günde boy sağmalda 251 mm, sağmal olmayanda 200 mm idi. Asıl geride kalanlar doğum sonrası hastalık geçirenlerdi: konseptusları daha kısa, interferon-tau daha azdı. Derlemeye göre 8-27. günlerdeki kayıp ortalama %30, 28-60. günlerde %12’dir.",
+    "<b>Sahada:</b> Hastalık geçmişi alıcıda da önemlidir: gebelik kaybı embriyo transferinde sağlıklı alıcılarda %11,1, hastalık geçirenlerde %22,4 idi (13. nottaki uterus etkisini destekler). Alıcı listesine “doğumdan beri hastalık: var/yok” sütunu ekle.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (iki derleme). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536068\">Ribeiro ve ark., 2018</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7234086\">embriyo-anne etkileşimi derlemesi</a> (kayıp oranları ve 16. gün)"
+   ]
+  },
+  {
+   "n": 18,
+   "tarih": "2026-12-30",
+   "t": "Sperma çözdürmede kayıp, çoğu zaman suda değil elde olur",
+   "k": "çözdürme ve payet yönetimi",
+   "p": [
+    "Buz kristali oluşumu için tehlikeli bölge yaklaşık -50 ile 0 °C arasıdır; payet bu bölgeyi hızlı geçmelidir. 0,25 mL’lik payetin yüzeyi hacmine göre büyüktür, bu yüzden çabuk ısınır ve çabuk soğur. Derlemedeki temel öneri 35 °C suda 45 saniyedir (30-60 saniye). Payeti tanktan suya geçirme süresi en çok 3 saniye olmalıdır. Aynı anda en fazla 6 payet çözdürülmesi önerilir. Çözdürmeden tohumlamaya süre için aynı derlemede üç sınır geçer: 6-8, 10 ve 15 dakika; en kısasını hedeflemek güvenlidir.",
+    "<b>Sahada:</b> Çözdürme kabının termometresini ikinci bir termometreyle karşılaştır. Kışın pistoleyi önceden ılıt, yüklü pistoleyi ısıtıcıda veya havluya sarılı taşı. Boğanın şirketi farklı bir çözdürme talimatı veriyorsa o talimat geçerlidir.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (anlatısal derleme); süre sınırında kaynak kendi içinde tutarsız. <a href=\"https://www.cambridge.org/core/product/414EE5D0B704862B4224B5A15D3F3855/core-reader\">Diskin, 2018, animal</a>"
+   ]
+  },
+  {
+   "n": 19,
+   "tarih": "2026-12-30",
+   "t": "Donörde cinsiyeti belirlenmiş sperma: dozu artırmak farkı kapatmadı",
+   "k": "donörün tohumlanması",
+   "p": [
+    "Süperovulasyonda birçok oosit farklı saatlerde ovule olur; sperm taşınması da bozulabilir. Cinsiyeti belirlenmiş sperm burada daha çok zorlanır. 23 Holştayn düvede döllenme yaklaşık %62-64’e karşı %90,9 idi. Yıkama başına canlı embriyo 20 milyon tek doz cinsiyetli spermada 1,9, 10 milyon iki dozda 2,3, aynı düzende ayrılmamış spermada 6,3 bulundu. 32 Angus inekte 1. kalite embriyo 4,3’ten 2,3’e indi, döllenmemiş oosit 3,0’dan 5,6’ya çıktı. Embriyoların yarısı dişi sayılırsa, düve çalışmasında ayrılmamış spermadan beklenen dişi embriyo (yaklaşık 3) bile daha fazladır; bu benim hesabım, çalışmanın sonucu değildir.",
+    "<b>Sahada:</b> Donörde sperma seçerken “kaç embriyo” değil, “istediğim cinsiyetten kaç canlı embriyo” diye karşılaştır. Çalışmalar 2004 ve 2010 tarihli; güncel ürünlerin sonucu farklı olabilir, bu yüzden kararı kendi yıkama kayıtlarınla ver.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (küçük gruplar, eski ürünler). <a href=\"https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/185543/1/ID-24857-2-6.pdf\">Sartori ve ark., 2004, Animal Reproduction</a>; <a href=\"https://www.pubmed.gov/20053429/\">Angus donör çalışması, 2010</a> (özeti okundu)"
+   ]
+  },
+  {
+   "n": 20,
+   "tarih": "2026-12-30",
+   "t": "Subklinik ketozis gebeliği düşürür mü? Cevap ineğe göre değişiyor",
+   "k": "ketozis",
+   "p": [
+    "2014 meta-analizinde subklinik ketozisli ineklerde ilk tohumlamadan buzağılama olasılığı (odds) daha düşüktü (OR 0,67); gebe kalma 16-22 gün gecikti. Aynı ineklerde metritis riski 1,75, sonun atılamaması 1,52 kat yüksekti; üremeye etkinin bir bölümü bu hastalıklar üzerinden olabilir (çıkarım). 2021’de 2.024 inekte ise ilk tohumlama gebeliğinde genel olarak net bir fark çıkmadı. Fark yalnızca ilk hafta sütü düşük olan ketozisli ineklerde görüldü (risk oranı 0,62). Ketozis ilk laktasyonda %4,5, çoklu laktasyonda %19,6 idi.",
+    "<b>Sahada:</b> Tek inekte BHB yüksekse süte de bak: yüksek BHB ile düşük süt birlikteyse inek uyum sağlayamıyor olabilir; metritis ve abomazum için de muayene et. Sürü oranını ilk ve çoklu laktasyonda ayrı hesapla; ortalama, sorunu gizler.",
+    "<b>Kanıt:</b> çalışmalar çelişkili; eşikler de farklı (1,4 ve 1,2 mmol/L BHB). <a href=\"https://agris.fao.org/search/ru/records/65df3eb00f3e94b9e5d6806f\">Raboisson ve ark., 2014, meta-analiz</a> (özeti okundu); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9623760\">Rodriguez ve ark., 2021</a>"
+   ]
+  },
+  {
+   "n": 21,
+   "tarih": "2026-12-30",
+   "t": "Düvede saat, ilk tohumlamadan önce işlemeye başlar",
+   "k": "düve gelişimi ve ilk tohumlama",
+   "p": [
+    "Puberta yaştan çok, ergin ağırlığın belirli bir oranına ulaşınca gelir; bu oran ırka göre değişir. Pubertanın hedef tohumlama yaşından en az 6 hafta önce olması istenir. Buzağılıkta ağır hastalık geçirmek bu gelişimi uzun süre geri bırakabilir. Derlemeye göre sütçü düvede günlük yaklaşık 0,75 kg artış uygundur. ABD Holştaynlarında gebelik 15-16 aylıkta %57 ile zirve yaptı, daha yaşlı düvelerde düştü. En uygun ilk buzağılama yaşı 23-25 aydır; 30 aydan sonrası sürüde kısa kalmayla ilişkilidir.",
+    "<b>Sahada:</b> Kızgınlık göstermeyen tek düvede önce ağırlığına ve buzağılıktaki hastalık kaydına bak, sonra ovaryumu incele. Sürüde geç buzağılayan düveleri ikiye ayır: geç tohumlananlar (büyüme veya karar sorunu) ve geç gebe kalanlar (fertilite sorunu).",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (derleme; özeti okundu); yaş ile sürü ömrü ilişkisi neden-sonuç kanıtı değildir. <a href=\"https://www.cambridge.org/core/journals/animal/article/abs/heifer-fertility-and-carry-over-consequences-for-life-time-production-in-dairy-and-beef-cattle/A154DF0788FC05034A6491B8FD5C2500\">Wathes ve ark., 2014, animal</a>"
+   ]
+  },
+  {
+   "n": 22,
+   "tarih": "2026-12-31",
+   "t": "Embriyo, korpus luteumu uterusu susturarak korur",
+   "k": "maternal tanıma",
+   "p": [
+    "Boş inekte korpus luteumu yıkan sinyal uterustan gelir. Oksitosin uterusu uyarır, uterus da PGF2α’yı kısa atımlarla salar. Embriyonun interferon-tau’su uterusta oksitosin reseptörlerini azaltır ve bu atımları keser. Sığırda bu iş için kritik dönem yaklaşık 17-25. günlerdir. Sinyal geç veya zayıf kalırsa embriyo canlı olsa bile korpus luteum yıkılabilir.",
+    "<b>Sahada:</b> Tohumlamadan 25 günden sonra kızgınlığa dönen inekte iki olasılığı birlikte düşün: kaçırılmış kızgınlık veya bu dönemde kaybedilmiş gebelik (mekanizmadan çıkarım).",
+    "<b>Kanıt:</b> genel kabul gören bilgi (derleme). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536047\">Wiltbank ve ark., 2018, Animal Reproduction</a>"
+   ]
+  },
+  {
+   "n": 23,
+   "tarih": "2026-12-31",
+   "t": "İkinci ayda interferon biter, korpus luteumu gebe boynuz korur",
+   "k": "gebeliğin sürmesi",
+   "p": [
+    "İkinci ayda embriyo artık interferon-tau salgılamaz, ama korpus luteum yaşamayı sürdürür. Koruma büyük olasılıkla yereldir. Tohumlamadan 5 gün sonra GnRH ile ek korpus luteum oluşturulan gebe ineklerde bu görüldü. Gebeliğin karşı tarafındaki ek korpus luteumların %66’sı yıkıldı; aynı taraftakilerde bu oran %12’ydi. Karşı taraftaki yıkımların çoğu ikinci ayda oldu.",
+    "<b>Sahada:</b> Gebelik kontrolünde embriyonun tarafındaki korpus luteuma bak. Karşı taraftaki ek korpus luteumun kaybolması tek başına gebelik kaybı göstergesi değildir (çalışmadan çıkarım).",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor; korumanın nasıl olduğu henüz varsayımdır. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536047\">Wiltbank ve ark. derlemesi, 2018</a> (oranlar: Baez ve ark., 2017)"
+   ]
+  },
+  {
+   "n": 24,
+   "tarih": "2026-12-31",
+   "t": "Yıkamada kateteri derine itmek embriyo kaybettirir",
+   "k": "yıkama",
+   "p": [
+    "Aynı düvenin bir boynuzunda kateter derine, diğerinde sığ yere kondu. Boynuzun başına yakın (sığ) yerleşimde korpus luteumların %64’ü kadar yapı geri alındı. Boynuzun ucuna yakın (derin) yerleşimde bu oran %37’ydi. Çünkü balonun gerisinde kalan bölüm yıkanmaz ve oradaki embriyolar içeride kalır.",
+    "<b>Sahada:</b> Boynuzları ayrı yıkıyorsan balonu, boynuzların ayrıldığı yerin yaklaşık 5 cm önüne (boynuz ucu yönünde) yerleştir.",
+    "<b>Kanıt:</b> tek çalışma (10 Holştayn düve, iki süperovulasyon; özeti okundu). İneklerde sonuç farklı olabilir. <a href=\"https://agris.fao.org/search/ar/records/65df41fe0f3e94b9e5d6ad02\">Sartori ve ark., 2003</a>"
+   ]
+  },
+  {
+   "n": 25,
+   "tarih": "2026-12-31",
+   "t": "Pistolenin ucu sandığımız yerde olmayabilir",
+   "k": "tohumlama tekniği",
+   "p": [
+    "Röntgenle kontrol edilen bir denemede pistole ucunun yalnızca %39’u uterus gövdesindeydi. Uçların %25’i hâlâ servikste kalmıştı. Denemede 20 profesyonel tohumlamacı ve 20 yetiştirici vardı. Geri kalan uçlar bir boynuza kaçmıştı, en çok da sağ boynuza.",
+    "<b>Sahada:</b> Mezbahadan alınan uteruslarda boyalı payetle her tohumlamacıyı yılda en az bir kez sına; boyanın nerede kaldığını birlikte gör.",
+    "<b>Kanıt:</b> tek çalışma (üreme kanalı örneklerinde; yayım sayfası çalışmanın yılını vermiyor). <a href=\"https://fieldreport.caes.uga.edu/publications/B1325/improving-artificial-insemination-techniques/\">Georgia Üniversitesi, Bülten 1325, son inceleme 2017</a>. Süperovule sağmal ineklerde spermayı bilerek boynuza bırakmak döllenmeyi artırmadı; 17 düvelik küçük denemede ise artırdı: <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5942213\">Carvalho ve ark., 2013</a>"
+   ]
+  },
+  {
+   "n": 26,
+   "tarih": "2026-12-31",
+   "t": "Tek bir boğa, yaklaşık 525 bin gebelik kaybı",
+   "k": "fertilite genetiği, ölümcül haplotipler",
+   "p": [
+    "1962 doğumlu ünlü Holştayn boğası Chief’in taşıdığı gizli HH1 kusuru, tahminen 35 yılda dünyada 525 bin yavru atmaya yol açtı. Taşıyıcı boğa taşıyıcı inekle eşleşirse embriyoların dörtte biri yaşayamaz.",
+    "<b>Sahada:</b> Donör ile boğayı eşleştirmeden önce ikisinin de genomik raporunda HH1 kodunu kontrol et (C: taşıyıcı, T: test edilmiş, taşıyıcı değil).",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor; kayıp sayısı bir tahmindir. Taşıyıcı oranı 2015’te %2 dolayına inmişti. <a href=\"https://aipl.arsusda.gov/publish/jds/2016/JDS_99_8_6693_AdamsEtAl.pdf\">Adams ve ark., 2016, Journal of Dairy Science</a>; kodlar: <a href=\"https://www.holsteinusa.com/pdf/Interpreting_and_Utilizing_Haplotype_Information_1218.pdf\">Holstein USA</a> (arama özetindeki bölümü okundu)"
+   ]
+  },
+  {
+   "n": 27,
+   "tarih": "2027-01-01",
+   "t": "Buzağının hücreleri annenin hücreleriyle kaynaşır",
+   "k": "plasentanın kurulması",
+   "p": [
+    "Plasentadaki iki çekirdekli hücreler rahim yüzeyine geçer ve annenin hücreleriyle birleşir. Taşıdıkları hormon ve proteinleri böylece annenin damarlarının yanına bırakırlar. Plasentomlar, yani anne ile yavru arasındaki alışveriş düğmeleri, ancak 30-60. günlerde kurulur. İkinci aydaki gebelik kayıpları da bu kurulma dönemine denk gelir.",
+    "<b>Kanıt:</b> genel kabul gören bilgi (derleme ve araştırma makalesinin giriş bölümü). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10041116\">Davenport ve ark., 2023, PNAS</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9476219\">iki çekirdekli hücre derlemesi</a>"
+   ]
+  },
+  {
+   "n": 28,
+   "tarih": "2027-01-01",
+   "t": "Embriyo ölür, kan testi bir süre daha “gebe” der",
+   "k": "gebelik teşhisi",
+   "p": [
+    "PAG testi, gebelik kaybını ultrasondan 7-14 gün geç fark eder. Çünkü test embriyoyu değil, 27. nottaki iki çekirdekli hücrelerin yaptığı proteini ölçer. Embriyo ölünce bu protein kandan hemen temizlenmez. Ultrason ise kalp atışını, yani canlılığı gösterir.",
+    "<b>Sahada:</b> PAG pozitif ineği ikinci kontrol yapmadan kesin gebe sayma; PAG ile tekrar bakacaksan 74. günü bekle, çünkü arada PAG gebe inekte de düşer.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (derleme). <a href=\"https://iris.unito.it/bitstream/2318/1596973/2/Fricke%20et%20al.%2C%202016%20Methods%20for%20preg%20Dx%20Vet%20Clin%20NA.pdf\">Fricke ve ark., 2016</a>"
+   ]
+  },
+  {
+   "n": 29,
+   "tarih": "2027-01-01",
+   "t": "Aynı uzman, aynı embriyoya ikinci bakışta farklı not verebilir",
+   "k": "embriyo değerlendirme",
+   "p": [
+    "Altı deneyimli uzman, embriyolara video üzerinden not verdi; bazı embriyolar kayıtta tekrarlandı. Kalite notu, tekrarların yalnızca yaklaşık üçte ikisinde aynı çıktı. Gelişme evresinde tutarlılık çok daha yüksekti. Uzmanlar çok iyi ve ölü embriyoda daha çok anlaştı; karışıklık 2. ve 3. kalitedeydi.",
+    "<b>Sahada:</b> 2. ve 3. kalite arasında kaldığın embriyoyu pipetle çevir, her yanına bak ve mümkünse ikinci bir kişiye de not verdir.",
+    "<b>Kanıt:</b> tek çalışma (40 değerlendirme, video üzerinden; özeti okundu). <a href=\"https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/29536435\">Farin ve ark., 1995</a>. Kalite farkı gebeliğe yansır: 618 taze transferde 30. gün gebeliği 1. kalitede %44, 2. kalitede %33 idi: <a href=\"https://link.springer.com/article/10.1007/s11250-020-02287-6\">Erdem ve ark., 2020</a> (özeti okundu). Çevirerek bakma önerisi: <a href=\"https://www.fao.org/4/t0117e/T0117E07.htm\">FAO kılavuzu</a>",
+    "Gerçek görüntü: <a href=\"https://visgar.vetmed.ufl.edu/en_bovrep/in-vivo-embryos/in-vivo-embryos.html\">döllenmemiş oosit, kalitelerine göre morula ve dejenere embriyolar, Florida Üniversitesi, The Drost Project</a>"
+   ]
+  },
+  {
+   "n": 30,
+   "tarih": "2027-01-01",
+   "t": "Spermlerin çoğu 12 saat içinde geri akar",
+   "k": "spermin dişi genital kanalında taşınması",
+   "p": [
+    "Tohumlanan spermlerin yaklaşık %60’ı, 12 saat içinde mukusla dışarı aktı. Genital kanalda yalnızca %6,5’i kaldı.",
+    "<b>Sahada:</b> Pistolenin ucu serviksi mutlaka geçsin; sperma servikse bırakılınca ilk saatlerdeki geri akış daha fazlaydı.",
+    "<b>Kanıt:</b> tek çalışma (6 inek; spermanın yaklaşık %70’i anormal olan tek boğa; özeti okundu). <a href=\"https://pure.psu.edu/en/publications/distribution-and-retention-of-spermatozoa-with-acrosomal-and-nucl/\">Mitchell ve ark., 1985</a>. Serviks karşılaştırması: <a href=\"https://searchworks.jioinstitute.edu.in/articles/edo__ejs46986901\">düve çalışması, 1989</a> (özeti okundu)"
+   ]
+  },
+  {
+   "n": 31,
+   "tarih": "2027-01-01",
+   "t": "Kuru dönemde serinletilmeyen ineğin bedelini kızı öder",
+   "k": "fötal programlama",
+   "p": [
+    "Yazın kuru dönemde yalnızca gölge verilen ineklerin kızları, fan ve ıslatmayla serinletilenlerin kızlarından yaklaşık 5 ay daha kısa süre verimli kaldı. İlk üç laktasyonda daha az süt de verdiler. Tohumlama başına gebelikte ise anlamlı fark çıkmadı. Yani kayıp gebelik oranında değil, sütte ve sürüde kalma süresinde görüldü.",
+    "<b>Sahada:</b> Fan ve ıslatma yalnızca sağmallarda mı, kuru ineklerde ve gebe düvelerde de var mı, yaz gelmeden kontrol et (düveler için çıkarımdır).",
+    "<b>Kanıt:</b> tek çalışma (Florida’da tek sürü, 10 yıllık kayıt, 156 kız). <a href=\"https://mro.massey.ac.nz/server/api/core/bitstreams/a70bbc6d-04a7-460b-997e-d58fa677e11f/content\">Laporta ve ark., 2020, Journal of Dairy Science</a>"
+   ]
+  }
+ ]
+}
