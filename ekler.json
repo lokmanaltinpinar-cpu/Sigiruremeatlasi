@@ -176,7 +176,7 @@
     "tr": [
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11054615/\">Interval from Oestrus to Ovulation in Dairy Cows—A Key Factor for Insemination Time: A Review</a> (De Rensis ve ark., 2024, Veterinary Sciences; ücretsiz tam metin, İngilizce)",
      "<b>Neden okumalı:</b> 8-11. notları tek zaman çizgisinde birleştiriyor.",
-     "<b>Özet:</b> Sütçü ineklerin çoğu kızgınlığın başlamasından 24-33 saat sonra ovule olur, ama bireysel farklar tek bir “doğru saat” belirlemeyi zorlaştırır. Yazarlar konvansiyonel spermada ovulasyondan yaklaşık 7-18 saat öncesini, cinsiyeti belirlenmiş spermada ovulasyona daha yakın tohumlamayı öneriyor. Sıcaklık stresi, yüksek süt verimi ve enfeksiyon ovulasyonun zamanını veya gerçekleşmesini etkiliyor. Zamanlama riskliyse GnRH bir seçenek olarak tartışılıyor. Sınırlılık: farklı kızgınlık tespit yöntemleri kullanan çalışmalar birlikte yorumlanmış; laktasyon sayısının etkisi çelişkili. Makalenin tamamına değil, büyük bölümüne ulaşabildim."
+     "<b>Özet:</b> Sütçü ineklerin çoğu östrusun başlamasından 24-33 saat sonra ovule olur, ama bireysel farklar tek bir “doğru saat” belirlemeyi zorlaştırır. Yazarlar konvansiyonel spermada ovulasyondan yaklaşık 7-18 saat öncesini, cinsiyeti belirlenmiş spermada ovulasyona daha yakın tohumlamayı öneriyor. Sıcaklık stresi, yüksek süt verimi ve enfeksiyon ovulasyonun zamanını veya gerçekleşmesini etkiliyor. Zamanlama riskliyse GnRH bir seçenek olarak tartışılıyor. Sınırlılık: farklı östrus tespit yöntemleri kullanan çalışmalar birlikte yorumlanmış; laktasyon sayısının etkisi çelişkili. Makalenin tamamına değil, büyük bölümüne ulaşabildim."
     ],
     "en": [
      "Interval from Oestrus to Ovulation in Dairy Cows—A Key Factor for Insemination Time: A Review (De Rensis et al., 2024, Veterinary Sciences; free full text, in English)",
@@ -186,7 +186,7 @@
    },
    "oneri": {
     "tr": [
-     "Son 6 ayın tohumlamalarında “kızgınlık başlangıcı (aktivite alarmı) – tohumlama” süresini çıkar ve 0-8, 9-16, 17-24, 25-32 ve 32 saat üstü diye grupla. Alarm saati yoksa bu haftadan itibaren kızgınlığın ilk görüldüğü saati ve tohumlama saatini kaydettir.",
+     "Son 6 ayın tohumlamalarında “östrus başlangıcı (aktivite alarmı) – tohumlama” süresini çıkar ve 0-8, 9-16, 17-24, 25-32 ve 32 saat üstü diye grupla. Alarm saati yoksa bu haftadan itibaren östrusun ilk görüldüğü saati ve tohumlama saatini kaydettir.",
      "<b>Bakılacak gösterge:</b> her grupta tohumlama başına gebelik; düve, ilk laktasyon ve çoklu laktasyon ayrı, konvansiyonel ve cinsiyeti belirlenmiş sperma ayrı. 32 saat üstünde kalanların oranı yüksekse sorun spermada değil, iş akışında olabilir. Az sayılı gruplardan kesin sonuç çıkarma.",
      "Bu öneri ilaç veya protokol değişikliği içermez. Böyle bir değişiklikte Türkiye'deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
     ],
@@ -200,7 +200,7 @@
     {
      "n": 8,
      "dosya": "sekil/2026-12-29-8.png",
-     "alt": "Şekil 1. Kızgınlıktan ovulasyona olayların sırası (Figure 1. Order of events from estrus to ovulation). Aralıklar yaklaşıktır; metafaz II aralığı iki kaynağın toplamından hesaplandı. Kaynak: De Rensis ve ark., 2024; Dadarwal ve ark., 2015."
+     "alt": "Şekil 1. Östrustan ovulasyona olayların sırası (Figure 1. Order of events from estrus to ovulation). Aralıklar yaklaşıktır; metafaz II aralığı iki kaynağın toplamından hesaplandı. Kaynak: De Rensis ve ark., 2024; Dadarwal ve ark., 2015."
     },
     {
      "n": 11,
@@ -290,8 +290,8 @@
    },
    "oneri": {
     "tr": [
-     "Son 10 donör yıkamasının kaydını aç ve yapıları dört sütuna ayır: döllenmemiş, erken evrede durmuş (8-16 hücre), dejenere, transfer edilebilir. Her satıra sperma türünü (konvansiyonel/cinsiyeti belirlenmiş), boğayı ve tohumlama saatlerini ekle.",
-     "Bakılacak gösterge: sperma türüne ve boğaya göre döllenme oranı ile yıkama başına transfer edilebilir embriyo. Döllenmemiş çoksa sperma, çözdürme ve zamanlamaya; dejenere veya durmuş çoksa oosit kalitesine ve donörün son aylarına bak. On yıkama yön gösterir, kesin sonuç vermez.",
+     "Son 10 donör yıkamasının kaydını aç ve yapıları dört sütuna ayır: fertilize olmamış, erken evrede durmuş (8-16 hücre), dejenere, transfer edilebilir. Her satıra sperma türünü (konvansiyonel/cinsiyeti belirlenmiş), boğayı ve tohumlama saatlerini ekle.",
+     "Bakılacak gösterge: sperma türüne ve boğaya göre fertilizasyon oranı ile yıkama başına transfer edilebilir embriyo. Fertilize olmamış çoksa sperma, çözdürme ve zamanlamaya; dejenere veya durmuş çoksa oosit kalitesine ve donörün son aylarına bak. On yıkama yön gösterir, kesin sonuç vermez.",
      "Bu öneri ilaç, hormon veya protokol değişikliği içermez. Böyle bir değişiklikte Türkiye’deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
     ],
     "en": [
@@ -366,7 +366,7 @@
     "tr": [
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536047\">Physiological mechanisms involved in maintaining the corpus luteum during the first two months of pregnancy</a> (Wiltbank ve ark., 2018, Animal Reproduction; ücretsiz tam metin, İngilizce)",
      "Neden okumalı: 22 ve 23. notların kaynağıdır; birinci ve ikinci ayda korumanın neden farklı olduğunu anlatır.",
-     "Özet: İlk ayda korpus luteumu interferon-tau korur, ikinci ayda bu koruma biter. Buna rağmen ikinci ayda kayıp tohumlanan sağmal ineklerde ortalama %12, embriyo alıcılarında %16-17 dolayındadır. Sınırlılık: kaybı embriyonun mu, korpus luteumun mu başlattığı bilinmiyor; yazarların ikinci ay modeli kendi deyimleriyle varsayımdır. Uzun makalenin ilk bölümünü okudum, tamamını değil."
+     "Özet: İlk ayda corpus luteumu interferon-tau korur, ikinci ayda bu koruma biter. Buna rağmen ikinci ayda kayıp tohumlanan sağmal ineklerde ortalama %12, embriyo alıcılarında %16-17 dolayındadır. Sınırlılık: kaybı embriyonun mu, corpus luteumun mu başlattığı bilinmiyor; yazarların ikinci ay modeli kendi deyimleriyle varsayımdır. Uzun makalenin ilk bölümünü okudum, tamamını değil."
     ],
     "en": [
      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9536047\">Physiological mechanisms involved in maintaining the corpus luteum during the first two months of pregnancy</a> (Wiltbank et al., 2018, Animal Reproduction; free full text, in English)",
@@ -377,7 +377,7 @@
    "oneri": {
     "tr": [
      "Sonraki 10 donörde, ilk yıkamadan 1 saat sonra ikinci bir yıkama yap ve çıkan yapıları ayrı say. 319 Holştayn inekte ilk yıkama ortalama 5,9, ikincisi 2,3 transfer edilebilir embriyo daha verdi (<a href=\"https://www.publish.csiro.au/RD/RDv21n1Ab139\">Dupras ve Chorfi, 2008, kongre özeti</a>). Kazanç sende daha az olabilir: tek yıkamalı karşılaştırma grubu yoktu, eski bir <a href=\"https://www.fao.org/4/t0117e/T0117E05.htm\">FAO kılavuzu</a> ise yaklaşık %10 artış bildirir.",
-     "Bakılacak gösterge: donör başına geri alma oranı (bulunan toplam yapı / sayılan korpus luteum). Epidural veya başka ilaç gerekirse Türkiye’deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
+     "Bakılacak gösterge: donör başına geri alma oranı (bulunan toplam yapı / sayılan corpus luteum). Epidural veya başka ilaç gerekirse Türkiye’deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
     ],
     "en": [
      "In your next 10 donors, do a second flush 1 hour after the first and count the structures separately. In 319 Holstein cows, the first flush gave an average of 5.9 transferable embryos, and the second gave 2.3 more (<a href=\"https://www.publish.csiro.au/RD/RDv21n1Ab139\">Dupras and Chorfi, 2008, conference abstract</a>). Your gain may be smaller: there was no single-flush comparison group, and an older <a href=\"https://www.fao.org/4/t0117e/T0117E05.htm\">FAO manual</a> reports about 10% more embryos.",
@@ -465,7 +465,7 @@
    },
    "sinav": {
     "tr": [
-     "1. Bir donörün yıkamasında yapıların çoğu döllenmiş ama dejenere çıktı. Kayıttan, tohumlamayla ilgili ilk neyi kontrol edersin ve neden?",
+     "1. Bir donörün yıkamasında yapıların çoğu fertilize ama dejenere çıktı. Kayıttan, tohumlamayla ilgili ilk neyi kontrol edersin ve neden?",
      "2. Aktivite alarmı gece gelen bir düve ertesi akşama bırakılmak isteniyor. Asıl tehlike nedir?",
      "3. Embriyo transferi zayıf oositi atlar. Öyleyse doğum sonrası hastalık geçirmiş bir inek neden yine de riskli bir alıcıdır?",
      "4. Süperovulasyona başlarken ovaryumda büyük bir dominant folikül var. Bu, yanıtı neden düşürür?",
@@ -474,8 +474,8 @@
    },
    "cevap": {
     "tr": [
-     "1. Tohumlama saatini ovulasyona göre kontrol et. Geç tohumlamada oosit döllenebilir, ama yaşlandığı için iyi embriyo zor çıkar. (10. not)",
-     "2. Kızgınlık başlangıcından sonra 32 saatin geçilmesidir; Holştayn düvelerde gebelik bu sınırdan sonra belirgin düştü. (11. not)",
+     "1. Tohumlama saatini ovulasyona göre kontrol et. Geç tohumlamada oosit fertilize olabilir, ama yaşlandığı için iyi embriyo zor çıkar. (10. not)",
+     "2. Östrus başlangıcından sonra 32 saatin geçilmesidir; Holştayn düvelerde gebelik bu sınırdan sonra belirgin düştü. (11. not)",
      "3. Hastalığın etkisi uterusta da kalır. Konseptus daha kısa kalabilir ve daha az interferon-tau üretebilir. (13 ve 17. notlar)",
      "4. Dominant folikül seçildiyse küçük foliküllerin çoğu gerilemeye başlamıştır. FSH yeni folikül yaratmaz, yalnızca var olan küçükleri kurtarır. (2 ve 12. notlar)",
      "5. Embriyo yakın zamanda ölmüş olabilir; PAG kandan hemen temizlenmez. İneği gebe yazma, ultrasonu kısa süre sonra tekrarla ve sonuca göre karar ver. (28. not)"
@@ -557,7 +557,7 @@
    },
    "oneri": {
     "tr": [
-     "60. gün dolayındaki gebelik kontrolüne üç seçenekli bir kayıt ekle: tek, ikiz aynı boynuz, ikiz ayrı boynuz. Aynı boynuzda ikiz taşıyanları ayrı listeye al ve gebeliğin ortasında yeniden kontrol et.",
+     "60. gün dolayındaki gebelik kontrolüne üç seçenekli bir kayıt ekle: tek, ikiz aynı cornu uteri, ikiz ayrı cornu uteri. Aynı cornu uteride ikiz taşıyanları ayrı listeye al ve gebeliğin ortasında yeniden kontrol et.",
      "İlaç veya hormon gerekirse Türkiye’deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
     ],
     "en": [

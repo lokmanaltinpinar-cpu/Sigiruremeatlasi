@@ -74,6 +74,9 @@ if len(sys.argv) > 2:
 g = {k: v for k, v in g.items() if v}
 j = json.load(open(HEDEF, encoding="utf-8")) if os.path.exists(HEDEF) else {"surum": 1, "gunler": []}
 if "sekil" not in g: g.update({"sekil": x["sekil"] for x in j["gunler"] if x["tarih"] == tarih and "sekil" in x})
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import terim
+g = terim.gez(g, ureme=True, dogum=False)
 j["gunler"] = sorted([x for x in j["gunler"] if x["tarih"] != tarih] + [g], key=lambda x: x["tarih"])
 json.dump(j, open(HEDEF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(tarih, "| Türkçe not", len(gorulen), "| İngilizce", len(g.get("en", [])), "| şekil", [z["n"] for z in g.get("sekil", [])], "beklenen", sekilli, "| bölümler", [k for k in g if k not in ("tarih", "en", "sekil")])

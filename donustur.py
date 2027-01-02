@@ -37,6 +37,8 @@ for a,b in re.findall(r"<paragraph([^>]*)>(.*?)</paragraph>",x,re.S):
     s=s.replace('<bold>','\x01b\x02').replace('</bold>','\x01/b\x02')
     s=re.sub('<[^>]+>','',s).replace('\x01','<').replace('\x02','>')
     cur['p'].append(pis(s.strip()))
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import terim
+notes=terim.gez(notes,ureme=True,dogum=False)
 eski=json.load(open(HEDEF,encoding='utf-8'))['notlar'] if os.path.exists(HEDEF) else []
 if len(notes)<len(eski): sys.exit(f'Durduruldu: belgede {len(notes)} not var, yayında {len(eski)}')
 json.dump({'surum':1,'guncelleme':max(n['tarih'] for n in notes),'notlar':notes},open(HEDEF,'w',encoding='utf-8'),ensure_ascii=False,indent=1)

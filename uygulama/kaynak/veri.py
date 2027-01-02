@@ -1,4 +1,4 @@
-import json,re,subprocess
+import json,os,re,subprocess
 from urllib.parse import quote
 old=open('atlas53.html').read()
 core=old[old.index('/* ---- çizim'):old.index('/* ---- uygulama')]
@@ -96,6 +96,12 @@ ph={
 open('core.js','w').write(core)
 open('/tmp/l.js','w').write("const V='';"+core+";console.log(JSON.stringify(A.map(([k,r])=>[k,r.map(x=>x.map((v,i)=>i==3?(v?1:0):v))])))")
 L=json.loads(subprocess.check_output(['node','/tmp/l.js'],text=True))
+import sys;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'));import terim
+ce=lambda t:terim.baslik(t,ureme=True,dogum=True)
+L=[[ce(k),[[ce(v) if i in(1,3+1,5) and isinstance(v,str) else v for i,v in enumerate(x)] for x in r]] for k,r in L]
+ref={k:(ce(a),b) for k,(a,b) in ref.items()};ph={k:[(a,ce(b),c,d) for a,b,c,d in v] for k,v in ph.items()}
+g=next(x for k,r in L for x in r if x[0]=='genital-kanal');assert 'Fertilizasyon oviduktta olur.' in g[4]
+g[4]=g[4].replace('Fertilizasyon oviduktta olur.','İnfundibulum ovulasyonla atılan oositi yakalar; fertilizasyon oviduktun ampulla bölümünde olur.')
 ids={x[0] for k,r in L for x in r};print(len(L),len(ids),'fark',ids^set(M),set(ph)-ids,'metinde tabanca',core.count('abanca'))
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 open('data.js','w').write('const LIST=%s,REF=%s,MAP=%s,PH=%s;'%(J(L),J(ref),J({k:[v[0].split(),v[1]] for k,v in M.items()}),J(ph)))

@@ -9,6 +9,7 @@ Telefondaki Sığır Üreme Atlası uygulamasının güncel notları burada duru
 - `sekil/`: notların şekilleri
 - `mailden.py`: günlük not mailinden ve PDF ekinden `ekler.json` ile şekilleri üretir
 - `donustur.py`: not arşivinden `notlar.json` üretir
+- `terim.py`: metinleri veteriner terminolojisine çevirir (rahim boynuzu → cornu uteri); günlük notlara ve kütüphaneye kendiliğinden uygulanır, yeni karşılıklar buraya eklenir
 - `kontrol.py`: yüklemeden önce biçimi ve özel bilgi olup olmadığını denetler
 
 Kural: Buraya yalnızca genel bilimsel bilgi konur. İşletmeye, kişilere veya hayvan kayıtlarına ait hiçbir bilgi konmaz.

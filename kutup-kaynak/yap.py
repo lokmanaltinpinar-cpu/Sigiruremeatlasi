@@ -80,3 +80,4 @@ hata+=[('eski kayıp',i) for i in OLD if i not in ids]
 print(say,len(D),'ders',len(S),'kayıt');[print('!',h) for h in hata]
 o='{"surum":2,"guncelleme":"2027-01-02",\n"dersler":'+json.dumps(D,ensure_ascii=False,separators=(',',':'))+',\n"sayfalar":[\n'+',\n'.join(json.dumps(p,ensure_ascii=False,separators=(',',':')) for p in S)+'\n]}\n'
 open(R+'kutuphane.json','w').write(o)
+subprocess.run([sys.executable,R+'terim.py'],cwd=R,check=True) # veteriner terminolojisi
