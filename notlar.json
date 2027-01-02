@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2027-01-01",
+ "guncelleme": "2027-01-02",
  "notlar": [
   {
    "n": 1,
@@ -341,6 +341,61 @@
     "Yazın kuru dönemde yalnızca gölge verilen ineklerin kızları, fan ve ıslatmayla serinletilenlerin kızlarından yaklaşık 5 ay daha kısa süre verimli kaldı. İlk üç laktasyonda daha az süt de verdiler. Tohumlama başına gebelikte ise anlamlı fark çıkmadı. Yani kayıp gebelik oranında değil, sütte ve sürüde kalma süresinde görüldü.",
     "<b>Sahada:</b> Fan ve ıslatma yalnızca sağmallarda mı, kuru ineklerde ve gebe düvelerde de var mı, yaz gelmeden kontrol et (düveler için çıkarımdır).",
     "<b>Kanıt:</b> tek çalışma (Florida’da tek sürü, 10 yıllık kayıt, 156 kız). <a href=\"https://mro.massey.ac.nz/server/api/core/bitstreams/a70bbc6d-04a7-460b-997e-d58fa677e11f/content\">Laporta ve ark., 2020, Journal of Dairy Science</a>"
+   ]
+  },
+  {
+   "n": 32,
+   "tarih": "2027-01-02",
+   "t": "İkizler aynı boynuzdaysa yavru atma riski çok yüksektir",
+   "k": "ikizlik ve gebelik kaybı",
+   "p": [
+    "60. gün dolayında canlı ikiz taşıyan ineklerin izleminde, ikizler aynı boynuzdaysa gebeliklerin yaklaşık %40’ı, ayrı boynuzlardaysa yaklaşık %1’i yavru atmayla bitti. Bu kayıplar gebeliğin ortasında, ortalama 174. günde oldu.",
+    "<b>Sahada:</b> 60. gün kontrolünde iki korpus luteum görürsen, özellikle aynı ovaryumdaysa, ikizi ara ve hangi boynuzda olduklarını yaz.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor; aynı araştırma grubunun sürüleri, Neospora negatif inekler. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8668370\">López-Gatius ve ark., 2021</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7699672\">López-Gatius ve ark., 2020</a>"
+   ]
+  },
+  {
+   "n": 33,
+   "tarih": "2027-01-02",
+   "t": "Neospora pozitif donörden temiz buzağı alınabilir",
+   "k": "Neospora ve anneden yavruya bulaşma",
+   "p": [
+    "Anne karnında bulaşan Neospora, buzağıya genetik annesinden değil, onu taşıyan inekten geçer. Pozitif donörlerin embriyoları 50 negatif alıcıya verildi ve hiçbirinde bulaşma görülmedi. Pozitif alıcıların buzağılarının çoğu ise enfekteydi. Embriyolar transferden önce IETS kurallarına göre yıkanmış ve tripsinle işlenmişti.",
+    "<b>Sahada:</b> Yalnızca donörü değil, alıcıları da transferden önce Neospora yönünden test et; pozitif alıcıya embriyo koyma.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor; pozitif alıcı grubu çok küçüktü (8 hayvan). <a href=\"https://bovine-ojs-tamu.tdl.org/AABP/article/view/5221/5091\">Baillargeon ve ark., 2001</a>; <a href=\"https://agris.fao.org/search/ru/records/65df593e0f3e94b9e5d7a624\">Campero ve ark., 2003</a> (özeti okundu; pozitif ineklerden embriyo transferiyle doğan 15 düvenin hepsi negatifti)"
+   ]
+  },
+  {
+   "n": 34,
+   "tarih": "2027-01-02",
+   "t": "Payet -7 °C’de hâlâ sıvı olabilir: buzu sen başlatmalısın",
+   "k": "dondurma",
+   "p": [
+    "Dondurma sıvısı donma noktasına gelince hemen donmaz. Kendi haline bırakılırsa buz, -5 ile -15 °C arasında rastgele bir anda başlar. Soğuk forsepsle dokununca (kristallendirme, seeding) buz erken ve kontrollü oluşur. Embriyo da yavaş soğurken suyunu dışarı verecek zamanı bulur. Su içeride kalırsa hücre içinde buz oluşabilir ve embriyo ölebilir.",
+    "<b>Sahada:</b> Cihaz kristallendirmeyi kendisi yapsa bile, soğutma devam etmeden önce her payette buzun oluştuğunu gözünle kontrol et.",
+    "<b>Kanıt:</b> genel kabul gören bilgi (kılavuzlar). <a href=\"https://fao.org/4/i3017e/i3017e04.pdf\">FAO dondurma kılavuzu, 2012</a>; <a href=\"https://www.fao.org/4/t0117e/T0117E09.htm\">FAO embriyo transferi kılavuzu, 1991</a>. Sıcaklık ve süreler kullandığın sıvıya göre değişir; üreticinin talimatı esastır."
+   ]
+  },
+  {
+   "n": 35,
+   "tarih": "2027-01-02",
+   "t": "Milyonlarca spermden yumurtaya birkaç tanesi ulaşır",
+   "k": "spermin yumurtaya ulaşması ve boğa farkı",
+   "p": [
+    "Yaklaşık bin yumurta ve embriyo incelendi; yarısında zara takılan ek sperm sayısı 2-3’ü geçmiyordu. Döllenmemiş yumurtaların en az yarısında ise hiç sperm yoktu. Bazı boğalarda doz artınca gebelik artar. Bazılarında artmaz; çünkü spermleri yumurtayı döller, ama embriyoyu yaşatamaz.",
+    "<b>Sahada:</b> Bir boğanın gebeliği düşükse dozu artırmadan önce anormal sperm oranına bak; gerekirse boğayı değiştir.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (aynı araştırma grubunun kendi çalışmalarını derlediği bildiri). <a href=\"https://cdn.ymaws.com/www.therio.org/resource/collection/6A6FAB8E-2FB3-4B35-8590-2B95651635D0/2003_38.pdf\">Saacke, 2003</a>"
+   ]
+  },
+  {
+   "n": 36,
+   "tarih": "2027-01-02",
+   "t": "Topal inekte folikül normal büyür, ama ovule olmayabilir",
+   "k": "topallık",
+   "p": [
+    "Topallık folikülün çapını ve büyüme hızını değiştirmedi. Yine de topal ineklerin %71’i, topal olmayanların %94’ü ovule oldu. Ovule olmayan topal ineklerde LH atımları daha seyrek, östradiol daha düşüktü. Yani ultrasonda büyük folikül görmek, topal inekte ovulasyon garantisi değildir.",
+    "<b>Sahada:</b> Topal alıcıda yalnızca kızgınlık kaydına güvenme; transfer günü korpus luteumu ultrasonla doğrula.",
+    "<b>Kanıt:</b> birkaç çalışma destekliyor (aynı ekip, küçük gruplar; doğumdan sonra 30-80. günlerde senkronize edilen inekler). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2651481\">Morris ve ark., 2009</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3156299\">Morris ve ark., 2011</a> (hormon sonuçları; özeti okundu)"
    ]
   }
  ]

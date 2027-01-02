@@ -493,6 +493,85 @@
      "alt": "Temsili çizimdir, ölçekli değildir. Kaynak: Davenport ve ark., 2023, PNAS; Fricke ve ark., 2016"
     }
    ]
+  },
+  {
+   "tarih": "2027-01-02",
+   "en": [
+    {
+     "n": 32,
+     "t": "Twins in the same horn carry a very high abortion risk",
+     "p": [
+      "Cows carrying live twins at about day 60 were followed. About 40% of the pregnancies ended in abortion when both twins were in the same horn, but only about 1% when there was one twin in each horn. These losses happened in mid-pregnancy, on day 174 on average.",
+      "<b>In the field:</b> If you see two corpora lutea at the day-60 check, especially on the same ovary, look for twins and record which horn they are in.",
+      "<b>Evidence:</b> supported by several studies; herds of the same research group, Neospora-negative cows. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8668370\">López-Gatius et al., 2021</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7699672\">López-Gatius et al., 2020</a>"
+     ]
+    },
+    {
+     "n": 33,
+     "t": "A Neospora-positive donor can give a clean calf",
+     "p": [
+      "When Neospora passes before birth, it comes from the cow that carries the calf, not from the genetic mother. Embryos from positive donors were placed in 50 negative recipients, and no transmission was found. Most calves of positive recipients were infected. Before transfer, the embryos were washed by IETS rules and treated with trypsin.",
+      "<b>In the field:</b> Test the recipients for Neospora before transfer, not only the donor; do not put an embryo into a positive recipient.",
+      "<b>Evidence:</b> supported by several studies; the positive recipient group was very small (8 animals). <a href=\"https://bovine-ojs-tamu.tdl.org/AABP/article/view/5221/5091\">Baillargeon et al., 2001</a>; <a href=\"https://agris.fao.org/search/ru/records/65df593e0f3e94b9e5d7a624\">Campero et al., 2003</a> (abstract read; all 15 heifers born by embryo transfer from positive cows were negative)"
+     ]
+    },
+    {
+     "n": 34,
+     "t": "The straw may still be liquid at -7 °C: you must start the ice",
+     "p": [
+      "Freezing medium does not freeze as soon as it reaches its freezing point. If left alone, ice starts at a random moment between -5 and -15 °C. Touching the straw with cold forceps (seeding) starts the ice early and under control. The embryo then has time to lose water during slow cooling. If water stays inside, ice can form in the cells and the embryo may die.",
+      "<b>In the field:</b> Even if the machine seeds automatically, check with your own eyes that ice has formed in every straw before cooling continues.",
+      "<b>Evidence:</b> generally accepted knowledge (manuals). <a href=\"https://fao.org/4/i3017e/i3017e04.pdf\">FAO cryoconservation guidelines, 2012</a>; <a href=\"https://www.fao.org/4/t0117e/T0117E09.htm\">FAO embryo transfer manual, 1991</a>. Temperatures and times depend on your medium; follow the manufacturer’s instructions."
+     ]
+    },
+    {
+     "n": 35,
+     "t": "Out of millions of sperm, only a few reach the egg",
+     "p": [
+      "About one thousand eggs and embryos were examined; in half of them, no more than 2-3 extra sperm were attached to the outer coat. At least half of the unfertilized eggs had no sperm at all. In some bulls, a higher dose raises pregnancy. In others it does not, because their sperm can fertilize the egg but cannot keep the embryo alive.",
+      "<b>In the field:</b> If a bull has low pregnancy results, check his abnormal sperm percentage before raising the dose; change the bull if needed.",
+      "<b>Evidence:</b> supported by several studies (a conference paper in which one research group reviews its own work). <a href=\"https://cdn.ymaws.com/www.therio.org/resource/collection/6A6FAB8E-2FB3-4B35-8590-2B95651635D0/2003_38.pdf\">Saacke, 2003</a>"
+     ]
+    },
+    {
+     "n": 36,
+     "t": "In a lame cow the follicle grows normally, but may not ovulate",
+     "p": [
+      "Lameness did not change follicle diameter or growth rate. Still, 71% of lame cows ovulated, compared with 94% of non-lame cows. Lame cows that did not ovulate had fewer LH pulses and lower estradiol. So a large follicle on ultrasound does not guarantee ovulation in a lame cow.",
+      "<b>In the field:</b> In a lame recipient, do not rely only on the heat record; confirm the corpus luteum by ultrasound on transfer day.",
+      "<b>Evidence:</b> supported by several studies (same team, small groups; cows synchronized 30-80 days after calving). <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2651481\">Morris et al., 2009</a>; <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3156299\">Morris et al., 2011</a> (hormone results; abstract read)"
+     ]
+    }
+   ],
+   "makale": {
+    "tr": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6815740\">Direct transfer of frozen-thawed bovine embryos and its application in cattle reproduction management</a> (Dochi, 2019, Journal of Reproduction and Development; ücretsiz tam metin, İngilizce)",
+     "Neden okumalı: 34. nottaki dondurmadan alıcıya kadar uzanan adımları tek yazıda topluyor.",
+     "Özet: Dondurulmuş embriyoda gebelik düve alıcılarda %46, bir kez doğurmuş ineklerde %34, daha çok doğurmuşlarda %24-29 bulundu. Sahada çözdürmeden transferin bitişine kadar 11 dakikadan uzun süre geçince gebelik düştü. Sınırlılık: tek yazarın derlemesidir ve ağırlıkla Japonya’daki uygulamayı anlatır; makalenin ilgili bölümlerini okudum, tamamını değil."
+    ],
+    "en": [
+     "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6815740\">Direct transfer of frozen-thawed bovine embryos and its application in cattle reproduction management</a> (Dochi, 2019, Journal of Reproduction and Development; free full text, in English)",
+     "Why read it: it brings together the steps from freezing (note 34) to the recipient in one paper.",
+     "Summary: With frozen embryos, pregnancy was 46% in heifer recipients, 34% in cows that had calved once, and 24-29% in cows that had calved more often. On farms, pregnancy fell when more than 11 minutes passed from thawing to the end of transfer. Limitation: it is a review by one author and mainly describes practice in Japan; I read the relevant sections, not the whole paper."
+    ]
+   },
+   "oneri": {
+    "tr": [
+     "60. gün dolayındaki gebelik kontrolüne üç seçenekli bir kayıt ekle: tek, ikiz aynı boynuz, ikiz ayrı boynuz. Aynı boynuzda ikiz taşıyanları ayrı listeye al ve gebeliğin ortasında yeniden kontrol et.",
+     "İlaç veya hormon gerekirse Türkiye’deki ruhsat/prospektüs bilgisi ve kendi klinik değerlendirmen esastır."
+    ],
+    "en": [
+     "Add a three-option record to the pregnancy check at about day 60: single, twins in the same horn, twins in separate horns. Put cows with twins in the same horn on a separate list and check them again in mid-pregnancy.",
+     "If a drug or hormone is needed, the Turkish licence/leaflet information and your own clinical judgement come first."
+    ]
+   },
+   "sekil": [
+    {
+     "n": 34,
+     "dosya": "sekil/2027-01-02-34.png",
+     "alt": "Yavaş dondurmanın basamakları (steps of slow freezing). Temsili çizimdir, ölçekli değildir. Değerler: FAO embriyo"
+    }
+   ]
   }
  ]
 }
